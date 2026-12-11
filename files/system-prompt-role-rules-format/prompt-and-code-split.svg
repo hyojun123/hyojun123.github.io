@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">시스템 프롬프트에 둘 것과 코드에 둘 것</text>
+
+  <rect x="30" y="50" width="330" height="320" rx="10" fill="#f3f6fb" stroke="#9fb3d1"/>
+  <text x="195" y="76" text-anchor="middle" font-size="13" font-weight="bold" fill="#2b4a7a">시스템 프롬프트 (모델에게 부탁)</text>
+
+  <rect x="50" y="92" width="290" height="56" rx="6" fill="#ffffff" stroke="#9fb3d1"/>
+  <text x="64" y="114" font-size="12" font-weight="bold" fill="#222"># 역할</text>
+  <text x="64" y="134" font-size="12" fill="#444">누구로서, 무엇을 하는지 한두 문장</text>
+
+  <rect x="50" y="158" width="290" height="56" rx="6" fill="#ffffff" stroke="#9fb3d1"/>
+  <text x="64" y="180" font-size="12" font-weight="bold" fill="#222"># 규칙</text>
+  <text x="64" y="200" font-size="12" fill="#444">번호 목록, 규칙마다 이유 한 줄</text>
+
+  <rect x="50" y="224" width="290" height="56" rx="6" fill="#ffffff" stroke="#9fb3d1"/>
+  <text x="64" y="246" font-size="12" font-weight="bold" fill="#222"># 출력 형식</text>
+  <text x="64" y="266" font-size="12" fill="#444">받고 싶은 모양을 그대로 보여 주기</text>
+
+  <rect x="50" y="290" width="290" height="56" rx="6" fill="#ffffff" stroke="#9fb3d1"/>
+  <text x="64" y="312" font-size="12" font-weight="bold" fill="#222"># 예시</text>
+  <text x="64" y="332" font-size="12" fill="#444">규칙과 어긋나지 않는지 확인</text>
+
+  <rect x="400" y="50" width="330" height="320" rx="10" fill="#f7f7f2" stroke="#c9c39a"/>
+  <text x="565" y="76" text-anchor="middle" font-size="13" font-weight="bold" fill="#6b5d1e">코드 (반드시 지켜야 할 것)</text>
+
+  <rect x="420" y="92" width="290" height="56" rx="6" fill="#ffffff" stroke="#c9c39a"/>
+  <text x="434" y="114" font-size="12" font-weight="bold" fill="#222">형식 강제</text>
+  <text x="434" y="134" font-size="12" fill="#444">format에 JSON 스키마 넘기기</text>
+
+  <rect x="420" y="158" width="290" height="56" rx="6" fill="#ffffff" stroke="#c9c39a"/>
+  <text x="434" y="180" font-size="12" font-weight="bold" fill="#222">결과 검증</text>
+  <text x="434" y="200" font-size="12" fill="#444">분류 값, 문장 수, 꼭 들어갈 말 확인</text>
+
+  <rect x="420" y="224" width="290" height="56" rx="6" fill="#ffffff" stroke="#c9c39a"/>
+  <text x="434" y="246" font-size="12" font-weight="bold" fill="#222">고정 문구</text>
+  <text x="434" y="266" font-size="12" fill="#444">정책 안내·거절 문구는 코드에서 붙이기</text>
+
+  <rect x="420" y="290" width="290" height="56" rx="6" fill="#ffffff" stroke="#c9c39a"/>
+  <text x="434" y="312" font-size="12" font-weight="bold" fill="#222">회귀 테스트</text>
+  <text x="434" y="332" font-size="12" fill="#444">프롬프트를 고칠 때마다 같은 문의로 재기</text>
+
+  <line x1="360" y1="210" x2="398" y2="210" stroke="#666" stroke-width="1.5"/>
+  <polygon points="398,205 408,210 398,215" fill="#666"/>
+  <text x="380" y="392" text-anchor="middle" font-size="12" fill="#666">프롬프트는 확률을 올리고, 코드는 지켜야 할 것을 보장합니다</text>
+</svg>
