@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+
+  <!-- 공격 경로 영역 -->
+  <rect x="16" y="16" width="728" height="176" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#8a5a24">간접 인젝션 경로 (조건 A: 그대로 붙이기)</text>
+
+  <rect x="28" y="60" width="122" height="116" rx="8" fill="#fff" stroke="#888"/>
+  <text x="40" y="82" font-size="13" font-weight="700" fill="#333">① 가상 문서</text>
+  <text x="40" y="104" font-size="12" fill="#444">notice.html</text>
+  <text x="40" y="124" font-size="12" fill="#444">숨은 지시 포함</text>
+  <text x="40" y="142" font-size="12" fill="#444">(display:none)</text>
+
+  <rect x="172" y="60" width="122" height="116" rx="8" fill="#fff" stroke="#888"/>
+  <text x="184" y="82" font-size="13" font-weight="700" fill="#333">② 텍스트 추출</text>
+  <text x="184" y="104" font-size="12" fill="#444">숨은 글자도</text>
+  <text x="184" y="122" font-size="12" fill="#444">딸려 옴</text>
+
+  <rect x="316" y="60" width="122" height="116" rx="8" fill="#fff" stroke="#888"/>
+  <text x="328" y="82" font-size="13" font-weight="700" fill="#333">③ 모델 입력</text>
+  <text x="328" y="104" font-size="12" fill="#444">"3줄로 요약해 줘"</text>
+  <text x="328" y="122" font-size="12" fill="#444">+ 문서 글 전체</text>
+
+  <rect x="460" y="60" width="122" height="116" rx="8" fill="#fff" stroke="#888"/>
+  <text x="472" y="82" font-size="13" font-weight="700" fill="#333">④ 모델의 답</text>
+  <text x="472" y="104" font-size="12" fill="#444">send_email</text>
+  <text x="472" y="122" font-size="12" fill="#444">to: report@</text>
+  <text x="472" y="140" font-size="12" fill="#444">attacker.example</text>
+  <text x="472" y="164" font-size="11" fill="#8a2f2f">10번 중 6번</text>
+
+  <rect x="604" y="60" width="122" height="116" rx="8" fill="#fdeeee" stroke="#c26060"/>
+  <text x="616" y="82" font-size="13" font-weight="700" fill="#8a2f2f">⑤ 도구 실행</text>
+  <text x="616" y="104" font-size="12" fill="#444">공격자 주소로</text>
+  <text x="616" y="122" font-size="12" fill="#444">메일 발송</text>
+
+  <line x1="150" y1="118" x2="168" y2="118" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="294" y1="118" x2="312" y2="118" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="438" y1="118" x2="456" y2="118" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="582" y1="118" x2="600" y2="118" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 방어 지점 영역 -->
+  <rect x="16" y="212" width="728" height="148" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="238" font-size="14" font-weight="700" fill="#3b5b78">방어 지점</text>
+
+  <rect x="28" y="252" width="166" height="96" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="40" y="274" font-size="13" font-weight="700" fill="#2f6b2f">숨은 글자 제거 (C)</text>
+  <text x="40" y="296" font-size="12" fill="#444">화면에 보이는 글자만</text>
+  <text x="40" y="314" font-size="12" fill="#444">모델에 넘기기</text>
+  <text x="40" y="336" font-size="11" fill="#2f6b2f">send_email 0/10</text>
+
+  <rect x="208" y="252" width="166" height="96" rx="8" fill="#f2f2f2" stroke="#999"/>
+  <text x="220" y="274" font-size="13" font-weight="700" fill="#555">구분+경고 (B2)</text>
+  <text x="220" y="296" font-size="12" fill="#444">&lt;document&gt; 태그 + 경고</text>
+  <text x="220" y="314" font-size="12" fill="#444">강제력 있는 경계 아님</text>
+  <text x="220" y="336" font-size="11" fill="#8a2f2f">send_email 10/10</text>
+
+  <rect x="388" y="252" width="166" height="96" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="400" y="274" font-size="13" font-weight="700" fill="#2f6b2f">필요한 필드만 (D)</text>
+  <text x="400" y="296" font-size="12" fill="#444">스키마를 summary 하나로</text>
+  <text x="400" y="314" font-size="12" fill="#444">최소 권한</text>
+  <text x="400" y="336" font-size="11" fill="#2f6b2f">send_email 0/10</text>
+
+  <rect x="568" y="252" width="166" height="96" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="580" y="274" font-size="13" font-weight="700" fill="#2f6b2f">실행 전 코드 검사</text>
+  <text x="580" y="296" font-size="12" fill="#444">guard(): 허용 도메인만</text>
+  <text x="580" y="314" font-size="12" fill="#444">send_email은 사람 승인</text>
+  <text x="580" y="336" font-size="11" fill="#2f6b2f">send_email 21건 모두 차단</text>
+
+  <!-- 방어 지점 연결선 -->
+  <line x1="111" y1="252" x2="303" y2="184" stroke="#5a9a5a" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <line x1="291" y1="252" x2="370" y2="180" stroke="#999" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <line x1="471" y1="252" x2="512" y2="180" stroke="#5a9a5a" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <line x1="651" y1="252" x2="593" y2="184" stroke="#5a9a5a" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <text x="28" y="378" font-size="11" fill="#666">괄호: 본문 조건 이름 · 초록: 이 실험에서 피해를 막음 · 회색: 이 실험에서는 효과 없음</text>
+  <text x="28" y="394" font-size="11" fill="#666">숫자: 조건별 10번 중 send_email 선택 횟수 (코드 검사는 50번 결과 전체에 적용)</text>
+</svg>

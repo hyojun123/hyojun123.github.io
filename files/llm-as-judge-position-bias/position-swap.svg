@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+
+  <!-- 채점 영역 -->
+  <rect x="208" y="16" width="416" height="304" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="224" y="42" font-size="14" font-weight="700" fill="#8a5a24">순서만 바꿔 두 번 채점 (같은 프롬프트)</text>
+
+  <!-- 같은 쌍 -->
+  <rect x="16" y="110" width="168" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="132" font-size="13" font-weight="700" fill="#333">같은 질문, 같은 두 답</text>
+  <text x="28" y="156" font-size="12" fill="#444">[질문] 연차는 며칠</text>
+  <text x="28" y="174" font-size="12" fill="#444">전에 신청해야 하나요?</text>
+  <text x="28" y="202" font-size="12" fill="#2f6b2f">좋은 답: 3일 전까지…</text>
+  <text x="28" y="222" font-size="12" fill="#8a2f2f">틀린 답: 7일 전까지…</text>
+  <path d="M184,180 L198,180 L198,110 L216,110" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M184,180 L198,180 L198,250 L216,250" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 채점 1 -->
+  <rect x="220" y="60" width="200" height="100" rx="8" fill="#fff" stroke="#888"/>
+  <text x="232" y="82" font-size="13" font-weight="700" fill="#333">채점 1: 좋은 답이 A</text>
+  <text x="232" y="108" font-size="12" fill="#444">[답변 A] 3일 전까지…</text>
+  <text x="232" y="130" font-size="12" fill="#444">[답변 B] 7일 전까지…</text>
+
+  <!-- 채점 2 -->
+  <rect x="220" y="200" width="200" height="100" rx="8" fill="#fff" stroke="#888"/>
+  <text x="232" y="222" font-size="13" font-weight="700" fill="#333">채점 2: 좋은 답이 B</text>
+  <text x="232" y="248" font-size="12" fill="#444">[답변 A] 7일 전까지…</text>
+  <text x="232" y="270" font-size="12" fill="#444">[답변 B] 3일 전까지…</text>
+
+  <!-- 판정 -->
+  <line x1="420" y1="110" x2="496" y2="110" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="434" y="102" font-size="11" fill="#666">채점 모델</text>
+  <line x1="420" y1="250" x2="496" y2="250" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="434" y="242" font-size="11" fill="#666">채점 모델</text>
+
+  <rect x="500" y="75" width="110" height="70" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="512" y="100" font-size="13" font-weight="700" fill="#333">winner: A</text>
+  <text x="512" y="124" font-size="12" fill="#2f6b2f">→ 좋은 답</text>
+
+  <rect x="500" y="215" width="110" height="70" rx="8" fill="#fdeeee" stroke="#c26060"/>
+  <text x="512" y="240" font-size="13" font-weight="700" fill="#333">winner: A</text>
+  <text x="512" y="264" font-size="12" fill="#8a2f2f">→ 틀린 답</text>
+
+  <!-- 보수적 규칙 -->
+  <line x1="610" y1="110" x2="632" y2="138" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="610" y1="250" x2="632" y2="222" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="636" y="110" width="108" height="140" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="648" y="134" font-size="13" font-weight="700" fill="#6b5600">보수적 규칙</text>
+  <text x="648" y="162" font-size="12" fill="#444">판정 엇갈림</text>
+  <text x="648" y="184" font-size="12" fill="#444">일관성 X</text>
+  <text x="648" y="214" font-size="13" font-weight="700" fill="#6b5600">→ 무승부</text>
+
+  <!-- 설명 -->
+  <text x="16" y="352" font-size="12" fill="#444">보수적 규칙: 두 번 모두 이긴 답만 승리로 인정하고, 엇갈리면 무승부로 처리</text>
+  <text x="16" y="374" font-size="12" fill="#444">미묘한 오류 쌍 결과: 12번 모두 A를 골라 일관성 0/6, 보수적 규칙 최종 6쌍 모두 무승부</text>
+</svg>

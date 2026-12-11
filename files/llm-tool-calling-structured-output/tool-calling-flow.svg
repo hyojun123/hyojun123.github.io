@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="440" fill="#ffffff"/>
+
+  <!-- 내 프로그램 영역 -->
+  <rect x="16" y="16" width="500" height="408" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#3b5b78">내 프로그램</text>
+  <!-- 모델 영역 -->
+  <rect x="560" y="16" width="184" height="408" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="576" y="42" font-size="14" font-weight="700" fill="#8a5a24">모델 (gemma3:1b)</text>
+
+  <!-- 1. 질문 + 설명서 -->
+  <rect x="36" y="60" width="230" height="76" rx="8" fill="#fff" stroke="#888"/>
+  <text x="48" y="82" font-size="13" font-weight="700" fill="#333">① 질문 + 도구 설명서</text>
+  <text x="48" y="104" font-size="12" fill="#444">주문번호 A1001 지금</text>
+  <text x="48" y="122" font-size="12" fill="#444">어디쯤 왔어요?</text>
+  <line x1="266" y1="98" x2="574" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="300" y="90" font-size="11" fill="#666">TOOL_GUIDE + 질문</text>
+
+  <!-- 2. 모델이 고르기 -->
+  <rect x="578" y="60" width="148" height="76" rx="8" fill="#fff" stroke="#888"/>
+  <text x="590" y="82" font-size="13" font-weight="700" fill="#333">② 도구·인자 고르기</text>
+  <text x="590" y="104" font-size="12" fill="#444">JSON으로 적기만</text>
+  <text x="590" y="122" font-size="12" fill="#444">실행은 하지 않음</text>
+
+  <!-- 모델의 답 JSON -->
+  <rect x="236" y="160" width="264" height="76" rx="8" fill="#fff" stroke="#888"/>
+  <text x="248" y="182" font-size="13" font-weight="700" fill="#333">모델의 답 (JSON)</text>
+  <text x="248" y="204" font-size="12" fill="#444">"tool": "get_order_status"</text>
+  <text x="248" y="222" font-size="12" fill="#444">"arguments": {"order_id": "A1001"}</text>
+  <path d="M652,136 L652,198 L504,198" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 3. 검증 -->
+  <rect x="236" y="256" width="264" height="60" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="248" y="278" font-size="13" font-weight="700" fill="#6b5600">③ 실행 전 검증 (validate_call)</text>
+  <text x="248" y="300" font-size="12" fill="#444">형식·범위·질문에 있는 주문번호인지</text>
+  <line x1="368" y1="236" x2="368" y2="252" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 검증 실패 -->
+  <rect x="36" y="256" width="176" height="60" rx="8" fill="#fdeeee" stroke="#c26060"/>
+  <text x="48" y="278" font-size="13" font-weight="700" fill="#8a2f2f">검증 실패</text>
+  <text x="48" y="300" font-size="12" fill="#444">실행하지 않고 안내 문구</text>
+  <line x1="236" y1="286" x2="216" y2="286" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 4. 실행 -->
+  <rect x="236" y="336" width="264" height="76" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="248" y="358" font-size="13" font-weight="700" fill="#2f6b2f">④ 내 코드가 도구 실행</text>
+  <text x="248" y="380" font-size="12" fill="#444">get_order_status 결과</text>
+  <text x="248" y="398" font-size="12" fill="#444">'status': '배송 중', 'eta': '12월 6일'</text>
+  <line x1="368" y1="316" x2="368" y2="332" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="376" y="329" font-size="11" fill="#666">통과</text>
+
+  <!-- 5~6. 결과 전달, 최종 답 -->
+  <line x1="500" y1="374" x2="574" y2="374" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="503" y="366" font-size="11" fill="#666">⑤ 결과 전달</text>
+  <rect x="578" y="336" width="148" height="76" rx="8" fill="#fff" stroke="#888"/>
+  <text x="590" y="358" font-size="13" font-weight="700" fill="#333">⑥ 최종 답 쓰기</text>
+  <text x="590" y="380" font-size="12" fill="#444">도구 결과에 있는</text>
+  <text x="590" y="398" font-size="12" fill="#444">사실만 써서 답</text>
+</svg>

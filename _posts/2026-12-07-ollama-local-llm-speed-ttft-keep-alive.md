@@ -41,6 +41,8 @@ Ollama의 `/api/chat`, `/api/generate`는 답이 끝나면 사용량 정보를 �
 
 나노초를 초로 바꾸려면 10억(1e9)으로 나눕니다. 예를 들어 `eval_count`가 200이고 `eval_duration`이 1,150,000,000이면 1.15초에 200토큰이니 약 174 tokens/s입니다.
 
+<img src="{{ site.baseurl }}/files/ollama-local-llm-speed-ttft-keep-alive/latency-timeline.svg" alt="응답 시간을 모델 로딩(load_duration), 입력 처리(prompt_eval_duration), 토큰 생성(eval_duration) 막대로 나눈 타임라인. 처음(콜드)은 로딩 0.543초와 입력 처리 0.075초로 첫 토큰까지 0.622초, 전체 1.75초이고, 모델이 올라간 뒤에는 로딩 0.000초, 입력 처리 0.014초로 첫 토큰까지 0.016초, 전체 1.14초다" style="max-width:100%;height:auto;">
+
 ## 2. 가장 빠른 확인: `--verbose`
 
 코드를 짜기 전에 터미널에서 바로 볼 수도 있습니다. `ollama run --help`에 나오는 `--verbose` 옵션을 붙이면 답 아래에 시간 정보를 보여 줍니다.

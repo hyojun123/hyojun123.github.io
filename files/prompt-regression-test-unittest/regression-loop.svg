@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="392" fill="#ffffff"/>
+
+  <text x="32" y="38" font-size="14" font-weight="700" fill="#3b5b78">프롬프트 회귀 테스트 루프</text>
+
+  <!-- ① 프롬프트 수정 -->
+  <rect x="24" y="60" width="196" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="36" y="84" font-size="13" font-weight="700" fill="#333">① 프롬프트 수정</text>
+  <text x="36" y="106" font-size="12" fill="#444">prompts.py에 새 버전 추가</text>
+  <text x="36" y="124" font-size="12" fill="#444">PROMPT_VERSION=v3</text>
+  <line x1="220" y1="100" x2="268" y2="100" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- ② 테스트 사례 전체 실행 -->
+  <rect x="272" y="60" width="200" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="284" y="84" font-size="13" font-weight="700" fill="#333">② 테스트 사례 전체 실행</text>
+  <text x="284" y="106" font-size="12" fill="#444">python3 -m unittest</text>
+  <text x="284" y="124" font-size="12" fill="#444">24번(8개 × 3번) 호출</text>
+  <line x1="372" y1="140" x2="372" y2="196" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- ③ 통과/실패 확인 -->
+  <rect x="272" y="200" width="200" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="284" y="224" font-size="13" font-weight="700" fill="#333">③ 통과/실패 확인</text>
+  <text x="284" y="246" font-size="12" fill="#444">test_format: 분류 이름인지</text>
+  <text x="284" y="264" font-size="12" fill="#444">test_label: 기대한 분류인지</text>
+  <line x1="272" y1="240" x2="224" y2="240" stroke="#c0504d" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="248" y="232" font-size="11" fill="#a33c39" text-anchor="middle">FAILED</text>
+
+  <!-- ④ 실패 메시지 읽기 -->
+  <rect x="24" y="200" width="196" height="80" rx="8" fill="#fdf0ef" stroke="#c0504d"/>
+  <text x="36" y="224" font-size="13" font-weight="700" fill="#a33c39">④ 실패 메시지 읽기</text>
+  <text x="36" y="246" font-size="12" fill="#444">subTest로 어느 문의가</text>
+  <text x="36" y="264" font-size="12" fill="#444">어떻게 틀렸는지 확인</text>
+  <line x1="122" y1="200" x2="122" y2="144" stroke="#c0504d" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="130" y="176" font-size="11" fill="#a33c39">다시 수정</text>
+
+  <!-- OK -->
+  <line x1="372" y1="280" x2="372" y2="316" stroke="#5a9a5a" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="380" y="302" font-size="11" fill="#2f6b2f">OK</text>
+  <rect x="272" y="320" width="200" height="56" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="284" y="342" font-size="13" font-weight="700" fill="#2f6b2f">수정 반영</text>
+  <text x="284" y="362" font-size="12" fill="#444">예전 통과 사례도 그대로</text>
+
+  <!-- 이 글의 결과 -->
+  <rect x="500" y="16" width="244" height="364" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="516" y="42" font-size="14" font-weight="700" fill="#3b5b78">이 글에서 돌린 결과</text>
+
+  <rect x="516" y="60" width="212" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="528" y="84" font-size="13" font-weight="700" fill="#333">v1</text>
+  <text x="528" y="106" font-size="12" fill="#444">FAILED (failures=5)</text>
+  <text x="528" y="124" font-size="12" fill="#444">장비 문의 두 개를 틀림</text>
+  <line x1="622" y1="140" x2="622" y2="166" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="516" y="170" width="212" height="90" rx="8" fill="#fdf0ef" stroke="#c0504d"/>
+  <text x="528" y="194" font-size="13" font-weight="700" fill="#a33c39">v2 · 회귀 발생</text>
+  <text x="528" y="214" font-size="12" fill="#444">FAILED (failures=4)</text>
+  <text x="528" y="232" font-size="12" fill="#444">장비는 맞혔지만 퇴사자 문의가</text>
+  <text x="528" y="250" font-size="12" fill="#444">새로 실패 (계정: 퇴사자)</text>
+  <line x1="622" y1="260" x2="622" y2="286" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="516" y="290" width="212" height="76" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="528" y="314" font-size="13" font-weight="700" fill="#2f6b2f">v3</text>
+  <text x="528" y="334" font-size="12" fill="#444">OK (expected failures=1)</text>
+  <text x="528" y="352" font-size="12" fill="#444">여섯 문의를 세 번씩 모두 맞힘</text>
+</svg>

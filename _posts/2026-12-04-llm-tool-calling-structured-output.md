@@ -40,6 +40,8 @@ Google의 Gemini API 문서도 함수 실행 단계를 "개발자의 책임"이�
 | 인자 검사와 실행 | 내 프로그램 | 파이썬 함수 실행 전 검증 |
 | 결과로 최종 답 쓰기 | 모델 | 도구 결과를 대화에 붙여 다시 요청 |
 
+<img src="{{ site.baseurl }}/files/llm-tool-calling-structured-output/tool-calling-flow.svg" alt="내 프로그램이 질문과 도구 설명서를 보내면 모델이 get_order_status와 order_id A1001을 JSON으로 적기만 하고, 내 프로그램이 validate_call로 검증한 뒤 통과하면 도구를 실행하고 실패하면 안내 문구를 내며, 실행 결과를 다시 모델에 넘겨 도구 결과에 있는 사실만으로 최종 답을 쓰게 하는 흐름" style="max-width:100%;height:auto;">
+
 ## 2. gemma3:1b는 도구를 지원하지 않습니다
 
 Ollama도 도구 호출을 지원합니다. Ollama 공식 문서의 예제처럼 `/api/chat` 요청에 `tools` 항목을 넣으면, 지원하는 모델은 답에 `tool_calls`를 담아 돌려줍니다. 하지만 모든 모델이 지원하지는 않습니다. 먼저 모델의 능력을 확인해 봅니다.

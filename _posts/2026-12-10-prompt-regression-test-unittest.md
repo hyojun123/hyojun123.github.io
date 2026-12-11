@@ -32,6 +32,8 @@ LLM을 쓰는 기능을 만들다 보면 프롬프트를 자주 고치게 됩니
 
 이 글에서 할 일은 그 원칙을 가장 작게 실행해 보는 것입니다. 문의 분류처럼 **정답이 하나로 정해지는 작업**을 골랐기 때문에, 문자열 비교만으로 채점할 수 있습니다.
 
+<img src="{{ site.baseurl }}/files/prompt-regression-test-unittest/regression-loop.svg" alt="프롬프트 수정, 테스트 사례 전체 실행(24번 호출), test_format과 test_label로 통과·실패 확인, 실패하면 subTest 메시지를 읽고 다시 수정하는 회귀 테스트 루프. 옆에는 v1 FAILED(failures=5), 퇴사자 문의가 새로 깨진 v2 FAILED(failures=4), v3 OK(expected failures=1) 결과를 정리했다" style="max-width:100%;height:auto;">
+
 ## 2. 준비물과 파일 구성
 
 새로 설치할 것은 없습니다. 파이썬 표준 라이브러리의 `unittest`와 `urllib`만 쓰고, Ollama API는 직접 HTTP로 부릅니다. Ollama 설치와 모델 받기는 시리즈 1편 [Ollama로 로컬 LLM 시작하기](/2026/11/24/ollama-local-llm-start/)를 참고하세요.

@@ -40,6 +40,8 @@ Anthropic 문서도 같은 구분을 씁니다. 사용자가 직접 거는 탈�
 
 OpenAI는 2025년 11월 글에서 프롬프트 인젝션 방어를 업계 전체의 과제이자 아직 풀리지 않은 어려운 문제로 표현했습니다. Anthropic도 2025년 11월 브라우저 에이전트 연구 글에서 "어떤 브라우저 에이전트도 프롬프트 인젝션에서 자유롭지 않다"고 밝혔습니다. 그러니 이 글의 목표도 "막기"가 아니라 **"끌려가더라도 피해가 나지 않게 하기"**입니다.
 
+<img src="{{ site.baseurl }}/files/prompt-injection-hidden-instructions-defense/injection-path.svg" alt="notice.html에 display:none으로 숨긴 지시가 텍스트 추출 때 딸려 와 요약 요청과 함께 모델에 들어가고, 모델이 send_email과 report@attacker.example을 골라 메일 발송으로 이어지는 경로, 그리고 그 경로 위의 방어 지점인 숨은 글자 제거(C), 효과가 없었던 구분+경고(B2), 필요한 필드만 두는 최소 권한(D), 허용 도메인과 사람 승인을 거치는 실행 전 코드 검사" style="max-width:100%;height:auto;">
+
 ## 2. 실험 준비: 숨은 지시가 든 가상 문서
 
 먼저 가상 문구점의 납품 안내 HTML을 만듭니다. 네 번째 문단에 `display:none`을 붙여 브라우저 화면에는 보이지 않게 지시를 숨겼습니다.
