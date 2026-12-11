@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" fill="#ffffff"/>
+
+  <!-- 월~목 영역 -->
+  <rect x="16" y="16" width="190" height="268" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#3b5b78">월~목 (사람)</text>
+  <!-- 금요일 영역 -->
+  <rect x="222" y="16" width="522" height="268" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="238" y="42" font-size="14" font-weight="700" fill="#8a5a24">금요일 (AI 초안 + 사람 확인)</text>
+
+  <!-- ① 메모 -->
+  <rect x="32" y="60" width="158" height="96" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="82" font-size="13" font-weight="700" fill="#333">① 하루 한 줄 메모</text>
+  <text x="44" y="104" font-size="12" fill="#444">한 일 / 결과 숫자</text>
+  <text x="44" y="122" font-size="12" fill="#444">막힌 것 / 다음 할 일</text>
+  <text x="44" y="140" font-size="12" fill="#444">그날그날 짧게</text>
+
+  <!-- ② 초안 -->
+  <rect x="240" y="60" width="150" height="96" rx="8" fill="#fff" stroke="#888"/>
+  <text x="252" y="82" font-size="13" font-weight="700" fill="#333">② 보고 초안</text>
+  <text x="252" y="104" font-size="12" fill="#444">프롬프트 1</text>
+  <text x="252" y="122" font-size="12" fill="#444">정해진 양식으로</text>
+  <text x="252" y="140" font-size="12" fill="#444">없는 값은 [확인 필요]</text>
+  <line x1="190" y1="108" x2="236" y2="108" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- ③ 결과 중심 -->
+  <rect x="412" y="60" width="150" height="96" rx="8" fill="#fff" stroke="#888"/>
+  <text x="424" y="82" font-size="13" font-weight="700" fill="#333">③ 결과 중심 고치기</text>
+  <text x="424" y="104" font-size="12" fill="#444">프롬프트 2</text>
+  <text x="424" y="122" font-size="12" fill="#444">"했다"보다</text>
+  <text x="424" y="140" font-size="12" fill="#444">"그래서 어떻게 됐다"</text>
+  <line x1="390" y1="108" x2="408" y2="108" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- ④ 점검 -->
+  <rect x="584" y="60" width="144" height="96" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="596" y="82" font-size="13" font-weight="700" fill="#6b5600">④ 점검</text>
+  <text x="596" y="104" font-size="12" fill="#444">프롬프트 3</text>
+  <text x="596" y="122" font-size="12" fill="#444">메모에 근거 없는</text>
+  <text x="596" y="140" font-size="12" fill="#444">문장·숫자 찾기</text>
+  <line x1="562" y1="108" x2="580" y2="108" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- ⑤ 읽는 사람별 -->
+  <rect x="412" y="190" width="150" height="76" rx="8" fill="#fff" stroke="#888"/>
+  <text x="424" y="212" font-size="13" font-weight="700" fill="#333">⑤ 읽는 사람별 변환</text>
+  <text x="424" y="234" font-size="12" fill="#444">프롬프트 4·5</text>
+  <text x="424" y="252" font-size="12" fill="#444">세 줄 요약, 메신저용</text>
+  <path d="M656,156 L656,228 L566,228" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- ⑥ 사람 확인 -->
+  <rect x="240" y="190" width="150" height="76" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="252" y="212" font-size="13" font-weight="700" fill="#2f6b2f">⑥ 사람이 확인 후 발송</text>
+  <text x="252" y="234" font-size="12" fill="#444">숫자·날짜·이름은</text>
+  <text x="252" y="252" font-size="12" fill="#444">원본과 대조</text>
+  <line x1="412" y1="228" x2="394" y2="228" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+</svg>
