@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="350" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333">WHERE shop_id = 42 AND created_at이 3월 — 인덱스에서 읽는 구간</text>
+
+  <!-- 왼쪽: (shop_id, created_at) -->
+  <rect x="24" y="52" width="346" height="272" rx="10" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="40" y="78" font-size="13" font-weight="700" fill="#2f6b2f">인덱스 (shop_id, created_at)</text>
+  <text x="40" y="98" font-size="12" fill="#444">가게별로 묶이고, 그 안에서 시간순</text>
+  <g font-size="12" fill="#444">
+    <rect x="40" y="112" width="314" height="24" fill="#fff" stroke="#bbb"/><text x="50" y="129">41 · 1월 … 12월</text>
+    <rect x="40" y="136" width="314" height="24" fill="#fff" stroke="#bbb"/><text x="50" y="153">42 · 1월 2월</text>
+    <rect x="40" y="160" width="314" height="24" fill="#cfe9cf" stroke="#5a9a5a" stroke-width="2"/><text x="50" y="177" font-weight="700" fill="#2f6b2f">42 · 3월 (334건) ← 여기만 읽음</text>
+    <rect x="40" y="184" width="314" height="24" fill="#fff" stroke="#bbb"/><text x="50" y="201">42 · 4월 … 12월</text>
+    <rect x="40" y="208" width="314" height="24" fill="#fff" stroke="#bbb"/><text x="50" y="225">43 · 1월 … 12월</text>
+  </g>
+  <text x="40" y="262" font-size="12" fill="#444">두 조건이 모두 읽을 범위를 좁힌다</text>
+  <text x="40" y="286" font-size="12" font-weight="700" fill="#2f6b2f">3월 count(*): 5 버퍼</text>
+  <text x="40" y="306" font-size="12" font-weight="700" fill="#2f6b2f">1~6월 count(*): 12 버퍼</text>
+
+  <!-- 오른쪽: (created_at, shop_id) -->
+  <rect x="390" y="52" width="346" height="272" rx="10" fill="#fbf0ee" stroke="#c97a6a"/>
+  <text x="406" y="78" font-size="13" font-weight="700" fill="#8a3a2a">인덱스 (created_at, shop_id)</text>
+  <text x="406" y="98" font-size="12" fill="#444">시간순으로 모든 가게가 섞여 있음</text>
+  <g font-size="12" fill="#444">
+    <rect x="406" y="112" width="314" height="24" fill="#fff" stroke="#bbb"/><text x="416" y="129">2월 · 가게 1~100</text>
+    <rect x="406" y="136" width="314" height="72" fill="#f6d8d1" stroke="#c97a6a" stroke-width="2"/>
+    <text x="416" y="156" font-weight="700" fill="#8a3a2a">3월 · 가게 1~100 (35,712건)</text>
+    <text x="416" y="176">전부 훑으며 shop_id = 42인지 인덱스 안에서 확인</text>
+    <text x="416" y="196">→ 맞는 것은 334건</text>
+    <rect x="406" y="208" width="314" height="24" fill="#fff" stroke="#bbb"/><text x="416" y="225">4월 · 가게 1~100</text>
+  </g>
+  <text x="406" y="262" font-size="12" fill="#444">범위 조건(created_at)에서 좁히기가 멈춘다</text>
+  <text x="406" y="286" font-size="12" font-weight="700" fill="#8a3a2a">3월 count(*): 141 버퍼</text>
+  <text x="406" y="306" font-size="12" font-weight="700" fill="#8a3a2a">1~6월 count(*): 802 버퍼</text>
+  <text x="24" y="342" font-size="11" fill="#666">예제: 주문 40만 건, 가게 100곳, PostgreSQL 17, Index Only Scan(VACUUM 후)</text>
+</svg>
