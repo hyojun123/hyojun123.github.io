@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="440" fill="#ffffff"/>
+
+  <!-- 호출 -->
+  <rect x="270" y="16" width="220" height="56" rx="8" fill="#fff" stroke="#888"/>
+  <text x="380" y="40" font-size="14" font-weight="700" fill="#333" text-anchor="middle">call_llm() 한 번 호출</text>
+  <text x="380" y="60" font-size="12" fill="#444" text-anchor="middle">기한(deadline) 안에서 최대 3번</text>
+
+  <line x1="320" y1="72" x2="128" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="380" y1="72" x2="380" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="440" y1="72" x2="632" y2="112" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 바로 실패 -->
+  <rect x="16" y="116" width="230" height="230" rx="10" fill="#fbf0f0" stroke="#cc8f8f" stroke-dasharray="6 4"/>
+  <text x="32" y="142" font-size="14" font-weight="700" fill="#8a2f2f">① 바로 실패로 돌려줌</text>
+  <text x="32" y="166" font-size="12" fill="#444">다시 보내도 결과가 같은 오류</text>
+  <rect x="32" y="182" width="198" height="70" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="204" font-size="12" font-weight="700" fill="#333">HTTP 400 · 404</text>
+  <text x="44" y="224" font-size="12" fill="#444">잘못된 요청, 없는 모델 이름</text>
+  <text x="44" y="242" font-size="12" fill="#444">실험: 0.06초 만에 실패</text>
+  <rect x="32" y="264" width="198" height="66" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="286" font-size="12" font-weight="700" fill="#333">기한을 넘길 때</text>
+  <text x="44" y="306" font-size="12" fill="#444">남은 시간보다 대기가 길면</text>
+  <text x="44" y="322" font-size="12" fill="#444">기다리지 않고 멈춤</text>
+
+  <!-- 다시 시도 -->
+  <rect x="265" y="116" width="230" height="230" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="281" y="142" font-size="14" font-weight="700" fill="#3b5b78">② 기다렸다가 다시 시도</text>
+  <text x="281" y="166" font-size="12" fill="#444">잠시 뒤면 될 수 있는 오류</text>
+  <rect x="281" y="182" width="198" height="70" rx="8" fill="#fff" stroke="#888"/>
+  <text x="293" y="204" font-size="12" font-weight="700" fill="#333">연결 실패 · 타임아웃</text>
+  <text x="293" y="224" font-size="12" fill="#444">ConnectError, ReadTimeout</text>
+  <text x="293" y="242" font-size="12" fill="#444">백오프 + 지터 후 재시도</text>
+  <rect x="281" y="264" width="198" height="66" rx="8" fill="#fff" stroke="#888"/>
+  <text x="293" y="286" font-size="12" font-weight="700" fill="#333">HTTP 429 · 500 · 502 · 503</text>
+  <text x="293" y="306" font-size="12" fill="#444">Retry-After가 있으면 따르고</text>
+  <text x="293" y="322" font-size="12" fill="#444">없으면 백오프 + 지터</text>
+
+  <!-- 성공처럼 보이는 실패 -->
+  <rect x="514" y="116" width="230" height="230" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="530" y="142" font-size="14" font-weight="700" fill="#8a5a24">③ 200인데 쓸 수 없는 답</text>
+  <text x="530" y="166" font-size="12" fill="#444">상태 코드만 보면 놓치는 실패</text>
+  <rect x="530" y="182" width="198" height="70" rx="8" fill="#fff" stroke="#888"/>
+  <text x="542" y="204" font-size="12" font-weight="700" fill="#333">잘림 · 빈 답</text>
+  <text x="542" y="224" font-size="12" fill="#444">done_reason "length" → 한도 늘림</text>
+  <text x="542" y="242" font-size="12" fill="#444">content가 비었음 → 재시도</text>
+  <rect x="530" y="264" width="198" height="66" rx="8" fill="#fff" stroke="#888"/>
+  <text x="542" y="286" font-size="12" font-weight="700" fill="#333">형식 검증 실패</text>
+  <text x="542" y="306" font-size="12" fill="#444">Pydantic 오류를 알려 주고</text>
+  <text x="542" y="322" font-size="12" fill="#444">다시 요청(횟수 제한)</text>
+
+  <!-- 아래: 통과 후 -->
+  <line x1="629" y1="346" x2="629" y2="372" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="16" y="376" width="728" height="48" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="32" y="398" font-size="13" font-weight="700" fill="#6b5600">형식을 통과해도 끝이 아님</text>
+  <text x="32" y="416" font-size="12" fill="#444">라벨이 맞는지, 지어낸 내용이 없는지는 호출 함수가 알 수 없음 → 업무 규칙 검증 · 사람 검수 · 대체 응답으로 넘김</text>
+</svg>
