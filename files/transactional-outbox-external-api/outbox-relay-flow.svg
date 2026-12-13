@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+
+  <!-- DB 영역 -->
+  <rect x="16" y="16" width="440" height="164" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#3b5b78">PostgreSQL</text>
+  <!-- 외부 영역 -->
+  <rect x="560" y="16" width="184" height="328" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="576" y="42" font-size="14" font-weight="700" fill="#8a5a24">외부 API</text>
+
+  <!-- 주문 트랜잭션 -->
+  <rect x="36" y="60" width="400" height="104" rx="8" fill="#fff" stroke="#5a9a5a"/>
+  <text x="48" y="82" font-size="13" font-weight="700" fill="#2f6b2f">① 주문 트랜잭션 (짧게 끝남)</text>
+  <rect x="52" y="96" width="170" height="54" rx="6" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="64" y="118" font-size="12" fill="#333">orders</text>
+  <text x="64" y="138" font-size="12" fill="#444">INSERT 주문</text>
+  <rect x="250" y="96" width="170" height="54" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="262" y="118" font-size="12" fill="#333">outbox</text>
+  <text x="262" y="138" font-size="12" fill="#444">INSERT 이벤트 (event_id)</text>
+
+  <!-- 릴레이 (DB 밖 별도 프로세스) -->
+  <rect x="36" y="208" width="400" height="128" rx="8" fill="#f7f7f7" stroke="#888"/>
+  <text x="48" y="230" font-size="13" font-weight="700" fill="#333">② 릴레이 (별도 프로세스, 여러 개 가능)</text>
+  <text x="48" y="254" font-size="12" fill="#444">SELECT … WHERE sent_at IS NULL</text>
+  <text x="48" y="272" font-size="12" fill="#444">FOR UPDATE SKIP LOCKED LIMIT 20</text>
+  <text x="48" y="298" font-size="12" fill="#444">④ 보낸 뒤 UPDATE outbox SET sent_at = now()</text>
+  <text x="48" y="320" font-size="11" fill="#a93226">④ 전에 죽으면 같은 이벤트를 다시 보냄 → 중복 가능</text>
+  <line x1="335" y1="150" x2="335" y2="204" stroke="#c9a400" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="343" y="196" font-size="11" fill="#6b5600">폴링</text>
+
+  <!-- API -->
+  <rect x="578" y="208" width="148" height="128" rx="8" fill="#fff" stroke="#888"/>
+  <text x="590" y="230" font-size="13" font-weight="700" fill="#333">③ 이벤트 받기</text>
+  <text x="590" y="254" font-size="12" fill="#444">event_id로</text>
+  <text x="590" y="272" font-size="12" fill="#444">이미 처리했는지</text>
+  <text x="590" y="290" font-size="12" fill="#444">확인 (멱등 처리)</text>
+  <line x1="436" y1="264" x2="574" y2="264" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="458" y="254" font-size="11" fill="#666">이벤트 전송</text>
+</svg>

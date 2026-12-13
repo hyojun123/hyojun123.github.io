@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333">DB 쓰기와 외부 API 호출 사이에서 프로세스가 죽으면</text>
+
+  <!-- 행 1: 트랜잭션 안에서 호출 -->
+  <text x="24" y="78" font-size="13" font-weight="700" fill="#3b5b78">① 트랜잭션 안에서 호출</text>
+  <rect x="210" y="58" width="96" height="32" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="258" y="79" font-size="12" fill="#333" text-anchor="middle">BEGIN·INSERT</text>
+  <rect x="330" y="58" width="96" height="32" rx="6" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="378" y="79" font-size="12" fill="#333" text-anchor="middle">API 호출 ✓</text>
+  <text x="456" y="80" font-size="18" fill="#c0392b" text-anchor="middle">✕</text>
+  <rect x="486" y="58" width="80" height="32" rx="6" fill="#f2f2f2" stroke="#bbb" stroke-dasharray="4 3"/>
+  <text x="526" y="79" font-size="12" fill="#999" text-anchor="middle">COMMIT</text>
+  <line x1="306" y1="74" x2="326" y2="74" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+  <rect x="590" y="56" width="150" height="36" rx="6" fill="#fdecea" stroke="#c0392b"/>
+  <text x="665" y="72" font-size="12" font-weight="700" fill="#a93226" text-anchor="middle">유령 메시지</text>
+  <text x="665" y="86" font-size="11" fill="#a93226" text-anchor="middle">API는 받았는데 주문 없음</text>
+
+  <!-- 행 2: 커밋 뒤 호출 -->
+  <text x="24" y="148" font-size="13" font-weight="700" fill="#3b5b78">② 커밋 뒤에 호출</text>
+  <rect x="210" y="128" width="96" height="32" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="258" y="149" font-size="12" fill="#333" text-anchor="middle">BEGIN·INSERT</text>
+  <rect x="330" y="128" width="96" height="32" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="378" y="149" font-size="12" fill="#333" text-anchor="middle">COMMIT ✓</text>
+  <text x="456" y="150" font-size="18" fill="#c0392b" text-anchor="middle">✕</text>
+  <rect x="486" y="128" width="80" height="32" rx="6" fill="#f2f2f2" stroke="#bbb" stroke-dasharray="4 3"/>
+  <text x="526" y="149" font-size="12" fill="#999" text-anchor="middle">API 호출</text>
+  <line x1="306" y1="144" x2="326" y2="144" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+  <rect x="590" y="126" width="150" height="36" rx="6" fill="#fdecea" stroke="#c0392b"/>
+  <text x="665" y="142" font-size="12" font-weight="700" fill="#a93226" text-anchor="middle">메시지 유실</text>
+  <text x="665" y="156" font-size="11" fill="#a93226" text-anchor="middle">주문은 있는데 API는 모름</text>
+
+  <!-- 행 3: 아웃박스 -->
+  <text x="24" y="218" font-size="13" font-weight="700" fill="#2f6b2f">③ 아웃박스</text>
+  <rect x="210" y="198" width="216" height="32" rx="6" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="318" y="219" font-size="12" fill="#333" text-anchor="middle">한 트랜잭션: 주문 + 아웃박스 행</text>
+  <text x="456" y="220" font-size="18" fill="#c0392b" text-anchor="middle">✕</text>
+  <rect x="486" y="198" width="80" height="32" rx="6" fill="#f2f2f2" stroke="#bbb" stroke-dasharray="4 3"/>
+  <text x="526" y="219" font-size="12" fill="#999" text-anchor="middle">COMMIT</text>
+  <rect x="590" y="196" width="150" height="36" rx="6" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="665" y="212" font-size="12" font-weight="700" fill="#2f6b2f" text-anchor="middle">둘 다 없음</text>
+  <text x="665" y="226" font-size="11" fill="#2f6b2f" text-anchor="middle">어긋나지 않음</text>
+
+  <text x="24" y="280" font-size="12" fill="#555">✕ = 프로세스가 죽거나 연결이 끊긴 지점. 연결이 끊기면 열린 트랜잭션은 롤백됩니다.</text>
+  <text x="24" y="302" font-size="12" fill="#555">③에서 커밋된 이벤트는 릴레이가 나중에 보냅니다. 대신 같은 이벤트가 두 번 갈 수는 있습니다.</text>
+</svg>
