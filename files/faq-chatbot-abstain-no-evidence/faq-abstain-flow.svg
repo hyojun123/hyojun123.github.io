@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#333">근거가 없으면 모른다고 답하는 FAQ 챗봇의 흐름</text>
+
+  <!-- 0 질문 -->
+  <rect x="20" y="56" width="120" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="32" y="80" font-size="13" font-weight="700" fill="#333">직원 질문</text>
+  <text x="32" y="102" font-size="12" fill="#444">"회의실 몇 주</text>
+  <text x="32" y="120" font-size="12" fill="#444">앞까지 잡을 수…"</text>
+
+  <!-- 1 검색 -->
+  <rect x="168" y="56" width="160" height="84" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="180" y="80" font-size="13" font-weight="700" fill="#3b5b78">① 검색 + 점수 문턱</text>
+  <text x="180" y="102" font-size="12" fill="#444">후보 FAQ 3개</text>
+  <text x="180" y="120" font-size="12" fill="#444">1위 점수 0.12 미만 → 중단</text>
+  <line x1="140" y1="98" x2="164" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 2 LLM -->
+  <rect x="356" y="56" width="180" height="84" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="368" y="80" font-size="13" font-weight="700" fill="#8a5a24">② LLM은 고르기만</text>
+  <text x="368" y="102" font-size="12" fill="#444">JSON: answerable,</text>
+  <text x="368" y="120" font-size="12" fill="#444">faq_id, quote(그대로 인용)</text>
+  <line x1="328" y1="98" x2="352" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 3 코드 검사 -->
+  <rect x="564" y="56" width="176" height="104" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="576" y="80" font-size="13" font-weight="700" fill="#6b5600">③ 코드로 검사</text>
+  <text x="576" y="102" font-size="12" fill="#444">answerable이 true인가</text>
+  <text x="576" y="120" font-size="12" fill="#444">faq_id가 후보 안에 있나</text>
+  <text x="576" y="138" font-size="12" fill="#444">quote가 원문에 그대로 있나</text>
+  <line x1="536" y1="98" x2="560" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 4 원문 보여 주기 -->
+  <rect x="452" y="210" width="288" height="84" rx="8" fill="#eef7ee" stroke="#7fb07f"/>
+  <text x="464" y="234" font-size="13" font-weight="700" fill="#2f6b2f">④ 통과: FAQ 원문을 그대로 보여 줌</text>
+  <text x="464" y="256" font-size="12" fill="#444">[FAQ] 회의실은 어떻게 예약하나요?</text>
+  <text x="464" y="274" font-size="12" fill="#444">LLM이 새로 쓴 문장은 내보내지 않음</text>
+  <line x1="652" y1="160" x2="652" y2="206" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="660" y="188" font-size="12" fill="#2f6b2f">모두 통과</text>
+
+  <!-- 안내 문구 -->
+  <rect x="20" y="210" width="380" height="84" rx="8" fill="#fdf0f0" stroke="#d08a8a"/>
+  <text x="32" y="234" font-size="13" font-weight="700" fill="#8a2f2f">안내 문구로 넘김 (fallback)</text>
+  <text x="32" y="256" font-size="12" fill="#444">"FAQ에서 확인된 답이 없습니다.</text>
+  <text x="32" y="274" font-size="12" fill="#444">담당 부서에 문의해 주세요."  + 이유(reason) 기록</text>
+  <line x1="248" y1="140" x2="248" y2="206" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="256" y="182" font-size="12" fill="#8a2f2f">low_score</text>
+  <path d="M600,160 L600,180 L340,180 L340,206" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="420" y="174" font-size="12" fill="#8a2f2f">하나라도 실패</text>
+
+  <!-- 로그 → FAQ 보강 -->
+  <rect x="20" y="318" width="720" height="44" rx="8" fill="#f7f7f7" stroke="#bbb" stroke-dasharray="6 4"/>
+  <text x="32" y="345" font-size="12" fill="#444">안내로 넘긴 질문과 이유를 모아 FAQ를 보강하거나 검색을 고침 → 같은 평가 질문 세트로 다시 측정</text>
+  <line x1="210" y1="294" x2="210" y2="314" stroke="#555" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+</svg>
