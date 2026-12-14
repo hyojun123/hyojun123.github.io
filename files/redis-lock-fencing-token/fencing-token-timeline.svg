@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#333">락이 만료된 옛 소유자의 쓰기를 펜싱 토큰으로 막는 흐름</text>
+
+  <!-- 레인 이름 -->
+  <text x="20" y="84" font-size="13" font-weight="700" fill="#3b5b78">작업자 A</text>
+  <text x="20" y="174" font-size="13" font-weight="700" fill="#8a5a24">Redis 락</text>
+  <text x="20" y="264" font-size="13" font-weight="700" fill="#2f6b3a">작업자 B</text>
+  <text x="20" y="354" font-size="13" font-weight="700" fill="#555">저장소 (DB)</text>
+  <line x1="110" y1="80" x2="740" y2="80" stroke="#ccc"/>
+  <line x1="110" y1="170" x2="740" y2="170" stroke="#ccc"/>
+  <line x1="110" y1="260" x2="740" y2="260" stroke="#ccc"/>
+  <line x1="110" y1="350" x2="740" y2="350" stroke="#ccc"/>
+
+  <!-- 작업자 A -->
+  <rect x="120" y="64" width="120" height="32" rx="6" fill="#eef4fa" stroke="#9fb7cc"/>
+  <text x="130" y="85" font-size="12" fill="#333">① 락 + 토큰 33</text>
+  <rect x="250" y="64" width="250" height="32" rx="6" fill="#fdecec" stroke="#d98c8c"/>
+  <text x="262" y="85" font-size="12" fill="#8a2a2a">② 프로세스 멈춤 (GC 등)</text>
+  <rect x="580" y="64" width="150" height="32" rx="6" fill="#eef4fa" stroke="#9fb7cc"/>
+  <text x="590" y="85" font-size="12" fill="#333">⑤ 토큰 33으로 쓰기</text>
+
+  <!-- 락 -->
+  <rect x="120" y="156" width="190" height="28" rx="6" fill="#fff6e5" stroke="#d4b48c"/>
+  <text x="130" y="175" font-size="12" fill="#6b4a1c">A의 락 (TTL)</text>
+  <text x="318" y="175" font-size="12" font-weight="700" fill="#8a2a2a">③ 만료</text>
+  <rect x="372" y="156" width="190" height="28" rx="6" fill="#eaf5ec" stroke="#8cbf96"/>
+  <text x="382" y="175" font-size="12" fill="#2f6b3a">B의 락</text>
+
+  <!-- 작업자 B -->
+  <rect x="372" y="244" width="190" height="32" rx="6" fill="#eaf5ec" stroke="#8cbf96"/>
+  <text x="382" y="265" font-size="12" fill="#333">④ 락 + 토큰 34로 쓰기</text>
+
+  <!-- 저장소 -->
+  <rect x="372" y="334" width="190" height="32" rx="6" fill="#eaf5ec" stroke="#8cbf96"/>
+  <text x="382" y="355" font-size="12" fill="#2f6b3a">34 받아들임 (최근 토큰 34)</text>
+  <rect x="580" y="334" width="150" height="32" rx="6" fill="#fdecec" stroke="#d98c8c"/>
+  <text x="590" y="355" font-size="12" font-weight="700" fill="#8a2a2a">33 &lt; 34 → 거절</text>
+
+  <!-- 화살표 -->
+  <line x1="467" y1="276" x2="467" y2="330" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="655" y1="96" x2="655" y2="330" stroke="#555" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#arr)"/>
+
+  <text x="120" y="400" font-size="12" fill="#666">A는 멈춘 동안 락이 풀린 줄 모릅니다. 락이 막지 못한 늦은 쓰기를 저장소가 토큰 번호로 걸러 냅니다.</text>
+</svg>
