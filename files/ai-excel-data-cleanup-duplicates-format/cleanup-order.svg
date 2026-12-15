@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+  <rect x="10" y="12" width="740" height="140" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="24" y="36" font-size="14" font-weight="700" fill="#3b5b78">먼저: 형식 맞추기</text>
+  <rect x="10" y="184" width="740" height="134" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="568" y="240" font-size="14" font-weight="700" fill="#8a5a24">나중: 중복 다루기</text>
+  <text x="568" y="264" font-size="12" fill="#6b4a22">엑셀은 셀에 나타나는</text>
+  <text x="568" y="282" font-size="12" fill="#6b4a22">내용으로 중복을 비교</text>
+  <rect x="20" y="50" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="32" y="74" font-size="13" font-weight="700" fill="#333">① 원본 복사</text>
+  <text x="32" y="98" font-size="12" fill="#444">다른 시트나</text>
+  <text x="32" y="116" font-size="12" fill="#444">파일에 복사해 두기</text>
+  <line x1="181" y1="92" x2="197" y2="92" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="200" y="50" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="212" y="74" font-size="13" font-weight="700" fill="#333">② 문제 유형 찾기</text>
+  <text x="212" y="98" font-size="12" fill="#444">섞인 표기를 적고</text>
+  <text x="212" y="116" font-size="12" fill="#444">규칙표 받기</text>
+  <line x1="361" y1="92" x2="377" y2="92" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="380" y="50" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="392" y="74" font-size="13" font-weight="700" fill="#333">③ 형식 통일</text>
+  <text x="392" y="98" font-size="12" fill="#444">보조 열에 수식</text>
+  <text x="392" y="116" font-size="12" fill="#444">공백·날짜·금액</text>
+  <line x1="541" y1="92" x2="557" y2="92" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="560" y="50" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="572" y="74" font-size="13" font-weight="700" fill="#333">④ 값으로 붙여넣기</text>
+  <text x="572" y="98" font-size="12" fill="#444">수식을 값으로 바꿔</text>
+  <text x="572" y="116" font-size="12" fill="#444">원래 열과 교체</text>
+  <path d="M640,134 V168 H100 V216" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="20" y="220" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="32" y="244" font-size="13" font-weight="700" fill="#333">⑤ 중복 표시</text>
+  <text x="32" y="268" font-size="12" fill="#444">기준을 정하고</text>
+  <text x="32" y="286" font-size="12" fill="#444">표시만 하기</text>
+  <line x1="181" y1="262" x2="197" y2="262" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="200" y="220" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="212" y="244" font-size="13" font-weight="700" fill="#333">⑥ 중복 제거</text>
+  <text x="212" y="268" font-size="12" fill="#444">눈으로 확인한</text>
+  <text x="212" y="286" font-size="12" fill="#444">뒤에 제거</text>
+  <line x1="361" y1="262" x2="377" y2="262" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="380" y="220" width="160" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="392" y="244" font-size="13" font-weight="700" fill="#333">⑦ 검산</text>
+  <text x="392" y="268" font-size="12" fill="#444">행 수와 합계</text>
+  <text x="392" y="286" font-size="12" fill="#444">전후 비교</text>
+</svg>
