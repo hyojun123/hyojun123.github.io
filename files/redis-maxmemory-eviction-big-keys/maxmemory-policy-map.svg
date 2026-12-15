@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text x="16" y="30" font-size="14" font-weight="700" fill="#333">maxmemory-policy 8가지 (Redis 7.4): 누구를 후보로, 무엇을 기준으로 지우나</text>
+
+  <!-- 머리 행 -->
+  <rect x="16" y="48" width="200" height="56" rx="8" fill="#f2f2f2" stroke="#bbb"/>
+  <text x="28" y="72" font-size="13" font-weight="700" fill="#333">지울 키를 고르는 기준</text>
+  <text x="28" y="92" font-size="12" fill="#555">(아래로) × 후보 범위(옆으로)</text>
+
+  <rect x="226" y="48" width="254" height="56" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="238" y="72" font-size="13" font-weight="700" fill="#3b5b78">allkeys-*: 모든 키가 후보</text>
+  <text x="238" y="92" font-size="12" fill="#444">TTL 없는 키도 지워질 수 있음</text>
+
+  <rect x="490" y="48" width="254" height="56" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="502" y="72" font-size="13" font-weight="700" fill="#2f6b2f">volatile-*: TTL 있는 키만 후보</text>
+  <text x="502" y="92" font-size="12" fill="#444">TTL 없는 키는 지워지지 않음</text>
+
+  <!-- LRU -->
+  <rect x="16" y="114" width="200" height="50" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="135" font-size="13" font-weight="700" fill="#333">LRU</text>
+  <text x="28" y="153" font-size="12" fill="#444">가장 오래 안 쓴 키부터</text>
+  <rect x="226" y="114" width="254" height="50" rx="8" fill="#fff" stroke="#9fb7cc"/>
+  <text x="238" y="144" font-size="13" font-weight="700" fill="#3b5b78">allkeys-lru</text>
+  <rect x="490" y="114" width="254" height="50" rx="8" fill="#fff" stroke="#5a9a5a"/>
+  <text x="502" y="144" font-size="13" font-weight="700" fill="#2f6b2f">volatile-lru</text>
+
+  <!-- LFU -->
+  <rect x="16" y="174" width="200" height="50" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="195" font-size="13" font-weight="700" fill="#333">LFU</text>
+  <text x="28" y="213" font-size="12" fill="#444">가장 드물게 쓴 키부터</text>
+  <rect x="226" y="174" width="254" height="50" rx="8" fill="#fff" stroke="#9fb7cc"/>
+  <text x="238" y="204" font-size="13" font-weight="700" fill="#3b5b78">allkeys-lfu</text>
+  <rect x="490" y="174" width="254" height="50" rx="8" fill="#fff" stroke="#5a9a5a"/>
+  <text x="502" y="204" font-size="13" font-weight="700" fill="#2f6b2f">volatile-lfu</text>
+
+  <!-- random -->
+  <rect x="16" y="234" width="200" height="50" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="255" font-size="13" font-weight="700" fill="#333">random</text>
+  <text x="28" y="273" font-size="12" fill="#444">무작위로</text>
+  <rect x="226" y="234" width="254" height="50" rx="8" fill="#fff" stroke="#9fb7cc"/>
+  <text x="238" y="264" font-size="13" font-weight="700" fill="#3b5b78">allkeys-random</text>
+  <rect x="490" y="234" width="254" height="50" rx="8" fill="#fff" stroke="#5a9a5a"/>
+  <text x="502" y="264" font-size="13" font-weight="700" fill="#2f6b2f">volatile-random</text>
+
+  <!-- ttl -->
+  <rect x="16" y="294" width="200" height="50" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="315" font-size="13" font-weight="700" fill="#333">TTL</text>
+  <text x="28" y="333" font-size="12" fill="#444">남은 TTL이 가장 짧은 키부터</text>
+  <rect x="226" y="294" width="254" height="50" rx="8" fill="#fafafa" stroke="#ccc" stroke-dasharray="5 4"/>
+  <text x="238" y="324" font-size="12" fill="#888">(해당 정책 없음)</text>
+  <rect x="490" y="294" width="254" height="50" rx="8" fill="#fff" stroke="#5a9a5a"/>
+  <text x="502" y="324" font-size="13" font-weight="700" fill="#2f6b2f">volatile-ttl</text>
+
+  <!-- noeviction -->
+  <rect x="16" y="360" width="728" height="54" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="28" y="383" font-size="13" font-weight="700" fill="#6b5600">noeviction (기본값): 아무 키도 지우지 않음</text>
+  <text x="28" y="403" font-size="12" fill="#444">메모리가 차면 메모리를 더 쓰는 명령에 오류를 돌려줌. volatile-*도 TTL 있는 키가 없으면 똑같이 동작</text>
+</svg>
