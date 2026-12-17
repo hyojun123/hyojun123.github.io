@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#333">일정 변경 안내 메일 프롬프트를 둘로 나누면</text>
+
+  <rect x="20" y="50" width="350" height="190" rx="10" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="36" y="76" font-size="14" font-weight="700" fill="#3b5b78">고정 부분 (늘 같음)</text>
+  <text x="36" y="104" font-size="12" fill="#444">· 일정 변경 안내 메일을 써 줘</text>
+  <text x="36" y="128" font-size="12" fill="#444">· 말투: 정중하게, 5문장 이내</text>
+  <text x="36" y="152" font-size="12" fill="#444">· 구성: 사과 한 문장, 바뀐 일정,</text>
+  <text x="36" y="170" font-size="12" fill="#444">  상대가 확인해 줄 일, 맺음말</text>
+  <text x="36" y="194" font-size="12" fill="#444">· 제목 한 줄도 함께</text>
+  <text x="36" y="224" font-size="12" font-weight="700" fill="#3b5b78">→ 모음에 저장해 둔다</text>
+
+  <rect x="390" y="50" width="350" height="190" rx="10" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="406" y="76" font-size="14" font-weight="700" fill="#6b5600">빈칸 (매번 바뀜)</text>
+  <text x="406" y="104" font-size="12" fill="#444">· [받는 사람과 관계]</text>
+  <text x="406" y="128" font-size="12" fill="#444">· [원래 일정]</text>
+  <text x="406" y="152" font-size="12" fill="#444">· [새 일정]</text>
+  <text x="406" y="176" font-size="12" fill="#444">· [이유]</text>
+  <text x="406" y="224" font-size="12" font-weight="700" fill="#6b5600">→ 쓸 때마다 채운다</text>
+
+  <text x="20" y="272" font-size="12" fill="#444">빈칸에는 실제 이름이나 금액을 남겨 두지 않고, 무엇을 채울지만 적어 둔다.</text>
+</svg>

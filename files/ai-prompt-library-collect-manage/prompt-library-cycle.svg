@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c9a400"/>
+    </marker>
+  </defs>
+  <rect width="760" height="250" fill="#ffffff"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#333">프롬프트 모음을 만들고 관리하는 순서</text>
+
+  <rect x="20" y="56" width="124" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="32" y="80" font-size="13" font-weight="700" fill="#333">1. 모으기</text>
+  <text x="32" y="102" font-size="12" fill="#444">되풀이해서 쓰는</text>
+  <text x="32" y="120" font-size="12" fill="#444">프롬프트 고르기</text>
+
+  <rect x="169" y="56" width="124" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="181" y="80" font-size="13" font-weight="700" fill="#333">2. 빈칸 만들기</text>
+  <text x="181" y="102" font-size="12" fill="#444">바뀌는 부분을</text>
+  <text x="181" y="120" font-size="12" fill="#444">[대괄호]로</text>
+
+  <rect x="318" y="56" width="124" height="80" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="330" y="80" font-size="13" font-weight="700" fill="#6b5600">3. 표에 기록하기</text>
+  <text x="330" y="102" font-size="12" fill="#444">이름·용도·</text>
+  <text x="330" y="120" font-size="12" fill="#444">확인할 점과 함께</text>
+
+  <rect x="467" y="56" width="124" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="479" y="80" font-size="13" font-weight="700" fill="#333">4. 꺼내 쓰기</text>
+  <text x="479" y="102" font-size="12" fill="#444">빈칸을 채워</text>
+  <text x="479" y="120" font-size="12" fill="#444">새 대화에 붙이기</text>
+
+  <rect x="616" y="56" width="124" height="80" rx="8" fill="#fff" stroke="#888"/>
+  <text x="628" y="80" font-size="13" font-weight="700" fill="#333">5. 고치고 정리하기</text>
+  <text x="628" y="102" font-size="12" fill="#444">아쉬운 것은 고치고</text>
+  <text x="628" y="120" font-size="12" fill="#444">안 쓰는 것은 빼기</text>
+
+  <line x1="144" y1="96" x2="165" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="293" y1="96" x2="314" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="442" y1="96" x2="463" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="591" y1="96" x2="612" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <path d="M678,136 L678,186 L380,186 L380,140" fill="none" stroke="#c9a400" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
+  <text x="529" y="208" font-size="12" fill="#6b5600" text-anchor="middle">고친 내용은 표에 다시 적는다</text>
+</svg>
