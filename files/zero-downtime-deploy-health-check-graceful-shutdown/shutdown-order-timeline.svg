@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+
+  <!-- 공통 세로선 -->
+  <line x1="150" y1="34" x2="150" y2="340" stroke="#999" stroke-dasharray="4 3"/>
+  <text x="150" y="24" font-size="12" fill="#444" text-anchor="middle">SIGTERM</text>
+  <line x1="430" y1="34" x2="430" y2="340" stroke="#999" stroke-dasharray="4 3"/>
+  <text x="430" y="24" font-size="12" fill="#444" text-anchor="middle">로드 밸런서가 감지 (최대 2초)</text>
+  <line x1="570" y1="34" x2="570" y2="340" stroke="#999" stroke-dasharray="4 3"/>
+  <text x="570" y="24" font-size="12" fill="#444" text-anchor="middle">3초</text>
+
+  <!-- A: 바로 닫는 경우 -->
+  <text x="20" y="62" font-size="14" font-weight="700" fill="#8a2b2b">SIGTERM을 받자마자 닫는 경우</text>
+  <text x="20" y="100" font-size="12" fill="#444">로드 밸런서</text>
+  <rect x="110" y="84" width="320" height="26" rx="4" fill="#e8f1f8" stroke="#9fb7cc"/>
+  <text x="270" y="102" font-size="12" fill="#333" text-anchor="middle">이 인스턴스로 요청을 계속 보냄</text>
+  <rect x="430" y="84" width="310" height="26" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+  <text x="585" y="102" font-size="12" fill="#666" text-anchor="middle">목록에서 뺌</text>
+  <text x="20" y="140" font-size="12" fill="#444">옛 인스턴스</text>
+  <rect x="110" y="124" width="40" height="26" rx="4" fill="#e6f4e6" stroke="#7fb37f"/>
+  <rect x="150" y="124" width="280" height="26" rx="4" fill="#fbe9e9" stroke="#d08a8a"/>
+  <text x="290" y="142" font-size="12" fill="#8a2b2b" text-anchor="middle">연결을 받지 않음 → 502</text>
+  <text x="158" y="172" font-size="12" fill="#8a2b2b">요청을 보내는 쪽과 받는 쪽이 어긋나는 구간에서 실패가 납니다</text>
+
+  <line x1="20" y1="194" x2="740" y2="194" stroke="#ddd"/>
+
+  <!-- B: 기다렸다 닫는 경우 -->
+  <text x="20" y="224" font-size="14" font-weight="700" fill="#2b6b3a">헬스 체크에 실패로 답하고 기다렸다 닫는 경우</text>
+  <text x="20" y="262" font-size="12" fill="#444">로드 밸런서</text>
+  <rect x="110" y="246" width="320" height="26" rx="4" fill="#e8f1f8" stroke="#9fb7cc"/>
+  <text x="270" y="264" font-size="12" fill="#333" text-anchor="middle">이 인스턴스로 요청을 계속 보냄</text>
+  <rect x="430" y="246" width="310" height="26" rx="4" fill="#f3f3f3" stroke="#bbb"/>
+  <text x="585" y="264" font-size="12" fill="#666" text-anchor="middle">목록에서 뺌</text>
+  <text x="20" y="302" font-size="12" fill="#444">옛 인스턴스</text>
+  <rect x="110" y="286" width="40" height="26" rx="4" fill="#e6f4e6" stroke="#7fb37f"/>
+  <rect x="150" y="286" width="420" height="26" rx="4" fill="#e6f4e6" stroke="#7fb37f"/>
+  <text x="360" y="304" font-size="12" fill="#2b6b3a" text-anchor="middle">/healthz는 503, 일반 요청은 계속 처리</text>
+  <rect x="570" y="286" width="170" height="26" rx="4" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="655" y="304" font-size="12" fill="#6b5600" text-anchor="middle">server.close() → 종료</text>
+  <text x="158" y="334" font-size="12" fill="#2b6b3a">로드 밸런서가 뺀 뒤에 닫으므로 어긋나는 구간이 없습니다</text>
+
+  <line x1="110" y1="356" x2="736" y2="356" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="110" y="372" font-size="12" fill="#444">시간</text>
+</svg>
