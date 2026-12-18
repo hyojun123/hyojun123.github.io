@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" fill="#ffffff"/>
+
+  <rect x="16" y="16" width="356" height="268" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#8a5a24">같은 대화에서 되묻기</text>
+  <rect x="40" y="60" width="308" height="48" rx="8" fill="#fff" stroke="#888"/>
+  <text x="52" y="89" font-size="12" fill="#444">첫 답: “신청 기한은 30일입니다”</text>
+  <line x1="194" y1="108" x2="194" y2="130" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="40" y="134" width="308" height="48" rx="8" fill="#fff" stroke="#888"/>
+  <text x="52" y="163" font-size="12" fill="#444">질문: “30일 맞아?”</text>
+  <line x1="194" y1="182" x2="194" y2="204" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="40" y="208" width="308" height="60" rx="8" fill="#fbf0f0" stroke="#c08080"/>
+  <text x="52" y="232" font-size="13" font-weight="700" fill="#8a3030">첫 답이 그대로 보임</text>
+  <text x="52" y="253" font-size="12" fill="#444">앞의 답에 끌려갈 수 있음</text>
+
+  <rect x="388" y="16" width="356" height="268" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="404" y="42" font-size="14" font-weight="700" fill="#3b5b78">새 대화에서 따로 묻기</text>
+  <rect x="412" y="60" width="308" height="48" rx="8" fill="#fff" stroke="#888"/>
+  <text x="424" y="89" font-size="12" fill="#444">첫 답은 보여 주지 않음</text>
+  <line x1="566" y1="108" x2="566" y2="130" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="412" y="134" width="308" height="48" rx="8" fill="#fff" stroke="#888"/>
+  <text x="424" y="163" font-size="12" fill="#444">질문: “신청 기한은 며칠이야?”</text>
+  <line x1="566" y1="182" x2="566" y2="204" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="412" y="208" width="308" height="60" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="424" y="232" font-size="13" font-weight="700" fill="#2f6b2f">두 답을 내가 비교</text>
+  <text x="424" y="253" font-size="12" fill="#444">다르면 원문부터 확인할 신호</text>
+</svg>

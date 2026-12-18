@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333">AI 답을 업무에 쓰기 전 확인 흐름</text>
+
+  <rect x="24" y="52" width="160" height="88" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="36" y="76" font-size="13" font-weight="700" fill="#3b5b78">① 문장 고르기</text>
+  <text x="36" y="99" font-size="12" fill="#444">내가 실제로 쓸</text>
+  <text x="36" y="118" font-size="12" fill="#444">사실 문장만</text>
+
+  <rect x="208" y="52" width="160" height="88" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="220" y="76" font-size="13" font-weight="700" fill="#3b5b78">② 출처 요청</text>
+  <text x="220" y="99" font-size="12" fill="#444">문장마다 주소와</text>
+  <text x="220" y="118" font-size="12" fill="#444">근거 문장 받기</text>
+
+  <rect x="392" y="52" width="160" height="88" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="404" y="76" font-size="13" font-weight="700" fill="#3b5b78">③ 원문 대조</text>
+  <text x="404" y="99" font-size="12" fill="#444">직접 열어 숫자,</text>
+  <text x="404" y="118" font-size="12" fill="#444">시점, 조건 비교</text>
+
+  <rect x="576" y="52" width="160" height="88" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="588" y="76" font-size="13" font-weight="700" fill="#3b5b78">④ 교차 확인</text>
+  <text x="588" y="99" font-size="12" fill="#444">새 대화와 다른</text>
+  <text x="588" y="118" font-size="12" fill="#444">자료로 다시 확인</text>
+
+  <line x1="184" y1="96" x2="204" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="368" y1="96" x2="388" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="552" y1="96" x2="572" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <path d="M656,140 L656,178 L132,178 L132,212" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="380" y1="178" x2="380" y2="212" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="628" y1="178" x2="628" y2="212" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="24" y="216" width="216" height="90" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="36" y="240" font-size="13" font-weight="700" fill="#2f6b2f">확인됨</text>
+  <text x="36" y="264" font-size="12" fill="#444">원문과 내용이 같음</text>
+  <text x="36" y="286" font-size="12" fill="#444">→ 출처를 달고 사용</text>
+
+  <rect x="272" y="216" width="216" height="90" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="284" y="240" font-size="13" font-weight="700" fill="#6b5600">다름</text>
+  <text x="284" y="264" font-size="12" fill="#444">숫자, 시점, 조건이 어긋남</text>
+  <text x="284" y="286" font-size="12" fill="#444">→ 원문대로 고쳐서 사용</text>
+
+  <rect x="520" y="216" width="216" height="90" rx="8" fill="#fbf0f0" stroke="#c08080"/>
+  <text x="532" y="240" font-size="13" font-weight="700" fill="#8a3030">못 찾음</text>
+  <text x="532" y="264" font-size="12" fill="#444">근거가 되는 원문이 없음</text>
+  <text x="532" y="286" font-size="12" fill="#444">→ 빼거나 담당자에게 문의</text>
+</svg>
