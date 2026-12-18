@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+
+  <rect x="16" y="16" width="476" height="328" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#3b5b78">앱 서버</text>
+  <rect x="560" y="16" width="184" height="328" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="576" y="42" font-size="14" font-weight="700" fill="#8a5a24">플래그 저장소 (Redis)</text>
+
+  <rect x="36" y="66" width="160" height="66" rx="8" fill="#fff" stroke="#888"/>
+  <text x="48" y="92" font-size="13" font-weight="700" fill="#333">사용자 요청</text>
+  <text x="48" y="114" font-size="12" fill="#444">isOn('coupon', id)</text>
+
+  <rect x="290" y="66" width="182" height="66" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="302" y="92" font-size="13" font-weight="700" fill="#2f6b2f">메모리</text>
+  <text x="302" y="114" font-size="12" fill="#444">마지막 정상 값</text>
+  <line x1="196" y1="99" x2="286" y2="99" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="208" y="90" font-size="12" fill="#666">요청은 여기만</text>
+
+  <rect x="290" y="186" width="182" height="66" rx="8" fill="#fff" stroke="#888"/>
+  <text x="302" y="212" font-size="13" font-weight="700" fill="#333">새로 고침 + 검증</text>
+  <text x="302" y="234" font-size="12" fill="#444">잘못된 값은 버림</text>
+  <line x1="381" y1="186" x2="381" y2="136" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="390" y="165" font-size="12" fill="#666">통과하면 교체</text>
+
+  <rect x="36" y="186" width="160" height="66" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="48" y="212" font-size="13" font-weight="700" fill="#6b5600">로컬 파일</text>
+  <text x="48" y="234" font-size="12" fill="#444">재시작할 때 읽음</text>
+  <line x1="290" y1="219" x2="200" y2="219" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="222" y="210" font-size="12" fill="#666">사본 저장</text>
+
+  <rect x="576" y="186" width="152" height="66" rx="8" fill="#fff" stroke="#888"/>
+  <text x="588" y="212" font-size="13" font-weight="700" fill="#333">플래그 문서</text>
+  <text x="588" y="234" font-size="12" fill="#444">버전 + 전체 플래그</text>
+  <line x1="472" y1="208" x2="572" y2="208" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="498" y="199" font-size="12" fill="#666">폴링 5초</text>
+  <line x1="576" y1="234" x2="476" y2="234" stroke="#555" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <text x="504" y="254" font-size="12" fill="#666">Pub/Sub</text>
+
+  <rect x="36" y="286" width="436" height="40" rx="8" fill="#fff" stroke="#888"/>
+  <text x="48" y="311" font-size="12" fill="#444"><tspan font-weight="700">메모리도 파일도 없으면</tspan> 코드에 적어 둔 기본값을 쓴다</text>
+</svg>
