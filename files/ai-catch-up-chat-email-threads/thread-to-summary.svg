@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#333">밀린 대화 (메시지 8개)</text>
+  <text x="440" y="30" font-size="14" font-weight="700" fill="#333">복귀한 사람이 볼 정리</text>
+  <rect x="20" y="46" width="310" height="36" rx="6" fill="#f2f2f2" stroke="#999"/>
+  <text x="32" y="69" font-size="12" font-weight="700" fill="#333">[1]</text><text x="58" y="69" font-size="12" fill="#666">12/14</text><text x="100" y="69" font-size="12" fill="#444">공개일은 12/22로 하시죠</text>
+  <rect x="20" y="92" width="310" height="36" rx="6" fill="#fff" stroke="#bbb"/>
+  <text x="32" y="115" font-size="12" font-weight="700" fill="#333">[2]</text><text x="58" y="115" font-size="12" fill="#666">12/14</text><text x="100" y="115" font-size="12" fill="#444">디자인팀에 전달하겠습니다</text>
+  <rect x="20" y="138" width="310" height="36" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="32" y="161" font-size="12" font-weight="700" fill="#333">[3]</text><text x="58" y="161" font-size="12" fill="#666">12/15</text><text x="100" y="161" font-size="12" fill="#444">가격표는 지난번 파일 그대로?</text>
+  <rect x="20" y="184" width="310" height="36" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="32" y="207" font-size="12" font-weight="700" fill="#333">[4]</text><text x="58" y="207" font-size="12" fill="#666">12/15</text><text x="100" y="207" font-size="12" fill="#444">새 가격표가 좋을 것 같아요</text>
+  <rect x="20" y="230" width="310" height="36" rx="6" fill="#eaf3fb" stroke="#4a7fb0"/>
+  <text x="32" y="253" font-size="12" font-weight="700" fill="#333">[5]</text><text x="58" y="253" font-size="12" fill="#666">12/16</text><text x="100" y="253" font-size="12" fill="#444">공개일은 12/29로 옮깁니다</text>
+  <rect x="20" y="276" width="310" height="36" rx="6" fill="#fff" stroke="#bbb"/>
+  <text x="32" y="299" font-size="12" font-weight="700" fill="#333">[6]</text><text x="58" y="299" font-size="12" fill="#666">12/16</text><text x="100" y="299" font-size="12" fill="#444">변경된 날짜 전달했습니다</text>
+  <rect x="20" y="322" width="310" height="36" rx="6" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="32" y="345" font-size="12" font-weight="700" fill="#333">[7]</text><text x="58" y="345" font-size="12" fill="#666">12/17</text><text x="100" y="345" font-size="12" fill="#444">최 주임님, 문구 초안 부탁드려요</text>
+  <rect x="20" y="368" width="310" height="36" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="32" y="391" font-size="12" font-weight="700" fill="#333">[8]</text><text x="58" y="391" font-size="12" fill="#666">12/18</text><text x="100" y="391" font-size="12" fill="#444">가격표는 월요일에 다시</text>
+  <rect x="440" y="46" width="300" height="80" rx="8" fill="#eaf3fb" stroke="#4a7fb0"/>
+  <text x="454" y="69" font-size="13" font-weight="700" fill="#333">결정 사항</text>
+  <text x="454" y="91" font-size="12" fill="#444">공개일 12/29 — 근거 [5]</text>
+  <text x="454" y="110" font-size="12" fill="#444">이전 결정 12/22 [1]은 바뀜</text>
+  <rect x="440" y="176" width="300" height="80" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="454" y="199" font-size="13" font-weight="700" fill="#333">미결 사항</text>
+  <text x="454" y="221" font-size="12" fill="#444">어떤 가격표를 쓸지 — 근거 [3][4][8]</text>
+  <text x="454" y="240" font-size="12" fill="#444">의견만 있고 결론은 없음</text>
+  <rect x="440" y="306" width="300" height="80" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="454" y="329" font-size="13" font-weight="700" fill="#333">내 할 일</text>
+  <text x="454" y="351" font-size="12" fill="#444">문의 답변 문구 초안, 12/23까지</text>
+  <text x="454" y="370" font-size="12" fill="#444">근거 [7]</text>
+  <line x1="330" y1="64" x2="436" y2="72" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <line x1="330" y1="248" x2="436" y2="104" stroke="#4a7fb0" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="330" y1="156" x2="436" y2="200" stroke="#c9a400" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="330" y1="202" x2="436" y2="216" stroke="#c9a400" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="330" y1="386" x2="436" y2="240" stroke="#c9a400" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="330" y1="340" x2="436" y2="346" stroke="#5a9a5a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="440" y="412" font-size="12" fill="#666">점선: 나중에 바뀐 결정 / 흰색 칸: 참고만 할 메시지</text>
+</svg>
