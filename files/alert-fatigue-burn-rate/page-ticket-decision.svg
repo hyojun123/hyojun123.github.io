@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="760" height="350" fill="#ffffff"/>
+<text x="16" y="28" font-size="14" font-weight="700" fill="#333" text-anchor="start">새 알림을 만들 때 묻는 순서</text>
+<rect x="16" y="50" width="196" height="70" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+<text x="28" y="78" font-size="13" font-weight="700" fill="#3b5b78" text-anchor="start">① 사용자가 겪는 문제인가?</text>
+<text x="28" y="102" font-size="12" font-weight="400" fill="#444" text-anchor="start">곧 겪을 게 확실한 원인도 포함</text>
+<rect x="16" y="172" width="196" height="64" rx="8" fill="#f4f4f4" stroke="#888"/>
+<text x="28" y="198" font-size="13" font-weight="700" fill="#333" text-anchor="start">대시보드에만 둡니다</text>
+<text x="28" y="220" font-size="12" font-weight="400" fill="#444" text-anchor="start">원인을 찾을 때 봅니다</text>
+<line x1="76" y1="120" x2="76" y2="168" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="86" y="149" font-size="12" font-weight="400" fill="#666" text-anchor="start">아니요</text>
+<line x1="212" y1="85" x2="262" y2="85" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="237" y="76" font-size="12" font-weight="400" fill="#666" text-anchor="middle">예</text>
+<rect x="266" y="50" width="196" height="70" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+<text x="278" y="78" font-size="13" font-weight="700" fill="#3b5b78" text-anchor="start">② 사람이 할 일이 있나?</text>
+<text x="278" y="102" font-size="12" font-weight="400" fill="#444" text-anchor="start">판단이 필요한 조치인지 확인</text>
+<rect x="266" y="172" width="196" height="64" rx="8" fill="#f4f4f4" stroke="#888"/>
+<text x="278" y="198" font-size="13" font-weight="700" fill="#333" text-anchor="start">자동화하거나 지웁니다</text>
+<text x="278" y="220" font-size="12" font-weight="400" fill="#444" text-anchor="start">기계적으로 대응할 일입니다</text>
+<line x1="326" y1="120" x2="326" y2="168" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="336" y="149" font-size="12" font-weight="400" fill="#666" text-anchor="start">아니요</text>
+<line x1="462" y1="85" x2="512" y2="85" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="487" y="76" font-size="12" font-weight="400" fill="#666" text-anchor="middle">예</text>
+<rect x="516" y="50" width="196" height="70" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+<text x="528" y="78" font-size="13" font-weight="700" fill="#3b5b78" text-anchor="start">③ 아침까지 못 기다리나?</text>
+<text x="528" y="102" font-size="12" font-weight="400" fill="#444" text-anchor="start">기다리면 예산이 바닥나는 속도</text>
+<rect x="516" y="172" width="196" height="64" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+<text x="528" y="198" font-size="13" font-weight="700" fill="#6b5600" text-anchor="start">티켓</text>
+<text x="528" y="220" font-size="12" font-weight="400" fill="#444" text-anchor="start">근무 시간에 처리합니다</text>
+<line x1="576" y1="120" x2="576" y2="168" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="586" y="149" font-size="12" font-weight="400" fill="#666" text-anchor="start">아니요</text>
+<path d="M712,85 L736,85 L736,300 L716,300" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="728" y="150" font-size="12" font-weight="400" fill="#666" text-anchor="end">예</text>
+<rect x="516" y="268" width="196" height="64" rx="8" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="528" y="294" font-size="13" font-weight="700" fill="#8a3a28" text-anchor="start">호출</text>
+<text x="528" y="316" font-size="12" font-weight="400" fill="#444" text-anchor="start">지금 사람을 깨웁니다</text>
+</svg>

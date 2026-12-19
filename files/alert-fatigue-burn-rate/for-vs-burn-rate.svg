@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="16" y="28" font-size="14" font-weight="700" fill="#333" text-anchor="start">규칙 B: 1분 실패율이 0.1% 이상인 상태가 10분 이어지면 울림</text>
+<line x1="60" y1="150" x2="690" y2="150" stroke="#888"/>
+<text x="52" y="154" font-size="11" font-weight="400" fill="#666" text-anchor="end">0%</text>
+<text x="52" y="64" font-size="11" font-weight="400" fill="#666" text-anchor="end">10%</text>
+<text x="60" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0분</text>
+<text x="165" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">5분</text>
+<text x="270" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">10분</text>
+<text x="375" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">15분</text>
+<text x="480" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">20분</text>
+<text x="585" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">25분</text>
+<text x="690" y="168" font-size="11" font-weight="400" fill="#666" text-anchor="middle">30분</text>
+<rect x="61" y="59.4" width="19" height="90.6" fill="#d98c7a"/>
+<rect x="82" y="62.0" width="19" height="88.0" fill="#d98c7a"/>
+<rect x="103" y="58.9" width="19" height="91.1" fill="#d98c7a"/>
+<rect x="166" y="58.7" width="19" height="91.3" fill="#d98c7a"/>
+<rect x="187" y="61.3" width="19" height="88.7" fill="#d98c7a"/>
+<rect x="208" y="57.7" width="19" height="92.3" fill="#d98c7a"/>
+<rect x="271" y="59.6" width="19" height="90.4" fill="#d98c7a"/>
+<rect x="292" y="58.3" width="19" height="91.7" fill="#d98c7a"/>
+<rect x="313" y="59.6" width="19" height="90.4" fill="#d98c7a"/>
+<rect x="376" y="60.5" width="19" height="89.5" fill="#d98c7a"/>
+<rect x="397" y="60.4" width="19" height="89.6" fill="#d98c7a"/>
+<rect x="418" y="59.8" width="19" height="90.2" fill="#d98c7a"/>
+<rect x="481" y="59.2" width="19" height="90.8" fill="#d98c7a"/>
+<rect x="502" y="57.9" width="19" height="92.1" fill="#d98c7a"/>
+<rect x="523" y="59.1" width="19" height="90.9" fill="#d98c7a"/>
+<rect x="586" y="62.2" width="19" height="87.8" fill="#d98c7a"/>
+<rect x="607" y="58.0" width="19" height="92.0" fill="#d98c7a"/>
+<rect x="628" y="59.7" width="19" height="90.3" fill="#d98c7a"/>
+<text x="60" y="192" font-size="12" font-weight="700" fill="#333" text-anchor="start">이어진 시간</text>
+<rect x="61" y="200" width="61" height="22" rx="4" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="91" y="215" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="middle">3분</text>
+<text x="144" y="215" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0으로</text>
+<rect x="166" y="200" width="61" height="22" rx="4" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="196" y="215" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="middle">3분</text>
+<text x="249" y="215" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0으로</text>
+<rect x="271" y="200" width="61" height="22" rx="4" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="301" y="215" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="middle">3분</text>
+<text x="354" y="215" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0으로</text>
+<rect x="376" y="200" width="61" height="22" rx="4" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="406" y="215" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="middle">3분</text>
+<text x="459" y="215" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0으로</text>
+<rect x="481" y="200" width="61" height="22" rx="4" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="511" y="215" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="middle">3분</text>
+<text x="564" y="215" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0으로</text>
+<rect x="586" y="200" width="61" height="22" rx="4" fill="#fbeeea" stroke="#d98c7a"/>
+<text x="616" y="215" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="middle">3분</text>
+<text x="669" y="215" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0으로</text>
+<text x="60" y="244" font-size="12" font-weight="400" fill="#8a3a28" text-anchor="start">2분 쉬는 동안 시간이 0으로 돌아가 10분을 채우지 못합니다. 90분 내내 울리지 않았습니다.</text>
+<text x="16" y="286" font-size="14" font-weight="700" fill="#333" text-anchor="start">규칙 D·E: 최근 1시간 실패율이 1.44%(소진 속도 14.4)를 넘으면 울림</text>
+<line x1="60" y1="440" x2="690" y2="440" stroke="#888"/>
+<text x="52" y="444" font-size="11" font-weight="400" fill="#666" text-anchor="end">0%</text>
+<text x="52" y="319" font-size="11" font-weight="400" fill="#666" text-anchor="end">4%</text>
+<text x="60" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">0분</text>
+<text x="165" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">5분</text>
+<text x="270" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">10분</text>
+<text x="375" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">15분</text>
+<text x="480" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">20분</text>
+<text x="585" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">25분</text>
+<text x="690" y="458" font-size="11" font-weight="400" fill="#666" text-anchor="middle">30분</text>
+<line x1="60" y1="395.0" x2="690" y2="395.0" stroke="#c9a400" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="690" y="411.0" font-size="12" font-weight="400" fill="#6b5600" text-anchor="end">기준 1.44%</text>
+<polyline points="60,440 81,434.4 102,429.1 123,423.4 144,423.4 165,423.4 186,418.1 207,412.8 228,407.2 249,407.2 270,407.2 291,401.9 312,396.2 333,390.9 354,390.9 375,390.9 396,385.6 417,380.3 438,375.0 459,375.0 480,375.3 501,370.0 522,364.4 543,359.1 564,359.1 585,359.4 606,354.1 627,348.8 648,343.4 669,343.4 690,343.8" fill="none" stroke="#3b5b78" stroke-width="2.2"/>
+<circle cx="333" cy="390.9" r="5" fill="#2f6b2f"/>
+<text x="325" y="378.9375" font-size="13" font-weight="700" fill="#2f6b2f" text-anchor="end">13분에 울림</text>
+<text x="60" y="484" font-size="12" font-weight="400" fill="#3b5b78" text-anchor="start">실패한 요청이 창 안에 계속 쌓이므로 중간에 쉬어도 사라지지 않습니다. (예제 시드 1의 값)</text>
+</svg>
