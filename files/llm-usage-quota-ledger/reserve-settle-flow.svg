@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="350" fill="#ffffff"/>
+
+  <rect x="20" y="130" width="200" height="92" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="32" y="154" font-size="13" font-weight="700" fill="#6b5600">① 예약 (reserved)</text>
+  <text x="32" y="178" font-size="12" fill="#444">입력 500 + 최대 출력 1,500</text>
+  <text x="32" y="200" font-size="12" fill="#444">한도에서 2,000 차감</text>
+
+  <line x1="120" y1="222" x2="120" y2="268" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="130" y="250" font-size="12" fill="#666">남은 한도 부족</text>
+  <rect x="20" y="272" width="200" height="52" rx="8" fill="#f5f5f5" stroke="#888"/>
+  <text x="32" y="294" font-size="13" font-weight="700" fill="#333">거절</text>
+  <text x="32" y="313" font-size="12" fill="#444">모델을 부르지 않음</text>
+
+  <line x1="220" y1="176" x2="266" y2="176" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="270" y="142" width="130" height="68" rx="8" fill="#fff" stroke="#888"/>
+  <text x="282" y="170" font-size="13" font-weight="700" fill="#333">② LLM 호출</text>
+  <text x="282" y="192" font-size="12" fill="#444">트랜잭션 밖에서</text>
+
+  <path d="M400,176 L430,176 L430,62 L476,62" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="400" y1="176" x2="476" y2="176" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M430,176 L430,290 L476,290" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="480" y="22" width="260" height="80" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="492" y="45" font-size="13" font-weight="700" fill="#2f6b2f">③ 정산 (settled)</text>
+  <text x="492" y="67" font-size="12" fill="#444">usage를 받음: 500 + 400</text>
+  <text x="492" y="88" font-size="12" fill="#444">차감 2,000 → 900</text>
+
+  <rect x="480" y="136" width="260" height="80" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="492" y="159" font-size="13" font-weight="700" fill="#3b5b78">③ 반환 (released)</text>
+  <text x="492" y="181" font-size="12" fill="#444">시작하지 않은 것이 확실함</text>
+  <text x="492" y="202" font-size="12" fill="#444">차감 2,000 → 0</text>
+
+  <rect x="480" y="250" width="260" height="80" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="492" y="273" font-size="13" font-weight="700" fill="#8a5a24">③ 모름 (unknown)</text>
+  <text x="492" y="295" font-size="12" fill="#444">타임아웃·끊김·서버 종료</text>
+  <text x="492" y="316" font-size="12" fill="#444">차감 2,000 그대로 유지</text>
+</svg>
