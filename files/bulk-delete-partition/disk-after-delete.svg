@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333" text-anchor="start">절반(300만 건)을 지운 뒤 테이블 파일 크기</text>
+  <text x="24" y="79" font-size="13" font-weight="700" fill="#333" text-anchor="start">지우기 전</text>
+  <rect x="140" y="54" width="250" height="40" rx="4" fill="#cfe3f5" stroke="#888"/>
+  <text x="265" y="79" font-size="12" font-weight="400" fill="#333" text-anchor="middle">오래된 행</text>
+  <rect x="390" y="54" width="250" height="40" rx="4" fill="#8fbce0" stroke="#888"/>
+  <text x="515" y="79" font-size="12" font-weight="400" fill="#333" text-anchor="middle">남길 행</text>
+  <text x="656" y="79" font-size="13" font-weight="700" fill="#333" text-anchor="start">902MB</text>
+  <text x="24" y="135" font-size="13" font-weight="700" fill="#333" text-anchor="start">DELETE 직후</text>
+  <rect x="140" y="110" width="250" height="40" rx="4" fill="#f3c9c4" stroke="#888"/>
+  <text x="265" y="135" font-size="12" font-weight="400" fill="#333" text-anchor="middle">죽은 행 (자리 차지)</text>
+  <rect x="390" y="110" width="250" height="40" rx="4" fill="#8fbce0" stroke="#888"/>
+  <text x="515" y="135" font-size="12" font-weight="400" fill="#333" text-anchor="middle">남길 행</text>
+  <text x="656" y="135" font-size="13" font-weight="700" fill="#333" text-anchor="start">902MB</text>
+  <text x="24" y="191" font-size="13" font-weight="700" fill="#333" text-anchor="start">VACUUM 후</text>
+  <rect x="140" y="166" width="250" height="40" rx="4" fill="#ffffff" stroke="#888" stroke-dasharray="5 4"/>
+  <text x="265" y="191" font-size="12" font-weight="400" fill="#333" text-anchor="middle">빈 공간 (새 행이 다시 씀)</text>
+  <rect x="390" y="166" width="250" height="40" rx="4" fill="#8fbce0" stroke="#888"/>
+  <text x="515" y="191" font-size="12" font-weight="400" fill="#333" text-anchor="middle">남길 행</text>
+  <text x="656" y="191" font-size="13" font-weight="700" fill="#333" text-anchor="start">902MB</text>
+  <text x="24" y="247" font-size="13" font-weight="700" fill="#333" text-anchor="start">파티션 DROP</text>
+  <text x="265" y="247" font-size="12" font-weight="400" fill="#777" text-anchor="middle">파일이 사라짐</text>
+  <rect x="390" y="222" width="250" height="40" rx="4" fill="#8fbce0" stroke="#888"/>
+  <text x="515" y="247" font-size="12" font-weight="400" fill="#333" text-anchor="middle">남길 행</text>
+  <text x="656" y="247" font-size="13" font-weight="700" fill="#333" text-anchor="start">451MB</text>
+  <text x="140" y="286" font-size="12" font-weight="400" fill="#777" text-anchor="start">인덱스 크기는 뺀 값입니다. 예제 환경의 결과입니다.</text>
+</svg>
