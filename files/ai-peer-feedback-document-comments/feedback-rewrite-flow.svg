@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+
+  <!-- 사람 영역 -->
+  <rect x="16" y="16" width="728" height="40" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="380" y="41" font-size="14" font-weight="700" fill="#3b5b78" text-anchor="middle">동료 피드백·문서 코멘트를 AI로 다듬는 순서</text>
+
+  <!-- 1 -->
+  <rect x="24" y="80" width="160" height="150" rx="8" fill="#fff" stroke="#888"/>
+  <text x="36" y="104" font-size="13" font-weight="700" fill="#333">① 거친 메모 쓰기</text>
+  <text x="36" y="130" font-size="12" fill="#444">내가 본 사실</text>
+  <text x="36" y="150" font-size="12" fill="#444">그 일이 준 영향</text>
+  <text x="36" y="170" font-size="12" fill="#444">바라는 것 한 가지</text>
+  <text x="36" y="198" font-size="12" fill="#8a5a24">말투는 신경 쓰지</text>
+  <text x="36" y="216" font-size="12" fill="#8a5a24">않고 내용만</text>
+
+  <!-- 2 -->
+  <rect x="210" y="80" width="160" height="150" rx="8" fill="#fff" stroke="#888"/>
+  <text x="222" y="104" font-size="13" font-weight="700" fill="#333">② 가리고 넣기</text>
+  <text x="222" y="130" font-size="12" fill="#444">이름 → [동료]</text>
+  <text x="222" y="150" font-size="12" fill="#444">평가·인사 정보 빼기</text>
+  <text x="222" y="170" font-size="12" fill="#444">회사가 허용한</text>
+  <text x="222" y="190" font-size="12" fill="#444">도구인지 확인</text>
+  <line x1="184" y1="155" x2="206" y2="155" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 3 -->
+  <rect x="396" y="80" width="160" height="150" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="408" y="104" font-size="13" font-weight="700" fill="#8a5a24">③ AI로 다듬기</text>
+  <text x="408" y="130" font-size="12" fill="#444">관계·상황 알려 주기</text>
+  <text x="408" y="150" font-size="12" fill="#444">사실은 바꾸지 말라고</text>
+  <text x="408" y="170" font-size="12" fill="#444">말하기</text>
+  <text x="408" y="190" font-size="12" fill="#444">버전 2~3개 받기</text>
+  <line x1="370" y1="155" x2="392" y2="155" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 4 -->
+  <rect x="582" y="80" width="160" height="150" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="594" y="104" font-size="13" font-weight="700" fill="#8a5a24">④ 받는 사람 눈으로</text>
+  <text x="594" y="130" font-size="12" fill="#444">어떻게 읽힐지 묻기</text>
+  <text x="594" y="150" font-size="12" fill="#444">애매한 표현 찾기</text>
+  <text x="594" y="170" font-size="12" fill="#444">무엇을 하면 되는지</text>
+  <text x="594" y="190" font-size="12" fill="#444">보이는지 확인</text>
+  <line x1="556" y1="155" x2="578" y2="155" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 5 -->
+  <rect x="210" y="270" width="532" height="84" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="222" y="294" font-size="13" font-weight="700" fill="#6b5600">⑤ 내가 직접 확인하고 보내기</text>
+  <text x="222" y="318" font-size="12" fill="#444">원래 메모와 비교해 사실·요청이 그대로인지, 내 말투로 읽히는지 본 뒤 보냅니다.</text>
+  <text x="222" y="338" font-size="12" fill="#444">감정이 상할 만한 이야기는 글보다 직접 대화를 먼저 고려합니다.</text>
+  <path d="M662,230 L662,250 L476,250 L476,266" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <!-- 되돌아가기 -->
+  <path d="M210,312 L104,312 L104,236" fill="none" stroke="#999" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <text x="24" y="346" font-size="12" fill="#666">요청이 흐려졌으면</text>
+  <text x="24" y="364" font-size="12" fill="#666">①로 돌아가 메모부터</text>
+</svg>
