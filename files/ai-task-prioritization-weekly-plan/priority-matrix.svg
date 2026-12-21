@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="410" fill="#ffffff"/>
+  <text x="250" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#333">급함</text>
+  <text x="580" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#333">덜 급함</text>
+  <text x="46" y="126" text-anchor="middle" font-size="14" font-weight="700" fill="#333">중요</text>
+  <text x="46" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#333">덜 중요</text>
+
+  <rect x="90" y="44" width="320" height="168" rx="8" fill="#fdf1ef" stroke="#d08a80"/>
+  <text x="106" y="70" font-size="14" font-weight="700" fill="#96382b">A. 이번 주에 먼저</text>
+  <text x="106" y="98" font-size="12" fill="#444">비용 정산 제출 (월 18시)</text>
+  <text x="106" y="120" font-size="12" fill="#444">고객사 견적서 회신 (화 12시)</text>
+  <text x="106" y="142" font-size="12" fill="#444">협력사 계약서 검토 의견 (수 12시)</text>
+  <text x="106" y="164" font-size="12" fill="#444">분기 실적 발표 자료 초안 (목 17시)</text>
+
+  <rect x="420" y="44" width="320" height="168" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="436" y="70" font-size="14" font-weight="700" fill="#3b5b78">B. 시간을 정해 두고</text>
+  <text x="436" y="98" font-size="12" fill="#444">신입 교육 자료 개정 (다음 달 초 교육)</text>
+  <text x="436" y="120" font-size="12" fill="#444">업무 자동화 양식 만들기 (마감 없음)</text>
+
+  <rect x="90" y="222" width="320" height="168" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="106" y="248" font-size="14" font-weight="700" fill="#6b5600">C. 줄이거나 조율하고</text>
+  <text x="106" y="276" font-size="12" fill="#444">타 부서에 지난 보고서 전달</text>
+  <text x="106" y="298" font-size="12" fill="#444">(“빨리”라고만 함 → 마감 확인)</text>
+
+  <rect x="420" y="222" width="320" height="168" rx="8" fill="#f5f5f5" stroke="#aaaaaa"/>
+  <text x="436" y="248" font-size="14" font-weight="700" fill="#555">D. 안 해도 되는지 보기</text>
+  <text x="436" y="276" font-size="12" fill="#444">사내 행사 설문 응답 (선택 참여)</text>
+</svg>

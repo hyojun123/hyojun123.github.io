@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="290" fill="#ffffff"/>
+  <text x="30" y="34" font-size="14" font-weight="700" fill="#333">한 주 근무 시간 40시간</text>
+  <rect x="30" y="48" width="245" height="60" fill="#e9e9e9" stroke="#999"/>
+  <text x="152" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#444">회의</text>
+  <text x="152" y="94" text-anchor="middle" font-size="12" fill="#444">14시간</text>
+  <rect x="275" y="48" width="140" height="60" fill="#f5f5f5" stroke="#999"/>
+  <text x="345" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#444">메일·메신저</text>
+  <text x="345" y="94" text-anchor="middle" font-size="12" fill="#444">8시간</text>
+  <rect x="415" y="48" width="70" height="60" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="450" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#6b5600">여유</text>
+  <text x="450" y="94" text-anchor="middle" font-size="12" fill="#6b5600">4시간</text>
+  <rect x="485" y="48" width="245" height="60" fill="#e3eef7" stroke="#6f93b3"/>
+  <text x="607" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#3b5b78">계획에 넣을 수 있는 시간</text>
+  <text x="607" y="94" text-anchor="middle" font-size="12" fill="#3b5b78">14시간</text>
+
+  <text x="30" y="152" font-size="14" font-weight="700" fill="#333">쌓인 일의 예상 시간 17.5시간</text>
+  <rect x="30" y="166" width="245" height="60" fill="#e3eef7" stroke="#6f93b3"/>
+  <text x="152" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#3b5b78">이번 주에 하는 일 6개</text>
+  <text x="152" y="212" text-anchor="middle" font-size="12" fill="#3b5b78">14시간</text>
+  <rect x="275" y="166" width="61" height="60" fill="#fdf1ef" stroke="#d08a80" stroke-dasharray="5 3"/>
+  <text x="305" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#96382b">넘침</text>
+  <text x="305" y="212" text-anchor="middle" font-size="12" fill="#96382b">3.5시간</text>
+  <text x="352" y="192" font-size="12" fill="#444">업무 자동화 양식 만들기 3시간 → 다음 주로</text>
+  <text x="352" y="212" font-size="12" fill="#444">사내 행사 설문 응답 0.5시간 → 이번에는 안 함</text>
+  <text x="30" y="264" font-size="12" fill="#666">막대 길이는 시간에 비례합니다. 숫자는 모두 설명용으로 만든 예시입니다.</text>
+</svg>
