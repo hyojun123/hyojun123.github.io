@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+
+  <!-- 왼쪽: 순서가 엇갈릴 때 -->
+  <rect x="16" y="16" width="356" height="328" rx="10" fill="#fdf3f2" stroke="#d9a39c" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#8e2b20">잠그는 순서가 엇갈릴 때</text>
+  <text x="40" y="70" font-size="13" font-weight="700" fill="#333">송금 A (1 → 2)</text>
+  <text x="210" y="70" font-size="13" font-weight="700" fill="#333">송금 B (2 → 1)</text>
+
+  <rect x="32" y="82" width="152" height="40" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="107" font-size="12" fill="#333">① 계좌 1 잠금 ✓</text>
+  <rect x="202" y="82" width="152" height="40" rx="8" fill="#fff" stroke="#888"/>
+  <text x="214" y="107" font-size="12" fill="#333">① 계좌 2 잠금 ✓</text>
+
+  <rect x="32" y="150" width="152" height="54" rx="8" fill="#fff" stroke="#c0392b"/>
+  <text x="44" y="172" font-size="12" fill="#333">② 계좌 2 요청</text>
+  <text x="44" y="192" font-size="12" fill="#c0392b">B가 가져서 대기</text>
+  <rect x="202" y="150" width="152" height="54" rx="8" fill="#fff" stroke="#c0392b"/>
+  <text x="214" y="172" font-size="12" fill="#333">② 계좌 1 요청</text>
+  <text x="214" y="192" font-size="12" fill="#c0392b">A가 가져서 대기</text>
+  <line x1="184" y1="166" x2="200" y2="166" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arrRed)"/>
+  <line x1="202" y1="190" x2="186" y2="190" stroke="#c0392b" stroke-width="1.6" marker-end="url(#arrRed)"/>
+
+  <rect x="32" y="232" width="322" height="96" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="256" font-size="13" font-weight="700" fill="#333">③ 서로 상대를 기다리는 고리</text>
+  <text x="44" y="280" font-size="12" fill="#444">deadlock_timeout(기본 1s)만큼 기다린 뒤 검사</text>
+  <text x="44" y="300" font-size="12" fill="#444">한쪽을 40P01(deadlock_detected)로 취소</text>
+  <text x="44" y="320" font-size="12" fill="#444">그동안 두 행을 기다리던 다른 요청도 함께 멈춤</text>
+
+  <!-- 오른쪽: id 작은 쪽부터 -->
+  <rect x="388" y="16" width="356" height="328" rx="10" fill="#f1f8f3" stroke="#9cc7a8" stroke-dasharray="6 4"/>
+  <text x="404" y="42" font-size="14" font-weight="700" fill="#256b3a">항상 id가 작은 계좌부터 잠글 때</text>
+  <text x="412" y="70" font-size="13" font-weight="700" fill="#333">송금 A (1 → 2)</text>
+  <text x="582" y="70" font-size="13" font-weight="700" fill="#333">송금 B (2 → 1)</text>
+
+  <rect x="404" y="82" width="152" height="40" rx="8" fill="#fff" stroke="#888"/>
+  <text x="416" y="107" font-size="12" fill="#333">① 계좌 1 잠금 ✓</text>
+  <rect x="574" y="82" width="152" height="40" rx="8" fill="#fff" stroke="#d4a017"/>
+  <text x="586" y="100" font-size="12" fill="#333">① 계좌 1 요청</text>
+  <text x="586" y="116" font-size="12" fill="#8a6a00">A가 끝날 때까지 대기</text>
+
+  <rect x="404" y="150" width="152" height="54" rx="8" fill="#fff" stroke="#888"/>
+  <text x="416" y="172" font-size="12" fill="#333">② 계좌 2 잠금 ✓</text>
+  <text x="416" y="192" font-size="12" fill="#333">COMMIT, 잠금 해제</text>
+  <line x1="556" y1="190" x2="640" y2="226" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="404" y="232" width="322" height="96" rx="8" fill="#fff" stroke="#888"/>
+  <text x="416" y="256" font-size="13" font-weight="700" fill="#333">③ B가 이어서 계좌 1 → 2 순으로 잠금</text>
+  <text x="416" y="280" font-size="12" fill="#444">기다림은 있어도 고리가 생기지 않음</text>
+  <text x="416" y="300" font-size="12" fill="#444">B가 1을 기다리는 동안 2를 쥐고 있지 않기 때문</text>
+  <text x="416" y="320" font-size="12" fill="#444">데드락 0건, 취소·재시도 없음</text>
+</svg>
