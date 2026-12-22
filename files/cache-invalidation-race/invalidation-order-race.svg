@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<rect x="16" y="16" width="356" height="398" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+<text x="32" y="42" font-size="14" font-weight="700" fill="#8a5a24">캐시 삭제 → DB 갱신</text>
+<text x="32" y="62" font-size="12" fill="#444">삭제와 커밋 사이에 읽기가 끼어든다</text>
+<text x="109" y="90" font-size="13" font-weight="700" fill="#333" text-anchor="middle">쓰기 요청</text>
+<text x="279" y="90" font-size="13" font-weight="700" fill="#333" text-anchor="middle">읽기 요청</text>
+<line x1="109" y1="98" x2="109" y2="344" stroke="#bbb" stroke-dasharray="3 3"/>
+<line x1="279" y1="98" x2="279" y2="344" stroke="#bbb" stroke-dasharray="3 3"/>
+<rect x="29" y="104" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="109" y="126" font-size="12" fill="#333" text-anchor="middle">① 캐시 삭제 (DEL)</text>
+<rect x="199" y="152" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="279" y="174" font-size="12" fill="#333" text-anchor="middle">② 캐시 미스</text>
+<rect x="199" y="200" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="279" y="222" font-size="12" fill="#333" text-anchor="middle">③ DB 조회 → 옛 값 v1</text>
+<rect x="29" y="248" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="109" y="270" font-size="12" fill="#333" text-anchor="middle">④ DB 갱신·커밋 v2</text>
+<rect x="199" y="296" width="160" height="34" rx="6" fill="#fdecea" stroke="#c0392b"/>
+<text x="279" y="318" font-size="12" fill="#333" text-anchor="middle">⑤ 캐시에 v1 저장</text>
+<rect x="32" y="356" width="324" height="44" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+<text x="194" y="375" font-size="12" font-weight="700" fill="#333" text-anchor="middle">결과: DB는 v2, 캐시는 v1</text>
+<text x="194" y="392" font-size="12" fill="#444" text-anchor="middle">다음 쓰기나 TTL 만료 전까지 옛 값이 남음</text>
+<rect x="388" y="16" width="356" height="398" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+<text x="404" y="42" font-size="14" font-weight="700" fill="#3b5b78">DB 갱신 → 캐시 삭제</text>
+<text x="404" y="62" font-size="12" fill="#444">읽기가 조회와 저장 사이에서 늦어진다</text>
+<text x="481" y="90" font-size="13" font-weight="700" fill="#333" text-anchor="middle">쓰기 요청</text>
+<text x="651" y="90" font-size="13" font-weight="700" fill="#333" text-anchor="middle">읽기 요청</text>
+<line x1="481" y1="98" x2="481" y2="344" stroke="#bbb" stroke-dasharray="3 3"/>
+<line x1="651" y1="98" x2="651" y2="344" stroke="#bbb" stroke-dasharray="3 3"/>
+<rect x="571" y="104" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="651" y="126" font-size="12" fill="#333" text-anchor="middle">① 캐시 미스</text>
+<rect x="571" y="152" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="651" y="174" font-size="12" fill="#333" text-anchor="middle">② DB 조회 → 옛 값 v1</text>
+<rect x="401" y="200" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="481" y="222" font-size="12" fill="#333" text-anchor="middle">③ DB 갱신·커밋 v2</text>
+<rect x="401" y="248" width="160" height="34" rx="6" fill="#fff" stroke="#888"/>
+<text x="481" y="270" font-size="12" fill="#333" text-anchor="middle">④ 캐시 삭제 (DEL)</text>
+<rect x="571" y="296" width="160" height="34" rx="6" fill="#fdecea" stroke="#c0392b"/>
+<text x="651" y="318" font-size="12" fill="#333" text-anchor="middle">⑤ 늦게 캐시에 v1 저장</text>
+<rect x="404" y="356" width="324" height="44" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+<text x="566" y="375" font-size="12" font-weight="700" fill="#333" text-anchor="middle">결과: DB는 v2, 캐시는 v1</text>
+<text x="566" y="392" font-size="12" fill="#444" text-anchor="middle">다음 쓰기나 TTL 만료 전까지 옛 값이 남음</text>
+</svg>
