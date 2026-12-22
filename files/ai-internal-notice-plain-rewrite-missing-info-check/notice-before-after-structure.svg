@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="430" fill="#ffffff"/>
+
+  <!-- 고치기 전 -->
+  <rect x="16" y="16" width="300" height="398" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#8a5a24">고치기 전: 한 덩어리 글</text>
+
+  <rect x="36" y="58" width="260" height="336" rx="8" fill="#fff" stroke="#888"/>
+  <text x="50" y="84" font-size="13" font-weight="700" fill="#333">제목: 경비 정산 관련 안내</text>
+  <line x1="50" y1="96" x2="282" y2="96" stroke="#ddd"/>
+  <text x="50" y="122" font-size="12" fill="#444">인사말</text>
+  <text x="50" y="158" font-size="12" fill="#444">배경 (업무 효율화 추진)</text>
+  <text x="50" y="194" font-size="12" fill="#444">변경 내용 (서면 → 전자 제출)</text>
+  <rect x="44" y="212" width="244" height="50" rx="6" fill="#fdecea" stroke="#d98880"/>
+  <text x="54" y="232" font-size="12" font-weight="700" fill="#a93226">할 일이 문장 속에 묻힘</text>
+  <text x="54" y="250" font-size="12" fill="#444">기한은 "익월 초까지"</text>
+  <text x="50" y="290" font-size="12" fill="#444">교육은 "조만간"</text>
+  <text x="50" y="326" font-size="12" fill="#444">문의는 "담당자에게"</text>
+  <text x="50" y="372" font-size="12" fill="#777">한 문단, 긴 문장 다섯 개</text>
+
+  <!-- 화살표 -->
+  <line x1="322" y1="215" x2="382" y2="215" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="352" y="203" font-size="12" fill="#555" text-anchor="middle">다시 쓰기</text>
+
+  <!-- 고친 뒤 -->
+  <rect x="390" y="16" width="354" height="398" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="406" y="42" font-size="14" font-weight="700" fill="#3b5b78">고친 뒤: 다섯 칸 뼈대</text>
+
+  <rect x="410" y="58" width="314" height="54" rx="8" fill="#fff" stroke="#888"/>
+  <text x="422" y="80" font-size="13" font-weight="700" fill="#333">① 제목</text>
+  <text x="422" y="100" font-size="12" fill="#444">읽는 사람이 해야 할 일이 드러나게</text>
+
+  <rect x="410" y="120" width="314" height="54" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="422" y="142" font-size="13" font-weight="700" fill="#6b5600">② 핵심 요약 3줄</text>
+  <text x="422" y="162" font-size="12" fill="#444">누가, 무엇을, 언제까지</text>
+
+  <rect x="410" y="182" width="314" height="72" rx="8" fill="#fff" stroke="#888"/>
+  <text x="422" y="204" font-size="13" font-weight="700" fill="#333">③ 할 일 표</text>
+  <rect x="422" y="214" width="290" height="28" fill="#f2f2f2" stroke="#bbb"/>
+  <line x1="494" y1="214" x2="494" y2="242" stroke="#bbb"/>
+  <line x1="567" y1="214" x2="567" y2="242" stroke="#bbb"/>
+  <line x1="639" y1="214" x2="639" y2="242" stroke="#bbb"/>
+  <text x="458" y="233" font-size="12" fill="#444" text-anchor="middle">대상</text>
+  <text x="530" y="233" font-size="12" fill="#444" text-anchor="middle">할 일</text>
+  <text x="603" y="233" font-size="12" fill="#444" text-anchor="middle">기한</text>
+  <text x="675" y="233" font-size="12" fill="#444" text-anchor="middle">방법</text>
+
+  <rect x="410" y="262" width="314" height="54" rx="8" fill="#fff" stroke="#888"/>
+  <text x="422" y="284" font-size="13" font-weight="700" fill="#333">④ 달라지는 점·예외, 배경</text>
+  <text x="422" y="304" font-size="12" fill="#444">배경은 꼭 필요하면 맨 뒤에 짧게</text>
+
+  <rect x="410" y="324" width="314" height="54" rx="8" fill="#fff" stroke="#888"/>
+  <text x="422" y="346" font-size="13" font-weight="700" fill="#333">⑤ 문의</text>
+  <text x="422" y="366" font-size="12" fill="#444">담당 부서, 이름, 연락 방법</text>
+
+  <text x="422" y="400" font-size="12" fill="#777">모르는 내용은 [확인 필요]로 표시해 사람이 채움</text>
+</svg>
