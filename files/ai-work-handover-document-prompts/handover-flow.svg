@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+
+  <rect x="20" y="16" width="14" height="14" rx="3" fill="#f4f8fb" stroke="#6d93b5"/>
+  <text x="40" y="28" font-size="12" fill="#444">AI와 함께 하는 단계</text>
+  <rect x="180" y="16" width="14" height="14" rx="3" fill="#fdf3e7" stroke="#cf9445"/>
+  <text x="200" y="28" font-size="12" fill="#444">사람이 직접 하는 단계</text>
+
+  <rect x="20" y="50" width="210" height="92" rx="8" fill="#fdf3e7" stroke="#cf9445"/>
+  <text x="34" y="74" font-size="13" font-weight="700" fill="#333">① 재료 모으기</text>
+  <text x="34" y="98" font-size="12" fill="#444">일정표·메일·폴더를 보며 메모</text>
+  <text x="34" y="118" font-size="12" fill="#444">이름·계정 정보는 가리기</text>
+
+  <rect x="275" y="50" width="210" height="92" rx="8" fill="#f4f8fb" stroke="#6d93b5"/>
+  <text x="289" y="74" font-size="13" font-weight="700" fill="#333">② 질문받으며 채우기</text>
+  <text x="289" y="98" font-size="12" fill="#444">한 번에 하나씩 답하기</text>
+  <text x="289" y="118" font-size="12" fill="#444">프롬프트 1</text>
+
+  <rect x="530" y="50" width="210" height="92" rx="8" fill="#f4f8fb" stroke="#6d93b5"/>
+  <text x="544" y="74" font-size="13" font-weight="700" fill="#333">③ 문서로 정리하기</text>
+  <text x="544" y="98" font-size="12" fill="#444">진행 중인 일·미결 사항·연락할 사람</text>
+  <text x="544" y="118" font-size="12" fill="#444">프롬프트 2·3</text>
+
+  <rect x="530" y="206" width="210" height="92" rx="8" fill="#f4f8fb" stroke="#6d93b5"/>
+  <text x="544" y="230" font-size="13" font-weight="700" fill="#333">④ 받는 사람 눈으로 점검</text>
+  <text x="544" y="254" font-size="12" fill="#444">막히는 곳을 질문으로 뽑기</text>
+  <text x="544" y="274" font-size="12" fill="#444">프롬프트 4·5</text>
+
+  <rect x="275" y="206" width="210" height="92" rx="8" fill="#fdf3e7" stroke="#cf9445"/>
+  <text x="289" y="230" font-size="13" font-weight="700" fill="#333">⑤ 만나서 넘기기</text>
+  <text x="289" y="254" font-size="12" fill="#444">후임자와 함께 읽고 소개하기</text>
+  <text x="289" y="274" font-size="12" fill="#444">새 담당자와 넘긴 날짜 확정</text>
+
+  <line x1="230" y1="96" x2="271" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="485" y1="96" x2="526" y2="96" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="660" y1="142" x2="660" y2="202" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="530" y1="252" x2="489" y2="252" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M560,206 L560,174 L380,174 L380,146" fill="none" stroke="#c0392b" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="398" y="166" font-size="12" fill="#c0392b">빈칸은 돌아가 답하기</text>
+</svg>
