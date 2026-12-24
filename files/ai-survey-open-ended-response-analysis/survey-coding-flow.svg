@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+
+  <!-- 범례 -->
+  <rect x="24" y="18" width="16" height="16" rx="3" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="48" y="31" font-size="12" fill="#444">사람이 하는 일</text>
+  <rect x="160" y="18" width="16" height="16" rx="3" fill="#f4f8fb" stroke="#6f93b3"/>
+  <text x="184" y="31" font-size="12" fill="#444">AI에게 맡기고 사람이 확정하는 일</text>
+  <rect x="400" y="18" width="16" height="16" rx="3" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="424" y="31" font-size="12" fill="#444">엑셀 수식으로 하는 일</text>
+
+  <!-- 윗줄 -->
+  <rect x="24" y="56" width="208" height="84" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="38" y="80" font-size="13" font-weight="700" fill="#333">1단계 응답 준비</text>
+  <text x="38" y="103" font-size="12" fill="#444">응답마다 번호 붙이기</text>
+  <text x="38" y="123" font-size="12" fill="#444">개인정보 빼기</text>
+
+  <rect x="276" y="56" width="208" height="84" rx="8" fill="#f4f8fb" stroke="#6f93b3"/>
+  <text x="290" y="80" font-size="13" font-weight="700" fill="#333">2단계 묶음 기준표</text>
+  <text x="290" y="103" font-size="12" fill="#444">AI가 묶음 후보 제안</text>
+  <text x="290" y="123" font-size="12" fill="#444">사람이 이름과 경계 확정</text>
+
+  <rect x="528" y="56" width="208" height="84" rx="8" fill="#f4f8fb" stroke="#6f93b3"/>
+  <text x="542" y="80" font-size="13" font-weight="700" fill="#333">3단계 응답별 분류</text>
+  <text x="542" y="103" font-size="12" fill="#444">번호마다 묶음 코드 붙이기</text>
+  <text x="542" y="123" font-size="12" fill="#444">애매하면 "확인 필요"</text>
+
+  <!-- 아랫줄 -->
+  <rect x="528" y="216" width="208" height="84" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="542" y="240" font-size="13" font-weight="700" fill="#333">4단계 건수 세기</text>
+  <text x="542" y="263" font-size="12" fill="#444">언급 건수와 응답자 수 구분</text>
+  <text x="542" y="283" font-size="12" fill="#444">빠진 번호 확인</text>
+
+  <rect x="276" y="216" width="208" height="84" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="290" y="240" font-size="13" font-weight="700" fill="#333">5단계 원문 대조</text>
+  <text x="290" y="263" font-size="12" fill="#444">직접 분류한 표본과 비교</text>
+  <text x="290" y="283" font-size="12" fill="#444">대표 의견이 원문과 같은지</text>
+
+  <rect x="24" y="216" width="208" height="84" rx="8" fill="#f4f8fb" stroke="#6f93b3"/>
+  <text x="38" y="240" font-size="13" font-weight="700" fill="#333">6단계 보고용 정리</text>
+  <text x="38" y="263" font-size="12" fill="#444">확정한 표로만 요약</text>
+  <text x="38" y="283" font-size="12" fill="#444">세는 기준 함께 적기</text>
+
+  <!-- 화살표 -->
+  <line x1="232" y1="98" x2="272" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="484" y1="98" x2="524" y2="98" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="632" y1="140" x2="632" y2="212" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="528" y1="258" x2="488" y2="258" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="276" y1="258" x2="236" y2="258" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="380" y1="216" x2="380" y2="144" stroke="#b5533c" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="368" y="183" font-size="12" fill="#b5533c" text-anchor="end">어긋나면 기준표를 고치고 다시 분류</text>
+</svg>
