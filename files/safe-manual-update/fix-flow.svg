@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="350" fill="#ffffff"/>
+
+  <rect x="16" y="76" width="140" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="100" font-size="13" font-weight="700" fill="#333">① 미리 세기</text>
+  <text x="28" y="124" font-size="12" fill="#444">SELECT로 확인</text>
+  <text x="28" y="144" font-size="12" fill="#444">예상 1,500건</text>
+
+  <rect x="188" y="16" width="556" height="176" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="204" y="42" font-size="14" font-weight="700" fill="#3b5b78">트랜잭션 하나 (대상 행을 잠그는 구간)</text>
+
+  <rect x="204" y="76" width="156" height="90" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="216" y="100" font-size="13" font-weight="700" fill="#6b5600">② 잠그고 보관</text>
+  <text x="216" y="124" font-size="12" fill="#444">FOR UPDATE</text>
+  <text x="216" y="144" font-size="12" fill="#444">원본 값 + 새 값</text>
+
+  <rect x="388" y="76" width="156" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="400" y="100" font-size="13" font-weight="700" fill="#333">③ 고치기</text>
+  <text x="400" y="124" font-size="12" fill="#444">보관한 id만</text>
+  <text x="400" y="144" font-size="12" fill="#444">UPDATE</text>
+
+  <rect x="572" y="76" width="156" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="584" y="100" font-size="13" font-weight="700" fill="#333">④ 건수 비교</text>
+  <text x="584" y="124" font-size="12" fill="#444">예상과 실제가</text>
+  <text x="584" y="144" font-size="12" fill="#444">같은지 스크립트가 판단</text>
+
+  <line x1="156" y1="121" x2="200" y2="121" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="360" y1="121" x2="384" y2="121" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="544" y1="121" x2="568" y2="121" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="538" y="250" width="206" height="78" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="550" y="274" font-size="13" font-weight="700" fill="#2f6b2f">COMMIT</text>
+  <text x="550" y="296" font-size="12" fill="#444">보관 테이블이 남아</text>
+  <text x="550" y="314" font-size="12" fill="#444">나중에 되돌릴 수 있음</text>
+
+  <rect x="260" y="250" width="230" height="78" rx="8" fill="#fbf0f0" stroke="#b66"/>
+  <text x="272" y="274" font-size="13" font-weight="700" fill="#8a2f2f">ROLLBACK</text>
+  <text x="272" y="296" font-size="12" fill="#444">연습 실행, 건수 불일치,</text>
+  <text x="272" y="314" font-size="12" fill="#444">잠금 대기 300ms 초과</text>
+
+  <line x1="672" y1="166" x2="672" y2="246" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="680" y="222" font-size="12" fill="#2f6b2f">일치</text>
+  <path d="M620,166 L620,220 L375,220 L375,246" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="440" y="212" font-size="12" fill="#8a2f2f">아니면 전부 취소</text>
+</svg>
