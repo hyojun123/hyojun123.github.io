@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+
+  <rect x="16" y="16" width="728" height="156" rx="10" fill="#fbf6f0" stroke="#d4b48c" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#8a5a24">검색한 뒤 거르기</text>
+  <rect x="32" y="62" width="200" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="86" font-size="13" font-weight="700" fill="#333">① 전체에서 상위 3개</text>
+  <text x="44" y="110" font-size="12" fill="#444">급여 조정안 3개</text>
+  <text x="44" y="130" font-size="12" fill="#444">(모두 인사팀 전용)</text>
+  <rect x="280" y="62" width="200" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="292" y="86" font-size="13" font-weight="700" fill="#333">② 권한으로 거르기</text>
+  <text x="292" y="110" font-size="12" fill="#444">jun은 인사팀이 아님</text>
+  <text x="292" y="130" font-size="12" fill="#444">→ 3개 모두 버림</text>
+  <rect x="528" y="62" width="200" height="90" rx="8" fill="#fdeeee" stroke="#c06060"/>
+  <text x="540" y="86" font-size="13" font-weight="700" fill="#8f2f2f">③ 모델에 넣을 근거</text>
+  <text x="540" y="110" font-size="12" fill="#444">0개</text>
+  <text x="540" y="130" font-size="12" fill="#444">볼 수 있는 문서도 놓침</text>
+  <line x1="232" y1="107" x2="276" y2="107" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="480" y1="107" x2="524" y2="107" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="16" y="188" width="728" height="156" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="214" font-size="14" font-weight="700" fill="#3b5b78">검색할 때 거르기</text>
+  <rect x="32" y="234" width="200" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="44" y="258" font-size="13" font-weight="700" fill="#333">① 질문 + 권한 조건</text>
+  <text x="44" y="282" font-size="12" fill="#444">검색 SQL 하나에</text>
+  <text x="44" y="302" font-size="12" fill="#444">두 조건을 함께 넣음</text>
+  <rect x="280" y="234" width="200" height="90" rx="8" fill="#fff" stroke="#888"/>
+  <text x="292" y="258" font-size="13" font-weight="700" fill="#333">② 볼 수 있는 문서 중</text>
+  <text x="292" y="282" font-size="12" fill="#444">상위 3개까지 고르기</text>
+  <rect x="528" y="234" width="200" height="90" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="540" y="258" font-size="13" font-weight="700" fill="#2f6b2f">③ 모델에 넣을 근거</text>
+  <text x="540" y="282" font-size="12" fill="#444">급여 안내</text>
+  <text x="540" y="302" font-size="12" fill="#444">준 면담 기록</text>
+  <line x1="232" y1="279" x2="276" y2="279" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="480" y1="279" x2="524" y2="279" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+</svg>
