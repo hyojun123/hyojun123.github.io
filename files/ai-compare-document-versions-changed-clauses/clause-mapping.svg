@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="40" y="32" font-size="14" font-weight="700" fill="#3b5b78">이전판</text>
+  <text x="460" y="32" font-size="14" font-weight="700" fill="#8a5a24">새판</text>
+  <rect x="40" y="46" width="260" height="58" rx="8" fill="#fff" stroke="#888"/>
+  <text x="52" y="70" font-size="13" font-weight="700" fill="#333">제5조(숙박비)</text>
+  <text x="52" y="92" font-size="12" fill="#444">1박 10만 원, 승인</text>
+  <rect x="40" y="184" width="260" height="58" rx="8" fill="#fff" stroke="#888"/>
+  <text x="52" y="208" font-size="13" font-weight="700" fill="#333">제6조(정산)</text>
+  <text x="52" y="230" font-size="12" fill="#444">10일 이내</text>
+  <rect x="40" y="253" width="260" height="58" rx="8" fill="#fff" stroke="#888"/>
+  <text x="52" y="277" font-size="13" font-weight="700" fill="#333">제7조(일비)</text>
+  <text x="52" y="299" font-size="12" fill="#444">1일 2만 원</text>
+  <rect x="460" y="46" width="260" height="58" rx="8" fill="#fff" stroke="#888"/>
+  <text x="472" y="70" font-size="13" font-weight="700" fill="#333">제5조(숙박비)</text>
+  <text x="472" y="92" font-size="12" fill="#444">1박 12만 원, 사전 승인</text>
+  <rect x="460" y="115" width="260" height="58" rx="8" fill="#f1f8f2" stroke="#8fbf97"/>
+  <text x="472" y="139" font-size="13" font-weight="700" fill="#2f6b3a">제6조(출장 신청)</text>
+  <text x="472" y="161" font-size="12" fill="#444">3일 전까지 신청서 제출</text>
+  <rect x="460" y="184" width="260" height="58" rx="8" fill="#fff" stroke="#888"/>
+  <text x="472" y="208" font-size="13" font-weight="700" fill="#333">제7조(정산)</text>
+  <text x="472" y="230" font-size="12" fill="#444">7일 이내</text>
+  <rect x="460" y="253" width="260" height="58" rx="8" fill="#fff" stroke="#888"/>
+  <text x="472" y="277" font-size="13" font-weight="700" fill="#333">제8조(일비)</text>
+  <text x="472" y="299" font-size="12" fill="#444">1일 2만 원</text>
+  <line x1="300" y1="75" x2="456" y2="75" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="378" y="67" font-size="12" text-anchor="middle" fill="#444">내용 변경</text>
+  <line x1="300" y1="213" x2="456" y2="213" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="378" y="205" font-size="12" text-anchor="middle" fill="#444">내용 변경 + 번호 이동</text>
+  <line x1="300" y1="282" x2="456" y2="282" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="378" y="274" font-size="12" text-anchor="middle" fill="#444">번호만 이동</text>
+  <text x="378" y="148" font-size="12" text-anchor="middle" fill="#2f6b3a">신설 (이전판에 짝 없음)</text>
+</svg>
