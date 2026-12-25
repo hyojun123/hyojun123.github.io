@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+
+  <rect x="200" y="16" width="544" height="328" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="216" y="40" font-size="14" font-weight="700" fill="#3b5b78">PostgreSQL</text>
+
+  <rect x="16" y="60" width="140" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="84" font-size="13" font-weight="700" fill="#333">feed.csv</text>
+  <text x="28" y="106" font-size="12" fill="#444">100,000줄</text>
+  <text x="28" y="126" font-size="12" fill="#444">불량 18줄 포함</text>
+  <line x1="156" y1="102" x2="216" y2="102" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="161" y="92" font-size="12" fill="#666">COPY</text>
+
+  <rect x="220" y="60" width="220" height="84" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="232" y="84" font-size="13" font-weight="700" fill="#6b5600">① staging (임시 테이블)</text>
+  <text x="232" y="106" font-size="12" fill="#444">값은 모두 text, 제약 없음</text>
+  <text x="232" y="126" font-size="12" fill="#444">line_no로 줄 번호 기록</text>
+  <line x1="440" y1="102" x2="496" y2="102" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="500" y="60" width="228" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="512" y="84" font-size="13" font-weight="700" fill="#333">② 검증 SQL → rejects</text>
+  <text x="512" y="106" font-size="12" fill="#444">타입, 필수 값, 범위, SKU 중복</text>
+  <text x="512" y="126" font-size="12" fill="#444">불량 줄을 이유와 함께 저장</text>
+  <line x1="614" y1="144" x2="614" y2="196" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="500" y="200" width="228" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="512" y="224" font-size="13" font-weight="700" fill="#333">③ 문지기</text>
+  <text x="512" y="246" font-size="12" fill="#444">건수가 expected와 같은가</text>
+  <text x="512" y="266" font-size="12" fill="#444">불량이 max_errors 이하인가</text>
+  <line x1="500" y1="242" x2="444" y2="242" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="460" y="232" font-size="12" fill="#2f6b2f">통과</text>
+  <line x1="614" y1="284" x2="614" y2="308" stroke="#b04a4a" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="614" y="328" font-size="12" text-anchor="middle" fill="#b04a4a">실패: 운영 테이블을 건드리지 않고 중단</text>
+
+  <rect x="220" y="200" width="220" height="84" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="232" y="224" font-size="13" font-weight="700" fill="#2f6b2f">④ product_prices에 반영</text>
+  <text x="232" y="246" font-size="12" fill="#444">새 상품과 달라진 상품만 upsert</text>
+  <text x="232" y="266" font-size="12" fill="#444">한 트랜잭션, 15,000행</text>
+
+  <rect x="16" y="200" width="140" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="224" font-size="13" font-weight="700" fill="#333">rejects.csv</text>
+  <text x="28" y="246" font-size="12" fill="#444">불량 18줄</text>
+  <text x="28" y="266" font-size="12" fill="#444">보낸 쪽에 전달</text>
+  <path d="M540,144 L540,172 L86,172 L86,196" fill="none" stroke="#c9a400" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+</svg>
