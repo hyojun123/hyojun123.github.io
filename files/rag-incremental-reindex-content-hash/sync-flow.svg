@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="392" fill="#ffffff"/>
+
+  <rect x="16" y="70" width="170" height="84" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="30" y="96" font-size="13" font-weight="700" fill="#3b5b78">원본 문서 목록</text>
+  <text x="30" y="118" font-size="12" fill="#444">문서 ID, 제목, 본문</text>
+  <text x="30" y="138" font-size="12" fill="#444">→ 지문 계산</text>
+
+  <rect x="16" y="238" width="170" height="84" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="30" y="264" font-size="13" font-weight="700" fill="#3b5b78">색인의 docs 표</text>
+  <text x="30" y="286" font-size="12" fill="#444">문서 ID</text>
+  <text x="30" y="306" font-size="12" fill="#444">지난번에 저장한 지문</text>
+
+  <rect x="236" y="154" width="120" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="296" y="190" font-size="13" font-weight="700" fill="#333" text-anchor="middle">비교 (plan)</text>
+  <text x="296" y="212" font-size="12" fill="#444" text-anchor="middle">ID와 지문으로</text>
+  <path d="M186,112 L211,112 L211,180 L232,180" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M186,280 L211,280 L211,212 L232,212" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <path d="M356,196 L380,196 L380,54 L402,54" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M380,149 L402,149" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M380,196 L380,244 L402,244" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M380,244 L380,339 L402,339" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="406" y="16" width="338" height="76" rx="8" fill="#fdf3f2" stroke="#d9a09a"/>
+  <text x="420" y="42" font-size="13" font-weight="700" fill="#9a3b32">삭제: 색인에만 있음</text>
+  <text x="420" y="64" font-size="12" fill="#444">조각과 문서 기록을 지움. 가장 먼저 반영</text>
+  <text x="420" y="82" font-size="12" fill="#444">비율이 너무 크면 멈춤</text>
+
+  <rect x="406" y="111" width="338" height="76" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="420" y="137" font-size="13" font-weight="700" fill="#8a5a24">수정: ID는 같고 지문이 다름</text>
+  <text x="420" y="159" font-size="12" fill="#444">바뀐 조각만 임베딩하고</text>
+  <text x="420" y="177" font-size="12" fill="#444">옛 조각 삭제와 새 조각 저장을 한 번에</text>
+
+  <rect x="406" y="206" width="338" height="76" rx="8" fill="#f2f8f2" stroke="#9cc09c"/>
+  <text x="420" y="232" font-size="13" font-weight="700" fill="#3c6e3c">추가: 원본에만 있음</text>
+  <text x="420" y="254" font-size="12" fill="#444">모든 조각을 임베딩해 저장</text>
+
+  <rect x="406" y="301" width="338" height="76" rx="8" fill="#f6f6f6" stroke="#bbb"/>
+  <text x="420" y="327" font-size="13" font-weight="700" fill="#555">그대로: ID와 지문이 모두 같음</text>
+  <text x="420" y="349" font-size="12" fill="#444">아무것도 하지 않음. 임베딩 호출 0번</text>
+</svg>
