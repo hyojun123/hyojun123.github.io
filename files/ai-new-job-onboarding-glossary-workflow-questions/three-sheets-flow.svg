@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="350" fill="#ffffff"/>
+
+  <rect x="20" y="110" width="150" height="96" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="32" y="134" font-size="13" font-weight="700" fill="#3b5b78">받은 자료</text>
+  <text x="32" y="158" font-size="12" fill="#444">자료마다 번호 붙이기</text>
+  <text x="32" y="176" font-size="12" fill="#444">[자료1] [자료2] …</text>
+  <text x="32" y="194" font-size="12" fill="#444">민감한 정보 가리기</text>
+
+  <rect x="232" y="40" width="210" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="244" y="64" font-size="13" font-weight="700" fill="#333">① 용어집</text>
+  <text x="244" y="86" font-size="12" fill="#444">뜻 + 근거 문장</text>
+  <text x="244" y="106" font-size="12" fill="#444">뜻이 없으면 "자료에 없음"</text>
+
+  <rect x="232" y="192" width="210" height="84" rx="8" fill="#fff" stroke="#888"/>
+  <text x="244" y="216" font-size="13" font-weight="700" fill="#333">② 업무 흐름표</text>
+  <text x="244" y="238" font-size="12" fill="#444">시작 신호 → 단계 → 끝</text>
+  <text x="244" y="258" font-size="12" fill="#444">빈칸은 "자료에 없음"</text>
+
+  <path d="M170,140 L200,140 L200,82 L228,82" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M170,176 L200,176 L200,234 L228,234" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="516" y="110" width="224" height="96" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="528" y="134" font-size="13" font-weight="700" fill="#6b5600">③ 질문 목록</text>
+  <text x="528" y="158" font-size="12" fill="#444">빈칸과 어긋난 곳을 질문으로</text>
+  <text x="528" y="178" font-size="12" fill="#444">사람별로 묶고 순서 정하기</text>
+
+  <path d="M442,82 L478,82 L478,140 L512,140" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M442,234 L478,234 L478,176 L512,176" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <path d="M628,206 L628,316 L337,316 L337,280" fill="none" stroke="#5a9a5a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="352" y="306" font-size="12" fill="#2f6b2f">담당자에게 들은 답을 ①과 ②에 반영</text>
+</svg>
