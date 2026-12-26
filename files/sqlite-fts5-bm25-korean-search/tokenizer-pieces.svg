@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="24" y="34" font-size="14" font-weight="700" fill="#333">문서에 적힌 말 "연차휴가는"을 "휴가"로 찾을 때</text>
+  <text x="24" y="62" font-size="12" fill="#666">자르는 방식</text>
+  <text x="236" y="62" font-size="12" fill="#666">색인에 들어간 조각</text>
+  <text x="640" y="62" font-size="12" fill="#666">"휴가" 검색</text>
+  <rect x="16" y="74" width="728" height="70" rx="10" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="32" y="104" font-size="13" font-weight="700" fill="#333">unicode61 (기본값)</text>
+  <text x="32" y="124" font-size="12" fill="#444">띄어쓰기·문장 부호에서 자름</text>
+  <rect x="236" y="93" width="91" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="281.5" y="114" font-size="13" text-anchor="middle" fill="#333">연차휴가는</text>
+  <text x="640" y="114" font-size="13" font-weight="700" fill="#a33">못 찾음</text>
+  <rect x="16" y="156" width="728" height="70" rx="10" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="32" y="186" font-size="13" font-weight="700" fill="#333">trigram</text>
+  <text x="32" y="206" font-size="12" fill="#444">세 글자씩 겹쳐 자름</text>
+  <rect x="236" y="175" width="65" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="268.5" y="196" font-size="13" text-anchor="middle" fill="#333">연차휴</text>
+  <rect x="313" y="175" width="65" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="345.5" y="196" font-size="13" text-anchor="middle" fill="#333">차휴가</text>
+  <rect x="390" y="175" width="65" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="422.5" y="196" font-size="13" text-anchor="middle" fill="#333">휴가는</text>
+  <text x="640" y="196" font-size="13" font-weight="700" fill="#a33">못 찾음</text>
+  <rect x="16" y="238" width="728" height="70" rx="10" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="32" y="268" font-size="13" font-weight="700" fill="#333">두 글자 조각</text>
+  <text x="32" y="288" font-size="12" fill="#444">두 글자씩 겹쳐 자름</text>
+  <rect x="236" y="257" width="52" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="262.0" y="278" font-size="13" text-anchor="middle" fill="#333">연차</text>
+  <rect x="300" y="257" width="52" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="326.0" y="278" font-size="13" text-anchor="middle" fill="#333">차휴</text>
+  <rect x="364" y="257" width="52" height="32" rx="6" fill="#fffbe6" stroke="#c9a400" stroke-width="2"/>
+  <text x="390.0" y="278" font-size="13" text-anchor="middle" fill="#333" font-weight="700">휴가</text>
+  <rect x="428" y="257" width="52" height="32" rx="6" fill="#fff" stroke="#888" stroke-width="1"/>
+  <text x="454.0" y="278" font-size="13" text-anchor="middle" fill="#333">가는</text>
+  <text x="640" y="278" font-size="13" font-weight="700" fill="#2f6b2f">찾음</text>
+</svg>
