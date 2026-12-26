@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="430" fill="#ffffff"/>
+
+  <rect x="16" y="14" width="16" height="14" fill="#f3c9c0" stroke="#b5503c"/>
+  <text x="38" y="26" font-size="12" fill="#444">보고서 계산</text>
+  <rect x="126" y="14" width="16" height="14" fill="#cfe6cf" stroke="#5a9a5a"/>
+  <text x="148" y="26" font-size="12" fill="#444">가벼운 요청 처리</text>
+  <line x1="270" y1="21" x2="296" y2="21" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="304" y="26" font-size="12" fill="#444">시간 흐름 (길이는 실제 비율이 아님)</text>
+
+  <!-- 1 -->
+  <text x="16" y="66" font-size="14" font-weight="700" fill="#333">① 한 번에 계산</text>
+  <text x="16" y="98" font-size="12" fill="#444">메인 스레드</text>
+  <line x1="120" y1="94" x2="744" y2="94" stroke="#bbb"/>
+  <rect x="130" y="78" width="430" height="32" rx="4" fill="#f3c9c0" stroke="#b5503c"/>
+  <text x="345" y="99" font-size="12" text-anchor="middle" fill="#7a2e1e">계산이 끝날 때까지 아무 요청도 처리하지 못함</text>
+  <rect x="564" y="78" width="20" height="32" rx="3" fill="#cfe6cf" stroke="#5a9a5a"/>
+  <rect x="588" y="78" width="20" height="32" rx="3" fill="#cfe6cf" stroke="#5a9a5a"/>
+  <rect x="612" y="78" width="20" height="32" rx="3" fill="#cfe6cf" stroke="#5a9a5a"/>
+  <text x="564" y="126" font-size="12" fill="#444">밀린 요청 처리</text>
+
+  <line x1="16" y1="134" x2="744" y2="134" stroke="#e3e3e3"/>
+
+  <!-- 2 -->
+  <text x="16" y="164" font-size="14" font-weight="700" fill="#333">② 쪼개서 계산 (setImmediate로 차례 넘기기)</text>
+  <text x="16" y="196" font-size="12" fill="#444">메인 스레드</text>
+  <line x1="120" y1="192" x2="744" y2="192" stroke="#bbb"/>
+  <g fill="#f3c9c0" stroke="#b5503c">
+    <rect x="130" y="176" width="80" height="32" rx="4"/>
+    <rect x="238" y="176" width="80" height="32" rx="4"/>
+    <rect x="346" y="176" width="80" height="32" rx="4"/>
+    <rect x="454" y="176" width="80" height="32" rx="4"/>
+    <rect x="562" y="176" width="80" height="32" rx="4"/>
+  </g>
+  <g fill="#cfe6cf" stroke="#5a9a5a">
+    <rect x="214" y="176" width="20" height="32" rx="3"/>
+    <rect x="322" y="176" width="20" height="32" rx="3"/>
+    <rect x="430" y="176" width="20" height="32" rx="3"/>
+    <rect x="538" y="176" width="20" height="32" rx="3"/>
+    <rect x="646" y="176" width="20" height="32" rx="3"/>
+  </g>
+  <text x="130" y="228" font-size="12" fill="#444">조각 사이에 요청이 끼어든다. 계산은 여전히 코어 하나에서 돈다.</text>
+
+  <line x1="16" y1="250" x2="744" y2="250" stroke="#e3e3e3"/>
+
+  <!-- 3 -->
+  <text x="16" y="280" font-size="14" font-weight="700" fill="#333">③ worker_threads로 옮기기</text>
+  <text x="16" y="312" font-size="12" fill="#444">메인 스레드</text>
+  <line x1="120" y1="308" x2="744" y2="308" stroke="#bbb"/>
+  <g fill="#cfe6cf" stroke="#5a9a5a">
+    <rect x="190" y="292" width="20" height="32" rx="3"/>
+    <rect x="270" y="292" width="20" height="32" rx="3"/>
+    <rect x="350" y="292" width="20" height="32" rx="3"/>
+    <rect x="430" y="292" width="20" height="32" rx="3"/>
+    <rect x="510" y="292" width="20" height="32" rx="3"/>
+    <rect x="670" y="292" width="20" height="32" rx="3"/>
+  </g>
+  <text x="16" y="384" font-size="12" fill="#444">작업자 스레드</text>
+  <line x1="120" y1="380" x2="744" y2="380" stroke="#bbb"/>
+  <rect x="170" y="364" width="430" height="32" rx="4" fill="#f3c9c0" stroke="#b5503c"/>
+  <text x="385" y="385" font-size="12" text-anchor="middle" fill="#7a2e1e">보고서 계산</text>
+  <line x1="140" y1="308" x2="166" y2="362" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="172" y="346" font-size="12" fill="#444">작업 전달</text>
+  <line x1="604" y1="364" x2="636" y2="312" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="640" y="346" font-size="12" fill="#444">결과 받기</text>
+  <text x="130" y="418" font-size="12" fill="#444">메인 스레드는 요청만 처리하고, 계산은 다른 코어에서 돌 수 있다.</text>
+</svg>
