@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="24" y="34" font-size="14" font-weight="700" fill="#333" text-anchor="start">채널별 11월 매출의 전월 대비 증감 (단위: 만 원)</text>
+<line x1="420" y1="56" x2="420" y2="264" stroke="#888"/>
+<text x="24" y="88" font-size="13" font-weight="700" fill="#333" text-anchor="start">자사몰</text>
+<rect x="193.2" y="66" width="226.8" height="32" fill="#c0705f"/>
+<text x="185" y="87" font-size="12" font-weight="700" fill="#333" text-anchor="end">-630 (-15.0%)</text>
+<text x="24" y="138" font-size="13" font-weight="700" fill="#333" text-anchor="start">오픈마켓</text>
+<rect x="420.0" y="116" width="162.0" height="32" fill="#5b8db8"/>
+<text x="590" y="137" font-size="12" font-weight="700" fill="#333" text-anchor="start">+450 (+15.0%)</text>
+<text x="24" y="188" font-size="13" font-weight="700" fill="#333" text-anchor="start">제휴</text>
+<rect x="420.0" y="166" width="64.8" height="32" fill="#5b8db8"/>
+<text x="493" y="187" font-size="12" font-weight="700" fill="#333" text-anchor="start">+180 (+60.0%)</text>
+<text x="24" y="238" font-size="13" font-weight="700" fill="#333" text-anchor="start">합계</text>
+<text x="428" y="237" font-size="12" font-weight="700" fill="#333" text-anchor="start">0 (0.0%)</text>
+<line x1="24" y1="210" x2="736" y2="210" stroke="#ccc"/>
+<text x="24" y="286" font-size="12" font-weight="400" fill="#444" text-anchor="start">합계는 그대로지만 자사몰이 줄어든 만큼 오픈마켓과 제휴가 늘었습니다.</text>
+</svg>
