@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="370" fill="#ffffff"/>
+
+  <rect x="16" y="106" width="118" height="76" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="28" y="138" font-size="13" font-weight="700" fill="#8a5a24">LLM이 만든 SQL</text>
+  <text x="28" y="160" font-size="12" fill="#444">믿지 않는 입력</text>
+  <line x1="134" y1="144" x2="172" y2="144" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="160" y="16" width="430" height="244" rx="10" fill="none" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="176" y="42" font-size="14" font-weight="700" fill="#3b5b78">run_query()</text>
+
+  <rect x="176" y="60" width="180" height="180" rx="8" fill="#f4f8fb" stroke="#888"/>
+  <text x="188" y="84" font-size="13" font-weight="700" fill="#333">SQL을 준비할 때</text>
+  <text x="188" y="114" font-size="12" fill="#444">① 읽기 전용 연결</text>
+  <text x="188" y="140" font-size="12" fill="#444">② 한 문장만 허용</text>
+  <text x="188" y="166" font-size="12" fill="#444">③ 테이블·열·함수</text>
+  <text x="204" y="184" font-size="12" fill="#444">허용 목록 (authorizer)</text>
+  <text x="188" y="212" font-size="12" fill="#444">④ SQL 길이 등 크기 제한</text>
+  <line x1="356" y1="144" x2="392" y2="144" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="396" y="60" width="178" height="180" rx="8" fill="#f4f8fb" stroke="#888"/>
+  <text x="408" y="84" font-size="13" font-weight="700" fill="#333">SQL을 실행할 때</text>
+  <text x="408" y="114" font-size="12" fill="#444">⑤ 시간 제한</text>
+  <text x="424" y="132" font-size="12" fill="#444">(progress handler)</text>
+  <text x="408" y="166" font-size="12" fill="#444">⑥ 행 수 제한</text>
+  <text x="424" y="184" font-size="12" fill="#444">(max_rows + 1행 읽기)</text>
+
+  <line x1="574" y1="144" x2="618" y2="144" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="622" y="106" width="122" height="76" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="634" y="138" font-size="13" font-weight="700" fill="#2f6b2f">Result</text>
+  <text x="634" y="160" font-size="12" fill="#444">rows, truncated</text>
+
+  <rect x="176" y="296" width="398" height="56" rx="8" fill="#fdf0ef" stroke="#c0675f"/>
+  <text x="188" y="319" font-size="13" font-weight="700" fill="#8f3a33">QueryRejected</text>
+  <text x="188" y="339" font-size="12" fill="#444">blocked(권한 밖) · invalid(SQL 오류 등) · timeout(시간 초과)</text>
+  <line x1="266" y1="240" x2="266" y2="292" stroke="#c0675f" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="485" y1="240" x2="485" y2="292" stroke="#c0675f" stroke-width="1.6" marker-end="url(#arr)"/>
+</svg>
