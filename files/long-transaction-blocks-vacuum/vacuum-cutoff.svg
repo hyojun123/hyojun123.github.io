@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+  <rect x="150" y="50" width="130" height="220" fill="#eef7ee"/>
+  <rect x="280" y="50" width="450" height="220" fill="#fdf1ef"/>
+  <text x="162" y="38" font-size="13" font-weight="700" fill="#2f6b2f">치울 수 있음</text>
+  <text x="292" y="38" font-size="13" font-weight="700" fill="#a03c2c">죽었지만 아직 치울 수 없음</text>
+
+  <text x="16" y="88" font-size="13" font-weight="700" fill="#333">오래 열린</text>
+  <text x="16" y="106" font-size="13" font-weight="700" fill="#333">트랜잭션</text>
+  <rect x="280" y="72" width="450" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="292" y="97" font-size="12" fill="#444">BEGIN → UPDATE notes → 커밋 없이 대기 (idle in transaction)</text>
+
+  <text x="16" y="168" font-size="13" font-weight="700" fill="#333">jobs 테이블의</text>
+  <text x="16" y="186" font-size="13" font-weight="700" fill="#333">DELETE</text>
+  <g fill="#fff" stroke="#888">
+    <rect x="170" y="150" width="90" height="40" rx="6"/>
+    <rect x="310" y="150" width="90" height="40" rx="6"/>
+    <rect x="430" y="150" width="90" height="40" rx="6"/>
+    <rect x="550" y="150" width="90" height="40" rx="6"/>
+  </g>
+  <g font-size="12" fill="#444" text-anchor="middle">
+    <text x="215" y="175">이전 삭제</text>
+    <text x="355" y="175">삭제 5만 건</text>
+    <text x="475" y="175">삭제 5만 건</text>
+    <text x="595" y="175">삭제 5만 건</text>
+  </g>
+
+  <text x="16" y="240" font-size="13" font-weight="700" fill="#333">VACUUM</text>
+  <rect x="655" y="215" width="75" height="40" rx="6" fill="#fff" stroke="#888"/>
+  <text x="692" y="240" font-size="12" fill="#444" text-anchor="middle">실행</text>
+  <line x1="655" y1="235" x2="286" y2="235" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="470" y="226" font-size="12" fill="#444" text-anchor="middle">기준선보다 뒤에 지워진 행은 남긴다</text>
+
+  <line x1="280" y1="46" x2="280" y2="274" stroke="#a03c2c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="280" y="294" font-size="12" font-weight="700" fill="#a03c2c" text-anchor="middle">removable cutoff (정리 기준선)</text>
+  <line x1="150" y1="310" x2="730" y2="310" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="112" y="314" font-size="12" fill="#666">시간</text>
+</svg>
