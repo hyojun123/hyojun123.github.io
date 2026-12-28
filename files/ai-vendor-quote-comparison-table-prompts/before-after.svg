@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="760" height="350" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333" text-anchor="start">견적서 합계와 같은 조건으로 맞춘 합계</text>
+  <rect x="24" y="48" width="14" height="14" fill="#b9c4ce"/>
+  <text x="44" y="60" font-size="12" font-weight="400" fill="#444" text-anchor="start">견적서에 적힌 합계</text>
+  <rect x="190" y="48" width="14" height="14" fill="#3b6f9c"/>
+  <text x="210" y="60" font-size="12" font-weight="400" fill="#444" text-anchor="start">조건을 맞춘 합계(부가세 포함)</text>
+  <text x="24" y="116" font-size="13" font-weight="700" fill="#333" text-anchor="start">A업체</text>
+  <rect x="84" y="84" width="423.4" height="22" fill="#b9c4ce"/>
+  <text x="515" y="100" font-size="12" font-weight="400" fill="#444" text-anchor="start">5,700,000원</text>
+  <rect x="84" y="110" width="482.1" height="22" fill="#3b6f9c"/>
+  <text x="574" y="126" font-size="12" font-weight="700" fill="#444" text-anchor="start">6,490,000원</text>
+  <text x="24" y="190" font-size="13" font-weight="700" fill="#333" text-anchor="start">B업체</text>
+  <rect x="84" y="158" width="473.9" height="22" fill="#b9c4ce"/>
+  <text x="566" y="174" font-size="12" font-weight="400" fill="#444" text-anchor="start">6,380,000원</text>
+  <rect x="84" y="184" width="490.3" height="22" fill="#3b6f9c"/>
+  <text x="582" y="200" font-size="12" font-weight="700" fill="#444" text-anchor="start">6,600,000원</text>
+  <text x="24" y="264" font-size="13" font-weight="700" fill="#333" text-anchor="start">C업체</text>
+  <rect x="84" y="232" width="378.9" height="22" fill="#b9c4ce"/>
+  <text x="471" y="248" font-size="12" font-weight="400" fill="#444" text-anchor="start">5,100,000원</text>
+  <rect x="84" y="258" width="461.7" height="22" fill="#3b6f9c"/>
+  <text x="554" y="274" font-size="12" font-weight="700" fill="#444" text-anchor="start">6,215,000원</text>
+  <line x1="84" y1="78" x2="84" y2="292" stroke="#888"/>
+  <text x="24" y="326" font-size="13" font-weight="700" fill="#b5533c" text-anchor="start">가장 싼 곳과 비싼 곳의 차이: 1,280,000원 → 385,000원</text>
+</svg>

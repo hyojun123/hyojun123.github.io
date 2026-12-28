@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+  <rect x="24" y="24" width="212" height="94" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="38" y="50" font-size="14" font-weight="700" fill="#333" text-anchor="start">① 기준표 만들기</text>
+  <text x="38" y="74" font-size="12" font-weight="400" fill="#444" text-anchor="start">우리 요청 내용 적기</text>
+  <text x="38" y="100" font-size="12" font-weight="700" fill="#555" text-anchor="start">담당: 사람</text>
+  <line x1="236" y1="71" x2="270" y2="71" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="274" y="24" width="212" height="94" rx="8" fill="#f4f8fb" stroke="#7f9fbb"/>
+  <text x="288" y="50" font-size="14" font-weight="700" fill="#333" text-anchor="start">② 항목 옮겨 적기</text>
+  <text x="288" y="74" font-size="12" font-weight="400" fill="#444" text-anchor="start">적힌 그대로, 원문 위치</text>
+  <text x="288" y="100" font-size="12" font-weight="700" fill="#555" text-anchor="start">담당: AI와 함께</text>
+  <line x1="486" y1="71" x2="520" y2="71" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="524" y="24" width="212" height="94" rx="8" fill="#f4f8fb" stroke="#7f9fbb"/>
+  <text x="538" y="50" font-size="14" font-weight="700" fill="#333" text-anchor="start">③ 단위·범위 맞추기</text>
+  <text x="538" y="74" font-size="12" font-weight="400" fill="#444" text-anchor="start">환산 / 규격 다름 / 빠짐</text>
+  <text x="538" y="100" font-size="12" font-weight="700" fill="#555" text-anchor="start">담당: AI와 함께</text>
+  <rect x="24" y="204" width="212" height="94" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="38" y="230" font-size="14" font-weight="700" fill="#333" text-anchor="start">④ 부가세·합계 계산</text>
+  <text x="38" y="254" font-size="12" font-weight="400" fill="#444" text-anchor="start">수식과 미확인 건수</text>
+  <text x="38" y="280" font-size="12" font-weight="700" fill="#555" text-anchor="start">담당: 엑셀</text>
+  <line x1="236" y1="251" x2="270" y2="251" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="274" y="204" width="212" height="94" rx="8" fill="#f4f8fb" stroke="#7f9fbb"/>
+  <text x="288" y="230" font-size="14" font-weight="700" fill="#333" text-anchor="start">⑤ 업체에 질문하기</text>
+  <text x="288" y="254" font-size="12" font-weight="400" fill="#444" text-anchor="start">확인 질문 / 재견적 요청</text>
+  <text x="288" y="280" font-size="12" font-weight="700" fill="#555" text-anchor="start">담당: AI 초안, 사람이 발송</text>
+  <line x1="486" y1="251" x2="520" y2="251" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="524" y="204" width="212" height="94" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="538" y="230" font-size="14" font-weight="700" fill="#333" text-anchor="start">⑥ 원본 대조·보고</text>
+  <text x="538" y="254" font-size="12" font-weight="400" fill="#444" text-anchor="start">견적서 원본과 맞추기</text>
+  <text x="538" y="280" font-size="12" font-weight="700" fill="#555" text-anchor="start">담당: 사람</text>
+  <path d="M690,118 L690,178 L130,178 L130,200" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M380,204 L380,148 L570,148 L570,122" fill="none" stroke="#b5533c" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="392" y="140" font-size="12" font-weight="700" fill="#b5533c" text-anchor="start">답을 받으면 ③으로 돌아가 표 고치기</text>
+</svg>
