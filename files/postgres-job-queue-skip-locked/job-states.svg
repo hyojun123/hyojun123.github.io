@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" fill="#ffffff"/>
+  <rect x="24" y="110" width="150" height="62" rx="8" fill="#f4f8fb" stroke="#6f94b5"/>
+  <text x="99" y="136" font-size="14" font-weight="700" text-anchor="middle" fill="#3b5b78">queued</text>
+  <text x="99" y="157" font-size="12" text-anchor="middle" fill="#444">차례를 기다림</text>
+
+  <rect x="320" y="110" width="150" height="62" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="395" y="136" font-size="14" font-weight="700" text-anchor="middle" fill="#6b5600">running</text>
+  <text x="395" y="157" font-size="12" text-anchor="middle" fill="#444">임대 중</text>
+
+  <rect x="600" y="40" width="136" height="62" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="668" y="66" font-size="14" font-weight="700" text-anchor="middle" fill="#2f6b2f">done</text>
+  <text x="668" y="87" font-size="12" text-anchor="middle" fill="#444">성공</text>
+
+  <rect x="600" y="186" width="136" height="62" rx="8" fill="#fdecea" stroke="#c0564b"/>
+  <text x="668" y="212" font-size="14" font-weight="700" text-anchor="middle" fill="#8f2f26">dead</text>
+  <text x="668" y="233" font-size="12" text-anchor="middle" fill="#444">사람이 확인</text>
+
+  <line x1="174" y1="128" x2="316" y2="128" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="246" y="102" font-size="12" text-anchor="middle" fill="#444">가져가기</text>
+  <text x="246" y="119" font-size="12" text-anchor="middle" fill="#444">attempts + 1</text>
+  <line x1="320" y1="156" x2="178" y2="156" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="246" y="177" font-size="12" text-anchor="middle" fill="#444">실패 보고,</text>
+  <text x="246" y="194" font-size="12" text-anchor="middle" fill="#444">시간을 두고 재시도</text>
+
+  <path d="M360,110 C340,40 450,40 430,106" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="395" y="28" font-size="12" text-anchor="middle" fill="#444">임대가 끝나면 다른 작업자가</text>
+  <text x="395" y="45" font-size="12" text-anchor="middle" fill="#444">다시 가져감, attempts + 1</text>
+
+  <line x1="470" y1="128" x2="596" y2="78" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="552" y="76" font-size="12" text-anchor="middle" fill="#444">완료 보고</text>
+  <line x1="470" y1="156" x2="596" y2="212" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="586" y="238" font-size="12" text-anchor="end" fill="#444">attempts가 max_attempts에</text>
+  <text x="586" y="255" font-size="12" text-anchor="end" fill="#444">닿은 뒤 실패하거나 임대가 끝남</text>
+</svg>
