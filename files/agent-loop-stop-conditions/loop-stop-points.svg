@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b0492f"/>
+    </marker>
+  </defs>
+  <rect width="760" height="430" fill="#ffffff"/>
+
+  <rect x="16" y="16" width="450" height="398" rx="10" fill="#f4f8fb" stroke="#9fb7cc" stroke-dasharray="6 4"/>
+  <text x="32" y="42" font-size="14" font-weight="700" fill="#3b5b78">에이전트 루프</text>
+
+  <rect x="90" y="58" width="250" height="56" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="102" y="81" font-size="13" font-weight="700" fill="#6b5600">① 호출 전 예산 확인</text>
+  <text x="102" y="102" font-size="12" fill="#444">남은 시간, 누적 토큰</text>
+
+  <rect x="90" y="146" width="250" height="56" rx="8" fill="#fff" stroke="#888"/>
+  <text x="102" y="169" font-size="13" font-weight="700" fill="#333">② LLM 호출</text>
+  <text x="102" y="190" font-size="12" fill="#444">답 또는 도구 호출 요청</text>
+
+  <rect x="90" y="234" width="250" height="56" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="102" y="257" font-size="13" font-weight="700" fill="#6b5600">③ 도구 실행 전 확인</text>
+  <text x="102" y="278" font-size="12" fill="#444">단계 수, 도구 호출 수, 남은 시간</text>
+
+  <rect x="90" y="322" width="250" height="74" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="102" y="345" font-size="13" font-weight="700" fill="#6b5600">④ 도구 실행 후 반복 확인</text>
+  <text x="102" y="366" font-size="12" fill="#444">같은 호출에 같은 결과가 3번</text>
+  <text x="102" y="385" font-size="12" fill="#444">새 정보 없는 단계가 3번 연속</text>
+
+  <line x1="215" y1="114" x2="215" y2="142" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="215" y1="202" x2="215" y2="230" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="215" y1="290" x2="215" y2="318" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M90,359 L52,359 L52,86 L86,86" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="58" y="222" font-size="12" fill="#666">계속</text>
+
+  <rect x="520" y="146" width="222" height="56" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="532" y="169" font-size="13" font-weight="700" fill="#2f6b2f">정상 종료 (done)</text>
+  <text x="532" y="190" font-size="12" fill="#444">모델의 답을 그대로 전달</text>
+  <line x1="340" y1="174" x2="516" y2="174" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="352" y="166" font-size="12" fill="#666">도구 요청 없음</text>
+
+  <rect x="520" y="262" width="222" height="134" rx="8" fill="#fdf1ee" stroke="#b0492f"/>
+  <text x="532" y="286" font-size="13" font-weight="700" fill="#8f3820">중간에 멈춤 (stopped)</text>
+  <text x="532" y="310" font-size="12" fill="#444">reason: 멈춘 이유</text>
+  <text x="532" y="332" font-size="12" fill="#444">facts: 지금까지 확인한 내용</text>
+  <text x="532" y="354" font-size="12" fill="#444">actions: 이미 요청한 작업</text>
+  <text x="532" y="378" font-size="12" fill="#444">→ 코드가 안내문으로 정리</text>
+  <path d="M340,86 L490,86 L490,284 L516,284" fill="none" stroke="#b0492f" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrs)"/>
+  <path d="M340,262 L430,262 L430,320 L516,320" fill="none" stroke="#b0492f" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrs)"/>
+  <line x1="340" y1="366" x2="516" y2="366" stroke="#b0492f" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrs)"/>
+  <text x="352" y="78" font-size="12" fill="#8f3820">예산 없음</text>
+  <text x="352" y="254" font-size="12" fill="#8f3820">상한 도달</text>
+  <text x="352" y="358" font-size="12" fill="#8f3820">반복 감지</text>
+</svg>
