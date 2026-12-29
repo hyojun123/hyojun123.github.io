@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#333">승인 요청 한 건의 상태 변화</text>
+
+  <g fill="#fff" stroke="#888">
+    <rect x="20" y="70" width="140" height="64" rx="8"/>
+    <rect x="220" y="70" width="140" height="64" rx="8"/>
+    <rect x="420" y="70" width="140" height="64" rx="8" fill="#f4f8fb" stroke="#3b5b78"/>
+    <rect x="610" y="70" width="130" height="64" rx="8" fill="#eef8f0" stroke="#4d8a5b"/>
+    <rect x="20" y="220" width="140" height="64" rx="8" fill="#f5f5f5"/>
+    <rect x="220" y="220" width="140" height="64" rx="8" fill="#f5f5f5"/>
+    <rect x="420" y="220" width="140" height="64" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+    <rect x="610" y="220" width="130" height="64" rx="8" fill="#f5f5f5"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#333" text-anchor="middle">
+    <text x="90" y="98">pending</text><text x="290" y="98">approved</text><text x="490" y="98">running</text><text x="675" y="98">succeeded</text>
+    <text x="90" y="248">rejected</text><text x="290" y="248">expired</text><text x="490" y="248">unknown</text><text x="675" y="248">failed</text>
+  </g>
+  <g font-size="12" fill="#444" text-anchor="middle">
+    <text x="90" y="118">사람을 기다림</text><text x="290" y="118">실행을 기다림</text><text x="490" y="118">한 작업자가 맡음</text><text x="675" y="118">처리 확인</text>
+    <text x="90" y="268">실행 안 함</text><text x="290" y="268">실행 안 함</text><text x="490" y="268">처리됐는지 모름</text><text x="675" y="268">처리 안 됨</text>
+  </g>
+  <g stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#arr)">
+    <line x1="160" y1="102" x2="216" y2="102"/>
+    <line x1="360" y1="102" x2="416" y2="102"/>
+    <line x1="560" y1="102" x2="606" y2="102"/>
+    <line x1="90" y1="134" x2="90" y2="216"/>
+    <line x1="140" y1="134" x2="236" y2="216"/>
+    <line x1="290" y1="134" x2="290" y2="216"/>
+    <line x1="490" y1="134" x2="490" y2="216"/>
+    <line x1="550" y1="134" x2="640" y2="216"/>
+    <line x1="535" y1="220" x2="625" y2="138" stroke-dasharray="5 3"/>
+  </g>
+  <g font-size="12" fill="#666">
+    <text x="188" y="92" text-anchor="middle">승인</text>
+    <text x="388" y="92" text-anchor="middle">선점</text>
+    <text x="82" y="180" text-anchor="end">거절</text>
+    <text x="298" y="180">기한 지남</text>
+    <text x="482" y="180" text-anchor="end">타임아웃·중단</text>
+    <text x="652" y="180">거절·조건 안 맞음</text>
+  </g>
+  <line x1="20" y1="318" x2="60" y2="318" stroke="#555" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arr)"/>
+  <text x="70" y="322" font-size="12" fill="#444">같은 키로 조회해 처리된 것을 확인했을 때만 succeeded로 바꿈</text>
+  <text x="20" y="350" font-size="12" fill="#444">running에서 approved로 돌아가는 길은 없음. 그래서 한 번 맡은 요청은 자동으로 다시 실행되지 않음</text>
+</svg>
