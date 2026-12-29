@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <rect x="180" y="16" width="400" height="50" rx="8" fill="#fff" stroke="#888"/>
+  <text x="380" y="37" font-size="13" font-weight="700" fill="#333" text-anchor="middle">업무 메모</text>
+  <text x="380" y="56" font-size="12" fill="#444" text-anchor="middle">비품 신청을 메일에서 온라인 양식으로 바꿈</text>
+  <g stroke="#555" stroke-width="1.6" fill="none">
+    <path d="M380,66 V84 M132,84 H628"/>
+    <path d="M132,84 V102" marker-end="url(#arr)"/>
+    <path d="M380,84 V102" marker-end="url(#arr)"/>
+    <path d="M628,84 V102" marker-end="url(#arr)"/>
+    <path d="M132,184 V202 M380,184 V202 M628,184 V202 M132,202 H628"/>
+    <path d="M380,202 V222" marker-end="url(#arr)"/>
+    <path d="M290,272 V312" marker-end="url(#arr)"/>
+    <path d="M470,272 V312" marker-end="url(#arr)"/>
+  </g>
+  <rect x="24" y="106" width="216" height="78" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="38" y="129" font-size="14" font-weight="700" fill="#3b5b78">상황</text>
+  <text x="38" y="151" font-size="12" fill="#444">비품 신청을 메일로 받고</text>
+  <text x="38" y="170" font-size="12" fill="#444">있었음</text>
+  <rect x="272" y="106" width="216" height="78" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="286" y="129" font-size="14" font-weight="700" fill="#3b5b78">한 일</text>
+  <text x="286" y="151" font-size="12" fill="#444">신청 항목을 정하고 안내문 작성</text>
+  <text x="286" y="170" font-size="12" fill="#444">(시스템 설정은 동료 B)</text>
+  <rect x="520" y="106" width="216" height="78" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="534" y="129" font-size="14" font-weight="700" fill="#3b5b78">결과</text>
+  <text x="534" y="151" font-size="12" fill="#444">평균 처리 기간</text>
+  <text x="534" y="170" font-size="12" fill="#444">1월 3.2일 → 9월 2.1일</text>
+  <rect x="230" y="226" width="300" height="46" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="380" y="254" font-size="13" font-weight="700" fill="#6b5600" text-anchor="middle">칸마다 근거와 대조하기</text>
+  <text x="280" y="297" font-size="12" fill="#444" text-anchor="end">근거 있음</text>
+  <text x="480" y="297" font-size="12" fill="#444">근거 없음</text>
+  <rect x="70" y="316" width="290" height="62" rx="8" fill="#f1f8f1" stroke="#7fae82"/>
+  <text x="215" y="342" font-size="13" font-weight="700" fill="#2f6a35" text-anchor="middle">자기평가 문장에 쓰기</text>
+  <text x="215" y="363" font-size="12" fill="#444" text-anchor="middle">숫자에는 기준 기간을 붙임</text>
+  <rect x="400" y="316" width="290" height="62" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="545" y="342" font-size="13" font-weight="700" fill="#8a5a24" text-anchor="middle">[확인 필요] 표시</text>
+  <text x="545" y="363" font-size="12" fill="#444" text-anchor="middle">확인하거나, 모른다고 쓰거나, 빼기</text>
+</svg>
