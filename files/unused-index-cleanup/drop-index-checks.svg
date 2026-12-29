@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text x="24" y="30" font-size="14" font-weight="700" fill="#333">지울 후보: idx_scan이 0이거나 다른 인덱스와 겹침</text>
+
+  <g fill="#f4f8fb" stroke="#9fb7cc">
+    <rect x="24" y="48" width="380" height="62" rx="8"/>
+    <rect x="24" y="138" width="380" height="62" rx="8"/>
+    <rect x="24" y="228" width="380" height="62" rx="8"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#3b5b78">
+    <text x="40" y="74">① 기본 키·유니크 같은 규칙을 지키나?</text>
+    <text x="40" y="164">② 외래 키 열의 인덱스인가?</text>
+    <text x="40" y="254">③ 사용 기록이 충분히 오래 쌓였나?</text>
+  </g>
+  <g font-size="12" fill="#444">
+    <text x="40" y="96">pg_index의 indisunique 등으로 확인</text>
+    <text x="40" y="186">부모 행을 지우거나 키를 바꿀 때 쓰임</text>
+    <text x="40" y="276">강제 종료·초기화 시점, 월말 배치, 복제본까지 확인</text>
+  </g>
+
+  <g fill="#fbf6f0" stroke="#d4b48c">
+    <rect x="500" y="48" width="236" height="62" rx="8"/>
+    <rect x="500" y="138" width="236" height="62" rx="8"/>
+    <rect x="500" y="228" width="236" height="62" rx="8"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#8a5a24">
+    <text x="516" y="84">남긴다</text>
+    <text x="516" y="164">남기는 쪽을 기본으로</text>
+    <text x="516" y="264">더 지켜본다</text>
+  </g>
+  <text x="516" y="186" font-size="12" fill="#444">부모를 지울 일이 없을 때만 재검토</text>
+
+  <rect x="24" y="318" width="712" height="88" rx="8" fill="#f1f8f1" stroke="#8fb996"/>
+  <text x="40" y="344" font-size="13" font-weight="700" fill="#2f6b3a">④ 한 번에 하나씩 지운다</text>
+  <text x="40" y="368" font-size="12" fill="#444">정의 저장(pg_get_indexdef) → DROP INDEX CONCURRENTLY → invalid로 남지 않았는지 확인</text>
+  <text x="40" y="390" font-size="12" fill="#444">→ 조회 지연 관찰 → 문제가 있으면 저장한 정의로 CREATE INDEX CONCURRENTLY</text>
+
+  <g stroke="#555" stroke-width="1.6">
+    <line x1="404" y1="79" x2="496" y2="79" marker-end="url(#arr)"/>
+    <line x1="404" y1="169" x2="496" y2="169" marker-end="url(#arr)"/>
+    <line x1="404" y1="259" x2="496" y2="259" marker-end="url(#arr)"/>
+    <line x1="214" y1="110" x2="214" y2="134" marker-end="url(#arr)"/>
+    <line x1="214" y1="200" x2="214" y2="224" marker-end="url(#arr)"/>
+    <line x1="214" y1="290" x2="214" y2="314" marker-end="url(#arr)"/>
+  </g>
+  <g font-size="12" fill="#555">
+    <text x="444" y="72">예</text><text x="444" y="162">예</text><text x="434" y="252">아니요</text>
+    <text x="224" y="127">아니요</text><text x="224" y="217">아니요</text><text x="224" y="307">예</text>
+  </g>
+</svg>
