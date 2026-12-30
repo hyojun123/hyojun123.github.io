@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="16" y="30" font-size="14" font-weight="700" fill="#333">업무 요청서를 쓰는 다섯 단계</text>
+
+  <rect x="16" y="60" width="124" height="104" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="26" y="84" font-size="13" font-weight="700" fill="#2f6b2f">① 메모 쓰기</text>
+  <text x="26" y="110" font-size="12" fill="#444">아는 것만</text>
+  <text x="26" y="130" font-size="12" fill="#444">짧게 적기</text>
+
+  <rect x="167" y="60" width="124" height="104" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="177" y="84" font-size="13" font-weight="700" fill="#3b5b78">② 빈칸 찾기</text>
+  <text x="177" y="110" font-size="12" fill="#444">AI가 묻고</text>
+  <text x="177" y="130" font-size="12" fill="#444">내가 답하기</text>
+
+  <rect x="318" y="60" width="124" height="104" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="328" y="84" font-size="13" font-weight="700" fill="#3b5b78">③ 초안 만들기</text>
+  <text x="328" y="110" font-size="12" fill="#444">배경·결과·범위·</text>
+  <text x="328" y="130" font-size="12" fill="#444">마감으로 정리</text>
+
+  <rect x="469" y="60" width="124" height="104" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="479" y="84" font-size="13" font-weight="700" fill="#3b5b78">④ 되물음 점검</text>
+  <text x="479" y="110" font-size="12" fill="#444">받는 사람 입장의</text>
+  <text x="479" y="130" font-size="12" fill="#444">질문 미리 받기</text>
+
+  <rect x="620" y="60" width="124" height="104" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="630" y="84" font-size="13" font-weight="700" fill="#2f6b2f">⑤ 확인·보내기</text>
+  <text x="630" y="110" font-size="12" fill="#444">메모와 대조하고</text>
+  <text x="630" y="130" font-size="12" fill="#444">담당자와 합의</text>
+
+  <g stroke="#555" stroke-width="1.6" marker-end="url(#arr)">
+    <line x1="140" y1="112" x2="164" y2="112"/>
+    <line x1="291" y1="112" x2="315" y2="112"/>
+    <line x1="442" y1="112" x2="466" y2="112"/>
+    <line x1="593" y1="112" x2="617" y2="112"/>
+  </g>
+  <path d="M531,164 L531,206 L380,206 L380,168" fill="none" stroke="#c9a400" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <text x="456" y="226" font-size="12" fill="#6b5600" text-anchor="middle">답을 요청서에 채우기</text>
+
+  <rect x="16" y="258" width="16" height="16" rx="3" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="40" y="271" font-size="12" fill="#444">사람이 직접</text>
+  <rect x="130" y="258" width="16" height="16" rx="3" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="154" y="271" font-size="12" fill="#444">AI와 함께</text>
+</svg>
