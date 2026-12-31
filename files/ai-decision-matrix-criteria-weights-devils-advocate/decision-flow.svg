@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+  </defs>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <rect x="24" y="18" width="14" height="14" rx="3" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="46" y="30" font-size="12" fill="#3b5b78">AI가 돕는 일</text>
+  <rect x="140" y="18" width="14" height="14" rx="3" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="162" y="30" font-size="12" fill="#6b5600">사람이 정하는 일</text>
+  <rect x="24" y="50" width="216" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="36" y="75" font-size="14" font-weight="700" fill="#333">① 기준 뽑기</text>
+  <rect x="36" y="88" width="192" height="40" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="46" y="113" font-size="12" fill="#3b5b78">AI: 질문하고 기준 후보 정리</text>
+  <rect x="36" y="136" width="192" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="46" y="161" font-size="12" fill="#6b5600">사람: 무엇을 위한 결정인지</text>
+  <line x1="240" y1="120" x2="269" y2="120" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="272" y="50" width="216" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="284" y="75" font-size="14" font-weight="700" fill="#333">② 필수 조건으로 거르기</text>
+  <rect x="284" y="88" width="192" height="40" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="294" y="113" font-size="12" fill="#3b5b78">AI: 조건과 후보 대조</text>
+  <rect x="284" y="136" width="192" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="294" y="161" font-size="12" fill="#6b5600">사람: 못 지키면 탈락인 조건</text>
+  <line x1="488" y1="120" x2="517" y2="120" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="520" y="50" width="216" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="532" y="75" font-size="14" font-weight="700" fill="#333">③ 가중치 정하기</text>
+  <rect x="532" y="88" width="192" height="40" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="542" y="113" font-size="12" fill="#3b5b78">AI: 둘씩 비교하는 질문</text>
+  <rect x="532" y="136" width="192" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="542" y="161" font-size="12" fill="#6b5600">사람: 합계 100인 숫자</text>
+  <rect x="24" y="230" width="216" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="36" y="255" font-size="14" font-weight="700" fill="#333">④ 비교표 채우기</text>
+  <rect x="36" y="268" width="192" height="40" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="46" y="293" font-size="12" fill="#3b5b78">AI: 자료에서 근거 찾기</text>
+  <rect x="36" y="316" width="192" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="46" y="341" font-size="12" fill="#6b5600">사람: 점수의 뜻과 최종 점수</text>
+  <line x1="240" y1="300" x2="269" y2="300" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="272" y="230" width="216" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="284" y="255" font-size="14" font-weight="700" fill="#333">⑤ 흔들어 보기</text>
+  <rect x="284" y="268" width="192" height="40" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="294" y="293" font-size="12" fill="#3b5b78">AI: 1등·2등 안에 반대 의견</text>
+  <rect x="284" y="316" width="192" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="294" y="341" font-size="12" fill="#6b5600">사람: 확인할 것과 뺄 것</text>
+  <line x1="488" y1="300" x2="517" y2="300" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="520" y="230" width="216" height="140" rx="8" fill="#fff" stroke="#888"/>
+  <text x="532" y="255" font-size="14" font-weight="700" fill="#333">⑥ 결정 기록 남기기</text>
+  <rect x="532" y="268" width="192" height="40" rx="6" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="542" y="293" font-size="12" fill="#3b5b78">AI: 한 페이지로 정리</text>
+  <rect x="532" y="316" width="192" height="40" rx="6" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="542" y="341" font-size="12" fill="#6b5600">사람: 최종 선택과 재검토 조건</text>
+  <path d="M628,190 L628,210 L132,210 L132,227" fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+</svg>
