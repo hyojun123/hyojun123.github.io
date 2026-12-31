@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="60" y="32" font-size="14" font-weight="700" fill="#333">가비지 컬렉션 직후의 heapUsed (MB)</text>
+<line x1="90" x2="650" y1="330" y2="330" stroke="#e3e3e3"/><text x="80" y="334" font-size="12" fill="#666" text-anchor="end">0</text>
+<line x1="90" x2="650" y1="274" y2="274" stroke="#e3e3e3"/><text x="80" y="278" font-size="12" fill="#666" text-anchor="end">10</text>
+<line x1="90" x2="650" y1="218" y2="218" stroke="#e3e3e3"/><text x="80" y="222" font-size="12" fill="#666" text-anchor="end">20</text>
+<line x1="90" x2="650" y1="162" y2="162" stroke="#e3e3e3"/><text x="80" y="166" font-size="12" fill="#666" text-anchor="end">30</text>
+<line x1="90" x2="650" y1="106" y2="106" stroke="#e3e3e3"/><text x="80" y="110" font-size="12" fill="#666" text-anchor="end">40</text>
+<line x1="90" x2="650" y1="50" y2="50" stroke="#e3e3e3"/><text x="80" y="54" font-size="12" fill="#666" text-anchor="end">50</text>
+<text x="120" y="352" font-size="12" fill="#666" text-anchor="middle">1만</text>
+<text x="224" y="352" font-size="12" fill="#666" text-anchor="middle">2만</text>
+<text x="328" y="352" font-size="12" fill="#666" text-anchor="middle">3만</text>
+<text x="432" y="352" font-size="12" fill="#666" text-anchor="middle">4만</text>
+<text x="536" y="352" font-size="12" fill="#666" text-anchor="middle">5만</text>
+<text x="640" y="352" font-size="12" fill="#666" text-anchor="middle">6만</text>
+<text x="380" y="380" font-size="12" fill="#666" text-anchor="middle">누적 요청 수</text>
+<polyline fill="none" stroke="#b04a4a" stroke-width="2.4" points="120,248.8 224,215.2 328,182.7 432,148.6 536,115.0 640,81.9"/>
+<circle cx="120" cy="248.8" r="3.5" fill="#b04a4a"/>
+<circle cx="224" cy="215.2" r="3.5" fill="#b04a4a"/>
+<circle cx="328" cy="182.7" r="3.5" fill="#b04a4a"/>
+<circle cx="432" cy="148.6" r="3.5" fill="#b04a4a"/>
+<circle cx="536" cy="115.0" r="3.5" fill="#b04a4a"/>
+<circle cx="640" cy="81.9" r="3.5" fill="#b04a4a"/>
+<text x="650" y="86" font-size="12" font-weight="700" fill="#b04a4a">누수 두 개 44.3</text>
+<polyline fill="none" stroke="#c08a00" stroke-width="2.4" points="120,279.0 224,276.2 328,273.4 432,270.1 536,266.2 640,263.9"/>
+<circle cx="120" cy="279.0" r="3.5" fill="#c08a00"/>
+<circle cx="224" cy="276.2" r="3.5" fill="#c08a00"/>
+<circle cx="328" cy="273.4" r="3.5" fill="#c08a00"/>
+<circle cx="432" cy="270.1" r="3.5" fill="#c08a00"/>
+<circle cx="536" cy="266.2" r="3.5" fill="#c08a00"/>
+<circle cx="640" cy="263.9" r="3.5" fill="#c08a00"/>
+<text x="650" y="260" font-size="12" font-weight="700" fill="#c08a00">리스너만 고침 11.8</text>
+<polyline fill="none" stroke="#2f6b2f" stroke-width="2.4" points="120,282.4 224,282.4 328,282.4 432,281.8 536,281.8 640,282.4"/>
+<circle cx="120" cy="282.4" r="3.5" fill="#2f6b2f"/>
+<circle cx="224" cy="282.4" r="3.5" fill="#2f6b2f"/>
+<circle cx="328" cy="282.4" r="3.5" fill="#2f6b2f"/>
+<circle cx="432" cy="281.8" r="3.5" fill="#2f6b2f"/>
+<circle cx="536" cy="281.8" r="3.5" fill="#2f6b2f"/>
+<circle cx="640" cy="282.4" r="3.5" fill="#2f6b2f"/>
+<text x="650" y="296" font-size="12" font-weight="700" fill="#2f6b2f">둘 다 고침 8.5</text>
+</svg>

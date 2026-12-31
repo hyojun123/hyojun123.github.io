@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="330" fill="#ffffff"/>
+
+  <rect x="20" y="130" width="110" height="60" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="75" y="156" font-size="13" font-weight="700" fill="#3b5b78" text-anchor="middle">루트</text>
+  <text x="75" y="176" font-size="12" fill="#444" text-anchor="middle">항상 살아 있음</text>
+
+  <text x="170" y="34" font-size="13" font-weight="700" fill="#8a5a24">누수 1: 요청마다 붙이고 떼지 않은 리스너</text>
+  <rect x="170" y="50" width="130" height="60" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="235" y="76" font-size="13" font-weight="700" fill="#333" text-anchor="middle">settings</text>
+  <text x="235" y="96" font-size="12" fill="#444" text-anchor="middle">EventEmitter</text>
+  <rect x="340" y="50" width="100" height="60" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="390" y="76" font-size="13" font-weight="700" fill="#333" text-anchor="middle">change</text>
+  <text x="390" y="96" font-size="12" fill="#444" text-anchor="middle">Array</text>
+  <rect x="480" y="50" width="110" height="60" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="535" y="76" font-size="13" font-weight="700" fill="#333" text-anchor="middle">(closure)</text>
+  <text x="535" y="96" font-size="12" fill="#444" text-anchor="middle">ctx를 기억</text>
+
+  <text x="170" y="306" font-size="13" font-weight="700" fill="#8a5a24">누수 2: 404일 때 지우지 않은 항목</text>
+  <rect x="170" y="220" width="130" height="60" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="235" y="246" font-size="13" font-weight="700" fill="#333" text-anchor="middle">inFlight</text>
+  <text x="235" y="266" font-size="12" fill="#444" text-anchor="middle">Map</text>
+
+  <rect x="600" y="130" width="140" height="60" rx="8" fill="#fff" stroke="#b04a4a" stroke-width="1.6"/>
+  <text x="670" y="156" font-size="13" font-weight="700" fill="#8f2f2f" text-anchor="middle">RequestContext</text>
+  <text x="670" y="176" font-size="12" fill="#444" text-anchor="middle">끝난 요청의 데이터</text>
+
+  <g fill="none" stroke="#555" stroke-width="1.6" marker-end="url(#arr)">
+    <path d="M110,130 L166,84"/>
+    <path d="M110,190 L166,246"/>
+    <path d="M300,80 L336,80"/>
+    <path d="M440,80 L476,80"/>
+    <path d="M590,92 L644,126"/>
+    <path d="M300,250 L670,250 L670,194"/>
+  </g>
+</svg>
