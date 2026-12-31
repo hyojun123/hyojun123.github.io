@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="350" viewBox="0 0 760 350" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="350" fill="#ffffff"/>
+
+  <text x="24" y="34" font-size="14" font-weight="700" fill="#8a5a24">모델이 보낸 조각</text>
+  <text x="274" y="34" font-size="14" font-weight="700" fill="#6b5600">서버가 붙잡아 둔 글</text>
+  <text x="524" y="34" font-size="14" font-weight="700" fill="#2f6b2f">화면으로 내보낸 글</text>
+
+  <rect x="24" y="52" width="200" height="50" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="38" y="82" font-size="12" fill="#444">① 담당자 번호는 01</text>
+  <rect x="274" y="52" width="200" height="50" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="288" y="82" font-size="12" fill="#444">01</text>
+  <rect x="524" y="52" width="212" height="50" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="538" y="82" font-size="12" fill="#444">담당자 번호는</text>
+
+  <rect x="24" y="118" width="200" height="50" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="38" y="148" font-size="12" fill="#444">② 0-12</text>
+  <rect x="274" y="118" width="200" height="50" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="288" y="148" font-size="12" fill="#444">010-12</text>
+  <rect x="524" y="118" width="212" height="50" rx="8" fill="#f7f7f7" stroke="#bbb" stroke-dasharray="5 4"/>
+  <text x="538" y="148" font-size="12" fill="#777">(보낼 것 없음)</text>
+
+  <rect x="24" y="184" width="200" height="50" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="38" y="214" font-size="12" fill="#444">③ 34-56</text>
+  <rect x="274" y="184" width="200" height="50" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="288" y="214" font-size="12" fill="#444">010-1234-56</text>
+  <rect x="524" y="184" width="212" height="50" rx="8" fill="#f7f7f7" stroke="#bbb" stroke-dasharray="5 4"/>
+  <text x="538" y="214" font-size="12" fill="#777">(보낼 것 없음)</text>
+
+  <rect x="24" y="250" width="200" height="50" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="38" y="280" font-size="12" fill="#444">④ 78입니다.</text>
+  <rect x="274" y="250" width="200" height="50" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="288" y="280" font-size="12" fill="#777">(비어 있음)</text>
+  <rect x="524" y="250" width="212" height="50" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="538" y="280" font-size="12" fill="#444">[전화번호]입니다.</text>
+
+  <g stroke="#555" stroke-width="1.6">
+    <line x1="224" y1="77" x2="270" y2="77" marker-end="url(#arr)"/>
+    <line x1="224" y1="143" x2="270" y2="143" marker-end="url(#arr)"/>
+    <line x1="224" y1="209" x2="270" y2="209" marker-end="url(#arr)"/>
+    <line x1="224" y1="275" x2="270" y2="275" marker-end="url(#arr)"/>
+    <line x1="474" y1="77" x2="520" y2="77" marker-end="url(#arr)"/>
+    <line x1="474" y1="275" x2="520" y2="275" marker-end="url(#arr)"/>
+  </g>
+  <text x="24" y="330" font-size="12" fill="#555">번호일 수 있는 끝부분만 붙잡고, 번호로 확정되면 바꿔서 내보냅니다.</text>
+</svg>
