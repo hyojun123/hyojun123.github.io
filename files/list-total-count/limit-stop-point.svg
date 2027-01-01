@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="760" height="340" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333">LIMIT 1001을 건 건수 쿼리가 읽는 범위</text>
+
+  <text x="24" y="68" font-size="13" font-weight="700" fill="#333">1번 매장 + canceled: 맞는 행 60,031건</text>
+  <rect x="24" y="80" width="712" height="34" rx="4" fill="#f1f3f5" stroke="#aaa"/>
+  <rect x="24" y="80" width="16" height="34" rx="4" fill="#4a8f5c"/>
+  <line x1="40" y1="74" x2="40" y2="122" stroke="#2f6b40" stroke-width="2"/>
+  <text x="50" y="102" font-size="12" fill="#2f6b40">1,001번째를 찾고 멈춤</text>
+  <text x="724" y="102" font-size="12" fill="#777" text-anchor="end">읽지 않은 부분</text>
+  <text x="24" y="138" font-size="12" fill="#444">테이블을 순서대로 읽어도 금방 채워진다. 2.5~2.9ms</text>
+
+  <text x="24" y="178" font-size="13" font-weight="700" fill="#333">1번 매장 + disputed: 맞는 행 120건</text>
+  <rect x="24" y="190" width="712" height="34" rx="4" fill="#d98f6a" stroke="#a85f3c"/>
+  <text x="380" y="212" font-size="12" fill="#3d1e0e" text-anchor="middle">1,001건을 못 채워 300만 행을 끝까지 읽음</text>
+  <text x="24" y="248" font-size="12" fill="#444">상한이 있어도 정확히 셀 때와 같다. 48~50ms</text>
+
+  <text x="24" y="288" font-size="13" font-weight="700" fill="#333">(shop_id, status) 인덱스를 만든 뒤의 disputed</text>
+  <rect x="24" y="300" width="8" height="24" rx="2" fill="#4a8f5c"/>
+  <text x="42" y="317" font-size="12" fill="#2f6b40">맞는 120건만 읽고 끝. 0.07~0.08ms</text>
+</svg>
