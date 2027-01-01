@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="110" y="28" font-size="13" font-weight="700" fill="#333" text-anchor="start">구분</text>
+  <text x="400" y="28" font-size="13" font-weight="700" fill="#333" text-anchor="start">가격표 사고에 맞춘 예시</text>
+  <rect x="96" y="42" width="648" height="70" rx="8" fill="#eaf5ec" stroke="#8dbb96"/>
+  <text x="110" y="72" font-size="14" font-weight="700" fill="#2f6b3c" text-anchor="start">강한 조치</text>
+  <text x="110" y="94" font-size="12" font-weight="400" fill="#333" text-anchor="start">구조를 바꿔 실수하기 어렵게 함</text>
+  <text x="400" y="72" font-size="12" font-weight="400" fill="#333" text-anchor="start">지난 가격표를 발송 폴더에서 빼서</text>
+  <text x="400" y="92" font-size="12" font-weight="400" fill="#333" text-anchor="start">유효한 파일 하나만 남기기</text>
+  <rect x="96" y="124" width="648" height="70" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="110" y="154" font-size="14" font-weight="700" fill="#3b5b78" text-anchor="start">중간 조치</text>
+  <text x="110" y="176" font-size="12" font-weight="400" fill="#333" text-anchor="start">사람이 하지만 도구가 도와줌</text>
+  <text x="400" y="154" font-size="12" font-weight="400" fill="#333" text-anchor="start">적용 월과 첨부 파일을 확인하는</text>
+  <text x="400" y="174" font-size="12" font-weight="400" fill="#333" text-anchor="start">발송 체크리스트 쓰기</text>
+  <rect x="96" y="206" width="648" height="70" rx="8" fill="#fbf6f0" stroke="#d4b48c"/>
+  <text x="110" y="236" font-size="14" font-weight="700" fill="#8a5a24" text-anchor="start">약한 조치</text>
+  <text x="110" y="258" font-size="12" font-weight="400" fill="#333" text-anchor="start">기억과 주의에 기댐</text>
+  <text x="400" y="236" font-size="12" font-weight="400" fill="#333" text-anchor="start">“첨부할 때 주의” 공지하기,</text>
+  <text x="400" y="256" font-size="12" font-weight="400" fill="#333" text-anchor="start">직원 교육하기</text>
+  <path d="M76,46 L76,274" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="40" y="134" font-size="12" font-weight="400" fill="#333" text-anchor="middle">사람의</text>
+  <text x="40" y="152" font-size="12" font-weight="400" fill="#333" text-anchor="middle">기억과</text>
+  <text x="40" y="170" font-size="12" font-weight="400" fill="#333" text-anchor="middle">주의에</text>
+  <text x="40" y="188" font-size="12" font-weight="400" fill="#333" text-anchor="middle">더 기댐</text>
+</svg>
