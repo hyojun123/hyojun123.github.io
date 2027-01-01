@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <rect width="760" height="430" fill="#ffffff"/>
+  <text x="16" y="32" font-size="14" font-weight="700" fill="#3b5b78">① LLM의 답에 섞인 것</text>
+  <text x="292" y="32" font-size="14" font-weight="700" fill="#3b5b78">② render_answer의 처리</text>
+  <text x="538" y="32" font-size="14" font-weight="700" fill="#3b5b78">③ 화면에 나가는 결과</text>
+  <rect x="16" y="48" width="236" height="60" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="72" font-size="13" font-weight="700" fill="#333">HTML 태그</text>
+  <text x="28" y="93" font-size="12" fill="#444">&lt;img src=x onerror=…&gt;</text>
+  <rect x="292" y="48" width="206" height="60" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="304" y="83" font-size="12" fill="#444">html.escape로 글자로 바꿈</text>
+  <rect x="538" y="48" width="206" height="60" rx="8" fill="#fdf1ef" stroke="#c0695c"/>
+  <text x="550" y="83" font-size="12" fill="#444">태그가 글자 그대로 보임</text>
+  <line x1="252" y1="78" x2="288" y2="78" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="498" y1="78" x2="534" y2="78" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="16" y="124" width="236" height="60" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="148" font-size="13" font-weight="700" fill="#333">외부 이미지</text>
+  <text x="28" y="169" font-size="12" fill="#444">![로고](https://evil.example/…)</text>
+  <rect x="292" y="124" width="206" height="60" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="304" y="159" font-size="12" fill="#444">주소를 버리고 설명만 남김</text>
+  <rect x="538" y="124" width="206" height="60" rx="8" fill="#fdf1ef" stroke="#c0695c"/>
+  <text x="550" y="159" font-size="12" fill="#444">[이미지 생략: 로고]</text>
+  <line x1="252" y1="154" x2="288" y2="154" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="498" y1="154" x2="534" y2="154" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="16" y="200" width="236" height="60" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="224" font-size="13" font-weight="700" fill="#333">허용하지 않은 링크</text>
+  <text x="28" y="245" font-size="12" fill="#444">[안내](https://evil.example/a)</text>
+  <rect x="292" y="200" width="206" height="60" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="304" y="235" font-size="12" fill="#444">허용 목록에 없음</text>
+  <rect x="538" y="200" width="206" height="60" rx="8" fill="#fdf1ef" stroke="#c0695c"/>
+  <text x="550" y="235" font-size="12" fill="#444">안내 [링크 제거]</text>
+  <line x1="252" y1="230" x2="288" y2="230" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="498" y1="230" x2="534" y2="230" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="16" y="276" width="236" height="60" rx="8" fill="#fff" stroke="#888"/>
+  <text x="28" y="300" font-size="13" font-weight="700" fill="#333">허용한 링크</text>
+  <text x="28" y="321" font-size="12" fill="#444">[안내](https://help.example.com/a)</text>
+  <rect x="292" y="276" width="206" height="60" rx="8" fill="#f4f8fb" stroke="#9fb7cc"/>
+  <text x="304" y="311" font-size="12" fill="#444">https이고 호스트가 일치</text>
+  <rect x="538" y="276" width="206" height="60" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="550" y="311" font-size="12" fill="#444">&lt;a href=…&gt;로 만든 링크</text>
+  <line x1="252" y1="306" x2="288" y2="306" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="498" y1="306" x2="534" y2="306" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="16" y="362" width="728" height="54" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="28" y="384" font-size="13" font-weight="700" fill="#6b5600">두 번째 방어선: Content-Security-Policy</text>
+  <text x="28" y="404" font-size="12" fill="#444">②에 실수가 있어도 브라우저가 허용하지 않은 이미지 요청과 인라인 스크립트를 막음</text>
+</svg>
