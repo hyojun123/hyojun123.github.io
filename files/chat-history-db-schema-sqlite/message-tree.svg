@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#ffffff"/>
+  <text x="24" y="32" font-size="14" font-weight="700" fill="#333">첫 답을 다시 만든 뒤의 messages 테이블</text>
+  <text x="24" y="52" font-size="12" fill="#666">화살표는 parent_id가 가리키는 쪽(부모)입니다.</text>
+
+  <rect x="24" y="150" width="150" height="64" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="36" y="174" font-size="13" font-weight="700" fill="#2f6b2f">1 · user</text>
+  <text x="36" y="196" font-size="12" fill="#444">질문</text>
+
+  <rect x="220" y="80" width="150" height="64" rx="8" fill="#fff" stroke="#888"/>
+  <text x="232" y="104" font-size="13" font-weight="700" fill="#333">2 · assistant</text>
+  <text x="232" y="126" font-size="12" fill="#444">첫 답</text>
+
+  <rect x="416" y="80" width="150" height="64" rx="8" fill="#fff" stroke="#888"/>
+  <text x="428" y="104" font-size="13" font-weight="700" fill="#333">3 · user</text>
+  <text x="428" y="126" font-size="12" fill="#444">이어서</text>
+
+  <rect x="612" y="80" width="124" height="64" rx="8" fill="#fff" stroke="#888"/>
+  <text x="624" y="104" font-size="13" font-weight="700" fill="#333">4 · assistant</text>
+  <text x="624" y="126" font-size="12" fill="#444">이어진 답</text>
+
+  <rect x="220" y="220" width="150" height="64" rx="8" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="232" y="244" font-size="13" font-weight="700" fill="#2f6b2f">5 · assistant</text>
+  <text x="232" y="266" font-size="12" fill="#444">새 답</text>
+
+  <g stroke="#555" stroke-width="1.6" fill="none" marker-end="url(#arr)">
+    <path d="M220,112 L178,164"/>
+    <path d="M416,112 L374,112"/>
+    <path d="M612,112 L570,112"/>
+    <path d="M220,252 L178,200"/>
+  </g>
+
+  <rect x="416" y="220" width="320" height="64" rx="8" fill="#fffbe6" stroke="#c9a400"/>
+  <text x="428" y="244" font-size="13" font-weight="700" fill="#6b5600">conversations.head_id = 5</text>
+  <text x="428" y="266" font-size="12" fill="#444">옛 답으로 돌아가면 4로 바뀝니다</text>
+  <path d="M416,252 L374,252" stroke="#c9a400" stroke-width="1.6" stroke-dasharray="4 3" fill="none" marker-end="url(#arr)"/>
+
+  <rect x="24" y="314" width="14" height="14" rx="3" fill="#eef7ee" stroke="#5a9a5a"/>
+  <text x="46" y="326" font-size="12" fill="#444">지금 LLM에 보내는 기록 (1 → 5)</text>
+  <rect x="270" y="314" width="14" height="14" rx="3" fill="#fff" stroke="#888"/>
+  <text x="292" y="326" font-size="12" fill="#444">남아 있지만 보내지 않는 기록 (2, 3, 4)</text>
+</svg>
